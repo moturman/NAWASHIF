@@ -1,0 +1,2301 @@
+{
+  "version": "2026.12.25-fdc1",
+  "generated_at_utc": "2026-12-25T14:25:07.886308+00:00",
+  "total_complete_8field_recipes": 104,
+  "verified_with_unique_image": 31,
+  "image_pending_nutrition_complete": 73,
+  "items": [
+    {
+      "recipe_id": "global_jo_freekeh_chicken",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesArabCatalog.kt",
+      "title_ar": "فريكة أردنية خضراء مع دجاج مشوي بالزعتر",
+      "nutrition_per_serving": {
+        "calories": 477,
+        "proteinG": 50.1,
+        "carbsG": 34.0,
+        "fatG": 13.7,
+        "fiberG": 6.3,
+        "sugarG": 2.4,
+        "saturatedFatG": 2.4,
+        "sodiumMg": 187.1
+      },
+      "fdc_ids": [
+        "171077",
+        "170287",
+        "171413",
+        "170416"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_ps_msakhan_fit",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesArabCatalog.kt",
+      "title_ar": "لفائف مسخن فلسطيني صحي بالسماق والخبز الأسمر",
+      "nutrition_per_serving": {
+        "calories": 454,
+        "proteinG": 45.9,
+        "carbsG": 34.2,
+        "fatG": 12.9,
+        "fiberG": 5.8,
+        "sugarG": 8.0,
+        "saturatedFatG": 2.2,
+        "sodiumMg": 438.8
+      },
+      "fdc_ids": [
+        "171077",
+        "170000",
+        "172716",
+        "171413"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_lb_shish_tabbouleh",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesArabCatalog.kt",
+      "title_ar": "أسياخ شيش طاووق لبناني مع تبولة الكينوا",
+      "nutrition_per_serving": {
+        "calories": 404,
+        "proteinG": 47.8,
+        "carbsG": 24.0,
+        "fatG": 11.6,
+        "fiberG": 4.7,
+        "sugarG": 2.1,
+        "saturatedFatG": 1.8,
+        "sodiumMg": 185.8
+      },
+      "fdc_ids": [
+        "171077",
+        "168917",
+        "170416",
+        "171413"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_sy_muhammara_chicken",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesArabCatalog.kt",
+      "title_ar": "شرائح دجاج حلبي مع صلصة محمرة خفيفة",
+      "nutrition_per_serving": {
+        "calories": 384,
+        "proteinG": 45.2,
+        "carbsG": 14.6,
+        "fatG": 15.0,
+        "fiberG": 3.3,
+        "sugarG": 2.4,
+        "saturatedFatG": 2.2,
+        "sodiumMg": 160.6
+      },
+      "fdc_ids": [
+        "171077",
+        "170187",
+        "171413",
+        "170416"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_iq_masgouf_bowl",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesArabCatalog.kt",
+      "title_ar": "سمك مسكوف عراقي مشوي بالنومي بصرة والسماق",
+      "nutrition_per_serving": {
+        "calories": 415,
+        "proteinG": 38.8,
+        "carbsG": 32.5,
+        "fatG": 13.1,
+        "fiberG": 2.4,
+        "sugarG": 16.9,
+        "saturatedFatG": 1.8,
+        "sodiumMg": 150.0
+      },
+      "fdc_ids": [
+        "171955",
+        "170457",
+        "167747",
+        "171413"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_sa_kabsa_light",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesArabCatalog.kt",
+      "title_ar": "كبسة دجاج سعودية خفيفة بالأرز البني والبهار",
+      "nutrition_per_serving": {
+        "calories": 445,
+        "proteinG": 47.1,
+        "carbsG": 38.6,
+        "fatG": 9.3,
+        "fiberG": 4.8,
+        "sugarG": 11.5,
+        "saturatedFatG": 1.4,
+        "sodiumMg": 147.5
+      },
+      "fdc_ids": [
+        "171077",
+        "169704",
+        "170567",
+        "170457"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_ae_khaleeji_machboos_fish",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesArabCatalog.kt",
+      "title_ar": "مجبوس سمك خليجي بالبزار والزعفران",
+      "nutrition_per_serving": {
+        "calories": 391,
+        "proteinG": 39.9,
+        "carbsG": 37.2,
+        "fatG": 8.5,
+        "fiberG": 2.0,
+        "sugarG": 8.7,
+        "saturatedFatG": 1.2,
+        "sodiumMg": 149.4
+      },
+      "fdc_ids": [
+        "171955",
+        "169704",
+        "170000",
+        "171413"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_ye_saltah_chicken",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesArabCatalog.kt",
+      "title_ar": "سلتة يمنية خفيفة بالحلبة والخضار والدجاج",
+      "nutrition_per_serving": {
+        "calories": 355,
+        "proteinG": 43.2,
+        "carbsG": 29.7,
+        "fatG": 5.8,
+        "fiberG": 6.4,
+        "sugarG": 16.8,
+        "saturatedFatG": 1.0,
+        "sodiumMg": 148.2
+      },
+      "fdc_ids": [
+        "171077",
+        "170457",
+        "170000",
+        "171413"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_eg_koshari_protein",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesArabCatalog.kt",
+      "title_ar": "كشري مصري بروتيني بالعدس الأسود والحمص",
+      "nutrition_per_serving": {
+        "calories": 405,
+        "proteinG": 20.7,
+        "carbsG": 74.2,
+        "fatG": 3.7,
+        "fiberG": 17.9,
+        "sugarG": 24.8,
+        "saturatedFatG": 0.5,
+        "sodiumMg": 114.2
+      },
+      "fdc_ids": [
+        "172420",
+        "173757",
+        "170457",
+        "170000"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_ma_lemon_tagine",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesArabCatalog.kt",
+      "title_ar": "طاجين مغربي بالدجاج والليمون المخلل والزيتون",
+      "nutrition_per_serving": {
+        "calories": 419,
+        "proteinG": 46.7,
+        "carbsG": 30.0,
+        "fatG": 10.8,
+        "fiberG": 5.7,
+        "sugarG": 12.3,
+        "saturatedFatG": 1.9,
+        "sodiumMg": 145.1
+      },
+      "fdc_ids": [
+        "171077",
+        "170000",
+        "171413",
+        "167747"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_tn_shakshuka_tuna",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesArabCatalog.kt",
+      "title_ar": "شكشوكة تونسية خفيفة بالبيض والهريسة",
+      "nutrition_per_serving": {
+        "calories": 344,
+        "proteinG": 21.4,
+        "carbsG": 25.9,
+        "fatG": 17.7,
+        "fiberG": 5.1,
+        "sugarG": 16.8,
+        "saturatedFatG": 4.1,
+        "sodiumMg": 421.7
+      },
+      "fdc_ids": [
+        "175159",
+        "171287",
+        "170457",
+        "171413"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_dz_chorba_freekeh",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesArabCatalog.kt",
+      "title_ar": "شربة فريك جزائرية بالدجاج والحمص والكزبرة",
+      "nutrition_per_serving": {
+        "calories": 362,
+        "proteinG": 39.8,
+        "carbsG": 35.5,
+        "fatG": 5.5,
+        "fiberG": 7.5,
+        "sugarG": 10.1,
+        "saturatedFatG": 0.9,
+        "sodiumMg": 156.1
+      },
+      "fdc_ids": [
+        "171077",
+        "170287",
+        "173757",
+        "170457"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_ly_barley_fish_soup",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesArabCatalog.kt",
+      "title_ar": "حساء السمك الليبي بالشعير والكمون",
+      "nutrition_per_serving": {
+        "calories": 362,
+        "proteinG": 37.4,
+        "carbsG": 34.7,
+        "fatG": 7.8,
+        "fiberG": 5.3,
+        "sugarG": 14.1,
+        "saturatedFatG": 1.1,
+        "sodiumMg": 200.3
+      },
+      "fdc_ids": [
+        "171955",
+        "170457",
+        "170416",
+        "171413"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_sd_peanut_lentils",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesArabCatalog.kt",
+      "title_ar": "يخنة عدس وبامية سودانية بلمسة دكوة خفيفة",
+      "nutrition_per_serving": {
+        "calories": 316,
+        "proteinG": 19.5,
+        "carbsG": 41.3,
+        "fatG": 9.9,
+        "fiberG": 12.1,
+        "sugarG": 15.9,
+        "saturatedFatG": 1.7,
+        "sodiumMg": 118.4
+      },
+      "fdc_ids": [
+        "172420",
+        "172470",
+        "170457",
+        "170000"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_jp_miso_salmon",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "سلمون ياباني مشوي بالميسو مع إدامامي وبروكلي",
+      "nutrition_per_serving": {
+        "calories": 486,
+        "proteinG": 44.3,
+        "carbsG": 35.4,
+        "fatG": 18.4,
+        "fiberG": 6.7,
+        "sugarG": 8.9,
+        "saturatedFatG": 3.2,
+        "sodiumMg": 209.3
+      },
+      "fdc_ids": [
+        "175168",
+        "168411",
+        "170379"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_cn_ginger_chicken",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "دجاج صيني بالزنجبيل والبوك تشوي وفطر شيتاكي",
+      "nutrition_per_serving": {
+        "calories": 324,
+        "proteinG": 45.9,
+        "carbsG": 9.3,
+        "fatG": 9.8,
+        "fiberG": 2.8,
+        "sugarG": 3.0,
+        "saturatedFatG": 2.1,
+        "sodiumMg": 168.7
+      },
+      "fdc_ids": [
+        "171077",
+        "169251",
+        "169961"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_kr_bibimbap_bowl",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "بيبيمباب كوري متوازن بالكيمتشي والبيض",
+      "nutrition_per_serving": {
+        "calories": 407,
+        "proteinG": 37.7,
+        "carbsG": 35.8,
+        "fatG": 12.2,
+        "fiberG": 4.7,
+        "sugarG": 7.5,
+        "saturatedFatG": 4.0,
+        "sodiumMg": 390.0
+      },
+      "fdc_ids": [
+        "171287",
+        "168462",
+        "170393",
+        "169704"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_th_lemongrass_shrimp",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "روبيان تايلاندي بعشب الليمون والريحان",
+      "nutrition_per_serving": {
+        "calories": 366,
+        "proteinG": 39.0,
+        "carbsG": 37.2,
+        "fatG": 7.3,
+        "fiberG": 5.2,
+        "sugarG": 7.4,
+        "saturatedFatG": 1.6,
+        "sodiumMg": 269.1
+      },
+      "fdc_ids": [
+        "175180",
+        "169961",
+        "167747"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_vn_pho_chicken",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "شوربة فو فيتنامية خفيفة بالدجاج والأعشاب",
+      "nutrition_per_serving": {
+        "calories": 364,
+        "proteinG": 42.9,
+        "carbsG": 32.1,
+        "fatG": 4.9,
+        "fiberG": 2.9,
+        "sugarG": 7.8,
+        "saturatedFatG": 1.1,
+        "sodiumMg": 210.5
+      },
+      "fdc_ids": [
+        "171077",
+        "170000",
+        "169961"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_in_tandoori_bowl",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "دجاج تندوري هندي مع عدس الدال الأصفر",
+      "nutrition_per_serving": {
+        "calories": 385,
+        "proteinG": 52.1,
+        "carbsG": 28.0,
+        "fatG": 6.2,
+        "fiberG": 7.9,
+        "sugarG": 13.4,
+        "saturatedFatG": 2.1,
+        "sodiumMg": 189.9
+      },
+      "fdc_ids": [
+        "171077",
+        "172420",
+        "170903"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_pk_chana_tikka",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "شيش تكا باكستاني مع سلطة حمص وكزبرة",
+      "nutrition_per_serving": {
+        "calories": 386,
+        "proteinG": 50.5,
+        "carbsG": 24.4,
+        "fatG": 7.8,
+        "fiberG": 5.9,
+        "sugarG": 12.7,
+        "saturatedFatG": 2.5,
+        "sodiumMg": 164.3
+      },
+      "fdc_ids": [
+        "171077",
+        "173757",
+        "170903",
+        "168409"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_id_gado_tempeh",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "جادو جادو إندونيسي بالتمبيه المشوي وصلصة خفيفة",
+      "nutrition_per_serving": {
+        "calories": 422,
+        "proteinG": 33.6,
+        "carbsG": 22.9,
+        "fatG": 24.1,
+        "fiberG": 10.4,
+        "sugarG": 6.4,
+        "saturatedFatG": 6.2,
+        "sodiumMg": 237.4
+      },
+      "fdc_ids": [
+        "174272",
+        "171287",
+        "172470",
+        "168409"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_it_caprese_chicken",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "دجاج كابريزي إيطالي بالطماطم والريحان والكينوا",
+      "nutrition_per_serving": {
+        "calories": 442,
+        "proteinG": 53.7,
+        "carbsG": 24.3,
+        "fatG": 12.0,
+        "fiberG": 3.7,
+        "sugarG": 9.4,
+        "saturatedFatG": 3.9,
+        "sodiumMg": 719.1
+      },
+      "fdc_ids": [
+        "171077",
+        "170845",
+        "170457",
+        "168917"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_fr_nicoise_salad",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "سلطة نيسواز الفرنسية بالتونة والفاصولياء الخضراء",
+      "nutrition_per_serving": {
+        "calories": 356,
+        "proteinG": 43.9,
+        "carbsG": 10.7,
+        "fatG": 14.9,
+        "fiberG": 4.0,
+        "sugarG": 7.0,
+        "saturatedFatG": 3.5,
+        "sodiumMg": 456.3
+      },
+      "fdc_ids": [
+        "175159",
+        "171287",
+        "170457",
+        "171413"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_es_seafood_paella",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "باييا إسبانية خفيفة بالزعفران والمأكولات البحرية",
+      "nutrition_per_serving": {
+        "calories": 428,
+        "proteinG": 40.0,
+        "carbsG": 49.1,
+        "fatG": 7.5,
+        "fiberG": 5.2,
+        "sugarG": 17.0,
+        "saturatedFatG": 1.0,
+        "sodiumMg": 208.8
+      },
+      "fdc_ids": [
+        "175180",
+        "169704",
+        "170457",
+        "171413"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_gr_souvlaki_tzatziki",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "سوفلاكي يوناني مشوي مع صلصة تزاتزيكي خفيفة",
+      "nutrition_per_serving": {
+        "calories": 450,
+        "proteinG": 54.4,
+        "carbsG": 28.3,
+        "fatG": 11.2,
+        "fiberG": 5.1,
+        "sugarG": 13.2,
+        "saturatedFatG": 3.8,
+        "sodiumMg": 596.0
+      },
+      "fdc_ids": [
+        "171077",
+        "170903",
+        "172716",
+        "168409"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_tr_menemen_eggs",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "منمن تركي بالبيض والطماطم والفلفل المشوي",
+      "nutrition_per_serving": {
+        "calories": 269,
+        "proteinG": 19.6,
+        "carbsG": 10.4,
+        "fatG": 17.0,
+        "fiberG": 2.3,
+        "sugarG": 6.8,
+        "saturatedFatG": 6.6,
+        "sodiumMg": 890.0
+      },
+      "fdc_ids": [
+        "171287",
+        "170457",
+        "173420",
+        "171413"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_de_rye_mustard_salmon",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "سلمون ألماني بالخردل والشبت مع سلطة الملفوف المخمر",
+      "nutrition_per_serving": {
+        "calories": 424,
+        "proteinG": 38.0,
+        "carbsG": 32.0,
+        "fatG": 15.5,
+        "fiberG": 7.6,
+        "sugarG": 1.6,
+        "saturatedFatG": 3.0,
+        "sodiumMg": 813.5
+      },
+      "fdc_ids": [
+        "175168",
+        "172716"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_gb_herb_cod_peas",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "سمك قد بريطاني مخبوز بالأعشاب مع بازلاء النعناع",
+      "nutrition_per_serving": {
+        "calories": 369,
+        "proteinG": 44.7,
+        "carbsG": 40.6,
+        "fatG": 2.6,
+        "fiberG": 8.3,
+        "sugarG": 12.7,
+        "saturatedFatG": 0.4,
+        "sodiumMg": 220.7
+      },
+      "fdc_ids": [
+        "171955",
+        "168483",
+        "171413"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_pt_caldo_verde_fish",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "شوربة كالدو فيردي البرتغالية بالكرنب والسمك المشوي",
+      "nutrition_per_serving": {
+        "calories": 338,
+        "proteinG": 41.0,
+        "carbsG": 18.5,
+        "fatG": 10.6,
+        "fiberG": 5.4,
+        "sugarG": 2.1,
+        "saturatedFatG": 1.5,
+        "sodiumMg": 227.8
+      },
+      "fdc_ids": [
+        "171955",
+        "168462",
+        "171413"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_ch_bircher_muesli",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "بيرشر موسلي سويسري بالشوفان والتفاح والتوت",
+      "nutrition_per_serving": {
+        "calories": 380,
+        "proteinG": 20.3,
+        "carbsG": 50.8,
+        "fatG": 11.1,
+        "fiberG": 9.3,
+        "sugarG": 23.2,
+        "saturatedFatG": 3.3,
+        "sodiumMg": 120.4
+      },
+      "fdc_ids": [
+        "173904",
+        "170903",
+        "171711",
+        "170567"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_se_dill_salmon_rye",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "سلمون إسكندنافي سويدي بالشبت والبطاطا الجديدة",
+      "nutrition_per_serving": {
+        "calories": 394,
+        "proteinG": 37.0,
+        "carbsG": 25.2,
+        "fatG": 15.3,
+        "fiberG": 3.1,
+        "sugarG": 9.7,
+        "saturatedFatG": 3.5,
+        "sodiumMg": 211.4
+      },
+      "fdc_ids": [
+        "175168",
+        "168483",
+        "168409"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_ru_buckwheat_kefir",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "وعاء الحنطة السوداء الروسي مع الفطر والدجاج",
+      "nutrition_per_serving": {
+        "calories": 363,
+        "proteinG": 45.1,
+        "carbsG": 31.9,
+        "fatG": 5.6,
+        "fiberG": 5.5,
+        "sugarG": 9.8,
+        "saturatedFatG": 1.1,
+        "sodiumMg": 178.8
+      },
+      "fdc_ids": [
+        "171077",
+        "169251",
+        "170287"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_ua_beet_bean_borscht",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "حساء بورشت أوكراني غني بالشمندر والفاصولياء",
+      "nutrition_per_serving": {
+        "calories": 234,
+        "proteinG": 14.9,
+        "carbsG": 41.7,
+        "fatG": 1.6,
+        "fiberG": 12.2,
+        "sugarG": 19.9,
+        "saturatedFatG": 0.8,
+        "sodiumMg": 211.1
+      },
+      "fdc_ids": [
+        "173735",
+        "170393",
+        "170903"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_us_turkey_sweetpotato",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "وعاء ديك رومي أمريكي مع بطاطا حلوة وأفوكادو",
+      "nutrition_per_serving": {
+        "calories": 419,
+        "proteinG": 40.1,
+        "carbsG": 32.2,
+        "fatG": 15.1,
+        "fiberG": 8.0,
+        "sugarG": 5.4,
+        "saturatedFatG": 2.9,
+        "sodiumMg": 249.2
+      },
+      "fdc_ids": [
+        "171494",
+        "168483",
+        "171705",
+        "168462"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_mx_blackbean_fajita",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "وعاء فاهيتا مكسيكي بالفاصولياء السوداء والأفوكادو",
+      "nutrition_per_serving": {
+        "calories": 432,
+        "proteinG": 49.8,
+        "carbsG": 31.5,
+        "fatG": 11.2,
+        "fiberG": 12.9,
+        "sugarG": 8.1,
+        "saturatedFatG": 2.0,
+        "sodiumMg": 151.6
+      },
+      "fdc_ids": [
+        "171077",
+        "173735",
+        "171705",
+        "170457"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_ca_wildrice_salmon",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "سلمون كندي بالأرز البري والتوت الأزرق",
+      "nutrition_per_serving": {
+        "calories": 432,
+        "proteinG": 39.3,
+        "carbsG": 34.1,
+        "fatG": 15.2,
+        "fiberG": 4.6,
+        "sugarG": 9.5,
+        "saturatedFatG": 3.5,
+        "sodiumMg": 219.2
+      },
+      "fdc_ids": [
+        "175168",
+        "169747",
+        "168462",
+        "171711"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_br_acai_protein",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "وعاء آساي برازيلي طبيعي بدون سكر بالزبادي وبذور الشيا",
+      "nutrition_per_serving": {
+        "calories": 278,
+        "proteinG": 17.3,
+        "carbsG": 29.9,
+        "fatG": 10.8,
+        "fiberG": 8.8,
+        "sugarG": 16.0,
+        "saturatedFatG": 4.1,
+        "sodiumMg": 137.2
+      },
+      "fdc_ids": [
+        "170903",
+        "173944",
+        "171711",
+        "170554"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_ar_chimichurri_steak",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "شريحة لحم أرجنتينية مشوية مع صلصة التشيميشوري",
+      "nutrition_per_serving": {
+        "calories": 360,
+        "proteinG": 43.1,
+        "carbsG": 9.7,
+        "fatG": 16.2,
+        "fiberG": 3.6,
+        "sugarG": 1.9,
+        "saturatedFatG": 4.3,
+        "sodiumMg": 212.8
+      },
+      "fdc_ids": [
+        "174036",
+        "170416",
+        "171413",
+        "170379"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_pe_quinoa_ceviche",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "طبق بيروفي بالسمك الحمضي والكينوا والبطاطا الحلوة",
+      "nutrition_per_serving": {
+        "calories": 400,
+        "proteinG": 41.6,
+        "carbsG": 42.1,
+        "fatG": 6.8,
+        "fiberG": 5.5,
+        "sugarG": 10.1,
+        "saturatedFatG": 0.8,
+        "sodiumMg": 180.8
+      },
+      "fdc_ids": [
+        "171955",
+        "168917",
+        "168483",
+        "167747"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_co_ajiaco_soup",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "حساء أياكو كولومبي خفيف بالدجاج والذرة والأفوكادو",
+      "nutrition_per_serving": {
+        "calories": 394,
+        "proteinG": 42.0,
+        "carbsG": 30.0,
+        "fatG": 11.7,
+        "fiberG": 6.2,
+        "sugarG": 5.9,
+        "saturatedFatG": 2.1,
+        "sodiumMg": 187.4
+      },
+      "fdc_ids": [
+        "171077",
+        "168483",
+        "171705"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_jm_jerk_mango",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "دجاج جيرك كاريبي مشوي مع سالسا المانجو والكزبرة",
+      "nutrition_per_serving": {
+        "calories": 416,
+        "proteinG": 47.7,
+        "carbsG": 40.6,
+        "fatG": 6.0,
+        "fiberG": 6.5,
+        "sugarG": 2.0,
+        "saturatedFatG": 1.3,
+        "sodiumMg": 156.2
+      },
+      "fdc_ids": [
+        "171077",
+        "169704",
+        "173735"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_et_misir_wat",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "يخنة العدس الإثيوبي ميسير وات بالبربري والسبانخ",
+      "nutrition_per_serving": {
+        "calories": 310,
+        "proteinG": 20.5,
+        "carbsG": 47.6,
+        "fatG": 5.9,
+        "fiberG": 14.0,
+        "sugarG": 15.2,
+        "saturatedFatG": 0.8,
+        "sodiumMg": 184.3
+      },
+      "fdc_ids": [
+        "172420",
+        "168462",
+        "170457",
+        "170000"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_ng_jollof_chicken",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "أرز جولوف نيجيري صحي بالبني والدجاج المشوي",
+      "nutrition_per_serving": {
+        "calories": 404,
+        "proteinG": 44.6,
+        "carbsG": 37.8,
+        "fatG": 6.6,
+        "fiberG": 4.5,
+        "sugarG": 14.4,
+        "saturatedFatG": 1.4,
+        "sodiumMg": 147.4
+      },
+      "fdc_ids": [
+        "171077",
+        "169704",
+        "170457",
+        "170000"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_za_chakalaka_beef",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "تشاكالاكا جنوب أفريقية مع مشوي اللحم الصافي",
+      "nutrition_per_serving": {
+        "calories": 379,
+        "proteinG": 42.2,
+        "carbsG": 23.0,
+        "fatG": 12.3,
+        "fiberG": 6.2,
+        "sugarG": 11.4,
+        "saturatedFatG": 3.2,
+        "sodiumMg": 222.4
+      },
+      "fdc_ids": [
+        "174036",
+        "170393",
+        "171413"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_sn_yassa_fish",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "سمك ياسا سنغالي بالليمون والبصل المكرمل",
+      "nutrition_per_serving": {
+        "calories": 383,
+        "proteinG": 38.6,
+        "carbsG": 35.7,
+        "fatG": 8.7,
+        "fiberG": 3.7,
+        "sugarG": 9.9,
+        "saturatedFatG": 1.9,
+        "sodiumMg": 152.6
+      },
+      "fdc_ids": [
+        "171955",
+        "169704",
+        "170000",
+        "167747"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_au_avocado_dukkah",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "توست أسترالي بالأفوكادو والبيض والدقة المصرية",
+      "nutrition_per_serving": {
+        "calories": 413,
+        "proteinG": 20.2,
+        "carbsG": 30.6,
+        "fatG": 24.2,
+        "fiberG": 8.0,
+        "sugarG": 1.5,
+        "saturatedFatG": 5.1,
+        "sodiumMg": 540.7
+      },
+      "fdc_ids": [
+        "171287",
+        "171705",
+        "172716"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "global_nz_king_salmon_kumara",
+      "source_file": "app/src/main/java/com/example/data/model/GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "سلمون نيوزيلندي مع البطاطا الحلوة كومارا والكيوي",
+      "nutrition_per_serving": {
+        "calories": 447,
+        "proteinG": 37.7,
+        "carbsG": 36.0,
+        "fatG": 17.2,
+        "fiberG": 7.0,
+        "sugarG": 7.7,
+        "saturatedFatG": 3.9,
+        "sodiumMg": 303.8
+      },
+      "fdc_ids": [
+        "175168",
+        "168483",
+        "168462"
+      ],
+      "calculation_method": "summed_structured_ingredients_plus_usda_sr_legacy_micronutrient_ratios",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "imp_001_baked_salmon",
+      "source_file": "app/src/main/assets/nawashef_world_recipes_deduped.json",
+      "title_ar": "سلمون بالفرن",
+      "nutrition_per_serving": {
+        "calories_kcal": 364,
+        "protein_g": 33.6,
+        "carbs_g": 2.6,
+        "fat_g": 23.7,
+        "fiber_g": 0.3,
+        "sugar_g": 0.5,
+        "saturated_fat_g": 4.5,
+        "sodium_mg": 289.1
+      },
+      "fdc_ids": [
+        "175168",
+        "171413",
+        "167747",
+        "169230",
+        "170416",
+        "173468"
+      ],
+      "calculation_method": "exact_gram_ingredient_sum_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "imp_002_banana_pancakes",
+      "source_file": "app/src/main/assets/nawashef_world_recipes_deduped.json",
+      "title_ar": "بان كيك الموز",
+      "nutrition_per_serving": {
+        "calories_kcal": 295,
+        "protein_g": 12.5,
+        "carbs_g": 41.5,
+        "fat_g": 9.7,
+        "fiber_g": 5.9,
+        "sugar_g": 11.2,
+        "saturated_fat_g": 2.4,
+        "sodium_mg": 73.8
+      },
+      "fdc_ids": [
+        "173944",
+        "171287",
+        "173904",
+        "170923",
+        "171413"
+      ],
+      "calculation_method": "exact_gram_ingredient_sum_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "imp_003_chia_pudding",
+      "source_file": "app/src/main/assets/nawashef_world_recipes_deduped.json",
+      "title_ar": "بودينغ الشيا",
+      "nutrition_per_serving": {
+        "calories_kcal": 221,
+        "protein_g": 9.2,
+        "carbs_g": 29.4,
+        "fat_g": 8.6,
+        "fiber_g": 9.2,
+        "sugar_g": 17.6,
+        "saturated_fat_g": 1.6,
+        "sodium_mg": 70.4
+      },
+      "fdc_ids": [
+        "170554",
+        "171265",
+        "169640",
+        "171711"
+      ],
+      "calculation_method": "exact_gram_ingredient_sum_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "imp_004_chicken_biryani",
+      "source_file": "app/src/main/assets/nawashef_world_recipes_deduped.json",
+      "title_ar": "برياني دجاج",
+      "nutrition_per_serving": {
+        "calories_kcal": 464,
+        "protein_g": 41.5,
+        "carbs_g": 48.8,
+        "fat_g": 10.3,
+        "fiber_g": 2.2,
+        "sugar_g": 4.9,
+        "saturated_fat_g": 2.3,
+        "sodium_mg": 305.4
+      },
+      "fdc_ids": [
+        "171477",
+        "168878",
+        "170886",
+        "170000",
+        "170457",
+        "169230",
+        "171413",
+        "170923",
+        "173468"
+      ],
+      "calculation_method": "exact_gram_ingredient_sum_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "imp_005_chicken_fajitas",
+      "source_file": "app/src/main/assets/nawashef_world_recipes_deduped.json",
+      "title_ar": "فاهيتا دجاج",
+      "nutrition_per_serving": {
+        "calories_kcal": 439,
+        "protein_g": 43.3,
+        "carbs_g": 35.1,
+        "fat_g": 13.4,
+        "fiber_g": 6.2,
+        "sugar_g": 6.1,
+        "saturated_fat_g": 2.7,
+        "sodium_mg": 355.9
+      },
+      "fdc_ids": [
+        "171477",
+        "170108",
+        "170000",
+        "174999",
+        "171413",
+        "167747",
+        "170923"
+      ],
+      "calculation_method": "exact_gram_ingredient_sum_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "imp_006_chicken_musakhan",
+      "source_file": "app/src/main/assets/nawashef_world_recipes_deduped.json",
+      "title_ar": "مسخن دجاج",
+      "nutrition_per_serving": {
+        "calories_kcal": 536,
+        "protein_g": 48.0,
+        "carbs_g": 41.3,
+        "fat_g": 20.4,
+        "fiber_g": 6.6,
+        "sugar_g": 4.6,
+        "saturated_fat_g": 3.2,
+        "sodium_mg": 334.1
+      },
+      "fdc_ids": [
+        "171477",
+        "170000",
+        "172688",
+        "171413",
+        "170591",
+        "170923"
+      ],
+      "calculation_method": "exact_gram_ingredient_sum_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "imp_007_chicken_ramen",
+      "source_file": "app/src/main/assets/nawashef_world_recipes_deduped.json",
+      "title_ar": "رامن دجاج",
+      "nutrition_per_serving": {
+        "calories_kcal": 487,
+        "protein_g": 50.9,
+        "carbs_g": 41.5,
+        "fat_g": 11.2,
+        "fiber_g": 2.4,
+        "sugar_g": 3.5,
+        "saturated_fat_g": 3.2,
+        "sodium_mg": 1082.3
+      },
+      "fdc_ids": [
+        "171574",
+        "168928",
+        "171477",
+        "171287",
+        "169251",
+        "169230"
+      ],
+      "calculation_method": "exact_gram_ingredient_sum_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "imp_009_date_energy_bites",
+      "source_file": "app/src/main/assets/nawashef_world_recipes_deduped.json",
+      "title_ar": "كرات التمر",
+      "nutrition_per_serving": {
+        "calories_kcal": 289,
+        "protein_g": 8.0,
+        "carbs_g": 48.5,
+        "fat_g": 9.9,
+        "fiber_g": 6.8,
+        "sugar_g": 27.9,
+        "saturated_fat_g": 2.0,
+        "sodium_mg": 3.9
+      },
+      "fdc_ids": [
+        "168191",
+        "173904",
+        "172470",
+        "169593",
+        "170150"
+      ],
+      "calculation_method": "exact_gram_ingredient_sum_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "imp_010_fattoush",
+      "source_file": "app/src/main/assets/nawashef_world_recipes_deduped.json",
+      "title_ar": "فتوش",
+      "nutrition_per_serving": {
+        "calories_kcal": 149,
+        "protein_g": 3.8,
+        "carbs_g": 19.1,
+        "fat_g": 7.6,
+        "fiber_g": 4.3,
+        "sugar_g": 3.9,
+        "saturated_fat_g": 1.0,
+        "sodium_mg": 101.4
+      },
+      "fdc_ids": [
+        "169247",
+        "168409",
+        "170457",
+        "169276",
+        "172688",
+        "171413",
+        "167747",
+        "170923"
+      ],
+      "calculation_method": "exact_gram_ingredient_sum_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "imp_011_fish_tacos",
+      "source_file": "app/src/main/assets/nawashef_world_recipes_deduped.json",
+      "title_ar": "تاكو سمك",
+      "nutrition_per_serving": {
+        "calories_kcal": 350,
+        "protein_g": 35.5,
+        "carbs_g": 30.3,
+        "fat_g": 10.5,
+        "fiber_g": 4.7,
+        "sugar_g": 4.1,
+        "saturated_fat_g": 2.6,
+        "sodium_mg": 348.1
+      },
+      "fdc_ids": [
+        "175177",
+        "174999",
+        "169975",
+        "170886",
+        "167747",
+        "171413",
+        "170923"
+      ],
+      "calculation_method": "exact_gram_ingredient_sum_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "imp_012_fruit_overnight_oats",
+      "source_file": "app/src/main/assets/nawashef_world_recipes_deduped.json",
+      "title_ar": "شوفان بالفواكه",
+      "nutrition_per_serving": {
+        "calories_kcal": 365,
+        "protein_g": 19.9,
+        "carbs_g": 58.1,
+        "fat_g": 7.2,
+        "fiber_g": 9.9,
+        "sugar_g": 17.6,
+        "saturated_fat_g": 1.6,
+        "sodium_mg": 77.5
+      },
+      "fdc_ids": [
+        "173904",
+        "171265",
+        "170903",
+        "173944",
+        "171711",
+        "170554"
+      ],
+      "calculation_method": "exact_gram_ingredient_sum_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "imp_013_greek_salad",
+      "source_file": "app/src/main/assets/nawashef_world_recipes_deduped.json",
+      "title_ar": "سلطة يونانية",
+      "nutrition_per_serving": {
+        "calories_kcal": 243,
+        "protein_g": 6.5,
+        "carbs_g": 12.8,
+        "fat_g": 19.8,
+        "fiber_g": 2.9,
+        "sugar_g": 7.1,
+        "saturated_fat_g": 6.2,
+        "sodium_mg": 430.9
+      },
+      "fdc_ids": [
+        "168409",
+        "170457",
+        "170000",
+        "169094",
+        "173420",
+        "171413",
+        "167747"
+      ],
+      "calculation_method": "exact_gram_ingredient_sum_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "imp_014_guacamole",
+      "source_file": "app/src/main/assets/nawashef_world_recipes_deduped.json",
+      "title_ar": "غواكامولي",
+      "nutrition_per_serving": {
+        "calories_kcal": 142,
+        "protein_g": 2.2,
+        "carbs_g": 10.1,
+        "fat_g": 11.9,
+        "fiber_g": 6.1,
+        "sugar_g": 2.2,
+        "saturated_fat_g": 1.7,
+        "sodium_mg": 138.8
+      },
+      "fdc_ids": [
+        "171705",
+        "170457",
+        "170000",
+        "167747",
+        "170416",
+        "173468"
+      ],
+      "calculation_method": "exact_gram_ingredient_sum_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "imp_015_harira",
+      "source_file": "app/src/main/assets/nawashef_world_recipes_deduped.json",
+      "title_ar": "حريرة",
+      "nutrition_per_serving": {
+        "calories_kcal": 231,
+        "protein_g": 11.2,
+        "carbs_g": 36.0,
+        "fat_g": 5.9,
+        "fiber_g": 9.7,
+        "sugar_g": 7.7,
+        "saturated_fat_g": 0.8,
+        "sodium_mg": 369.4
+      },
+      "fdc_ids": [
+        "172421",
+        "173757",
+        "170457",
+        "169988",
+        "170000",
+        "171580",
+        "171413",
+        "168928",
+        "170416",
+        "170923"
+      ],
+      "calculation_method": "exact_gram_ingredient_sum_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "imp_016_herb_roasted_chicken",
+      "source_file": "app/src/main/assets/nawashef_world_recipes_deduped.json",
+      "title_ar": "دجاج مشوي بالأعشاب",
+      "nutrition_per_serving": {
+        "calories_kcal": 298,
+        "protein_g": 43.9,
+        "carbs_g": 3.0,
+        "fat_g": 11.3,
+        "fiber_g": 0.6,
+        "sugar_g": 0.4,
+        "saturated_fat_g": 2.3,
+        "sodium_mg": 364.5
+      },
+      "fdc_ids": [
+        "171477",
+        "171413",
+        "167747",
+        "169230",
+        "170923",
+        "173468"
+      ],
+      "calculation_method": "exact_gram_ingredient_sum_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "imp_018_indian_dal",
+      "source_file": "app/src/main/assets/nawashef_world_recipes_deduped.json",
+      "title_ar": "دال عدس",
+      "nutrition_per_serving": {
+        "calories_kcal": 270,
+        "protein_g": 13.9,
+        "carbs_g": 41.1,
+        "fat_g": 6.7,
+        "fiber_g": 7.3,
+        "sugar_g": 4.8,
+        "saturated_fat_g": 0.9,
+        "sodium_mg": 285.4
+      },
+      "fdc_ids": [
+        "172420",
+        "170000",
+        "170457",
+        "169230",
+        "171413",
+        "170923",
+        "171580"
+      ],
+      "calculation_method": "exact_gram_ingredient_sum_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "imp_020_lentil_burger",
+      "source_file": "app/src/main/assets/nawashef_world_recipes_deduped.json",
+      "title_ar": "برغر العدس",
+      "nutrition_per_serving": {
+        "calories_kcal": 244,
+        "protein_g": 13.1,
+        "carbs_g": 37.7,
+        "fat_g": 5.3,
+        "fiber_g": 11.0,
+        "sugar_g": 3.0,
+        "saturated_fat_g": 0.8,
+        "sodium_mg": 5.6
+      },
+      "fdc_ids": [
+        "172421",
+        "173904",
+        "170000",
+        "169230",
+        "171413",
+        "170923"
+      ],
+      "calculation_method": "exact_gram_ingredient_sum_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "imp_022_moroccan_lemon_olive_chicken",
+      "source_file": "app/src/main/assets/nawashef_world_recipes_deduped.json",
+      "title_ar": "دجاج بالليمون والزيتون",
+      "nutrition_per_serving": {
+        "calories_kcal": 346,
+        "protein_g": 44.6,
+        "carbs_g": 8.1,
+        "fat_g": 14.4,
+        "fiber_g": 2.1,
+        "sugar_g": 2.4,
+        "saturated_fat_g": 2.7,
+        "sodium_mg": 255.1
+      },
+      "fdc_ids": [
+        "171477",
+        "170000",
+        "169094",
+        "167747",
+        "169230",
+        "171413",
+        "170923"
+      ],
+      "calculation_method": "exact_gram_ingredient_sum_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "imp_023_moroccan_vegetable_tagine",
+      "source_file": "app/src/main/assets/nawashef_world_recipes_deduped.json",
+      "title_ar": "طاجن خضار",
+      "nutrition_per_serving": {
+        "calories_kcal": 220,
+        "protein_g": 7.0,
+        "carbs_g": 35.1,
+        "fat_g": 6.8,
+        "fiber_g": 7.7,
+        "sugar_g": 8.6,
+        "saturated_fat_g": 0.9,
+        "sodium_mg": 45.5
+      },
+      "fdc_ids": [
+        "170030",
+        "170393",
+        "169291",
+        "173757",
+        "170457",
+        "170000",
+        "171413",
+        "170923"
+      ],
+      "calculation_method": "exact_gram_ingredient_sum_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "imp_025_mushroom_risotto",
+      "source_file": "app/src/main/assets/nawashef_world_recipes_deduped.json",
+      "title_ar": "ريزوتو الفطر",
+      "nutrition_per_serving": {
+        "calories_kcal": 299,
+        "protein_g": 9.5,
+        "carbs_g": 48.8,
+        "fat_g": 7.6,
+        "fiber_g": 1.8,
+        "sugar_g": 3.6,
+        "saturated_fat_g": 4.2,
+        "sodium_mg": 483.3
+      },
+      "fdc_ids": [
+        "169757",
+        "169251",
+        "170000",
+        "171580",
+        "173410",
+        "170848"
+      ],
+      "calculation_method": "exact_gram_ingredient_sum_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "imp_026_pad_thai",
+      "source_file": "app/src/main/assets/nawashef_world_recipes_deduped.json",
+      "title_ar": "باد تاي",
+      "nutrition_per_serving": {
+        "calories_kcal": 397,
+        "protein_g": 31.0,
+        "carbs_g": 40.1,
+        "fat_g": 13.0,
+        "fiber_g": 2.9,
+        "sugar_g": 8.0,
+        "saturated_fat_g": 2.2,
+        "sodium_mg": 372.6
+      },
+      "fdc_ids": [
+        "169745",
+        "175180",
+        "171287",
+        "169205",
+        "172430",
+        "173155",
+        "167747",
+        "171413"
+      ],
+      "calculation_method": "exact_gram_ingredient_sum_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "imp_027_pasta_pomodoro",
+      "source_file": "app/src/main/assets/nawashef_world_recipes_deduped.json",
+      "title_ar": "باستا بصلصة الطماطم",
+      "nutrition_per_serving": {
+        "calories_kcal": 367,
+        "protein_g": 11.0,
+        "carbs_g": 56.9,
+        "fat_g": 10.9,
+        "fiber_g": 4.8,
+        "sugar_g": 4.7,
+        "saturated_fat_g": 1.6,
+        "sodium_mg": 206.2
+      },
+      "fdc_ids": [
+        "168928",
+        "170457",
+        "169230",
+        "171413",
+        "170416",
+        "173468"
+      ],
+      "calculation_method": "exact_gram_ingredient_sum_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "imp_028_quinoa_salad",
+      "source_file": "app/src/main/assets/nawashef_world_recipes_deduped.json",
+      "title_ar": "سلطة الكينوا",
+      "nutrition_per_serving": {
+        "calories_kcal": 337,
+        "protein_g": 12.1,
+        "carbs_g": 48.4,
+        "fat_g": 11.7,
+        "fiber_g": 9.5,
+        "sugar_g": 7.2,
+        "saturated_fat_g": 1.5,
+        "sodium_mg": 23.1
+      },
+      "fdc_ids": [
+        "168917",
+        "173757",
+        "168409",
+        "170457",
+        "170416",
+        "171413",
+        "167747"
+      ],
+      "calculation_method": "exact_gram_ingredient_sum_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "imp_030_stuffed_sweet_potato",
+      "source_file": "app/src/main/assets/nawashef_world_recipes_deduped.json",
+      "title_ar": "بطاطا حلوة محشوة",
+      "nutrition_per_serving": {
+        "calories_kcal": 351,
+        "protein_g": 12.0,
+        "carbs_g": 64.2,
+        "fat_g": 7.3,
+        "fiber_g": 15.8,
+        "sugar_g": 13.4,
+        "saturated_fat_g": 1.0,
+        "sodium_mg": 66.8
+      },
+      "fdc_ids": [
+        "168483",
+        "173735",
+        "168536",
+        "171705",
+        "167747",
+        "170923"
+      ],
+      "calculation_method": "exact_gram_ingredient_sum_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "imp_032_thai_green_curry",
+      "source_file": "app/src/main/assets/nawashef_world_recipes_deduped.json",
+      "title_ar": "كاري أخضر",
+      "nutrition_per_serving": {
+        "calories_kcal": 299,
+        "protein_g": 33.4,
+        "carbs_g": 10.1,
+        "fat_g": 13.6,
+        "fiber_g": 3.0,
+        "sugar_g": 5.7,
+        "saturated_fat_g": 9.1,
+        "sodium_mg": 312.7
+      },
+      "fdc_ids": [
+        "171477",
+        "170171",
+        "171329",
+        "169228",
+        "170108",
+        "170416"
+      ],
+      "calculation_method": "exact_gram_ingredient_sum_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "imp_033_vegetable_sushi_rolls",
+      "source_file": "app/src/main/assets/nawashef_world_recipes_deduped.json",
+      "title_ar": "سوشي خضار",
+      "nutrition_per_serving": {
+        "calories_kcal": 255,
+        "protein_g": 4.7,
+        "carbs_g": 45.4,
+        "fat_g": 6.2,
+        "fiber_g": 4.3,
+        "sugar_g": 2.5,
+        "saturated_fat_g": 1.0,
+        "sodium_mg": 26.4
+      },
+      "fdc_ids": [
+        "169757",
+        "168458",
+        "168409",
+        "171705",
+        "170393",
+        "173470"
+      ],
+      "calculation_method": "exact_gram_ingredient_sum_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "disc_salmon_quinoa",
+      "source_file": "app/src/main/java/com/example/data/model/Phase3DiscoveryEnrichment.kt",
+      "fdc_ids": [
+        "175168",
+        "168917",
+        "168483",
+        "171705",
+        "169387"
+      ],
+      "calculation_method": "gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "disc_chicken_quinoa",
+      "source_file": "app/src/main/java/com/example/data/model/Phase3DiscoveryEnrichment.kt",
+      "fdc_ids": [
+        "171077",
+        "173757",
+        "168917",
+        "170457",
+        "171413"
+      ],
+      "calculation_method": "gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "disc_jordanian_zaatar_labneh",
+      "source_file": "app/src/main/java/com/example/data/model/Phase3DiscoveryEnrichment.kt",
+      "fdc_ids": [
+        "171284",
+        "172716",
+        "171705",
+        "168409",
+        "170148"
+      ],
+      "calculation_method": "gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "disc_berry_yogurt_parfait",
+      "source_file": "app/src/main/java/com/example/data/model/Phase3DiscoveryEnrichment.kt",
+      "fdc_ids": [
+        "170903",
+        "171711",
+        "173904",
+        "170554",
+        "169640"
+      ],
+      "calculation_method": "gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "disc_green_chia_smoothie",
+      "source_file": "app/src/main/java/com/example/data/model/Phase3DiscoveryEnrichment.kt",
+      "fdc_ids": [
+        "168462",
+        "173944",
+        "170554",
+        "173475"
+      ],
+      "calculation_method": "gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "disc_hummus_veggie_snack",
+      "source_file": "app/src/main/java/com/example/data/model/Phase3DiscoveryEnrichment.kt",
+      "fdc_ids": [
+        "173757",
+        "170189",
+        "170393",
+        "168409",
+        "171413"
+      ],
+      "calculation_method": "gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "disc_light_herb_steak_dinner",
+      "source_file": "app/src/main/java/com/example/data/model/Phase3DiscoveryEnrichment.kt",
+      "fdc_ids": [
+        "171494",
+        "170379",
+        "169961",
+        "171413"
+      ],
+      "calculation_method": "gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "disc_shish_tawook_tabbouleh",
+      "source_file": "app/src/main/java/com/example/data/model/Phase3DiscoveryEnrichment.kt",
+      "fdc_ids": [
+        "171077",
+        "170903",
+        "170416",
+        "168917",
+        "170457"
+      ],
+      "calculation_method": "gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "disc_mujadara_lentils",
+      "source_file": "app/src/main/java/com/example/data/model/Phase3DiscoveryEnrichment.kt",
+      "fdc_ids": [
+        "172420",
+        "170287",
+        "170000",
+        "171413"
+      ],
+      "calculation_method": "gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "disc_kofta_tahini_salad",
+      "source_file": "app/src/main/java/com/example/data/model/Phase3DiscoveryEnrichment.kt",
+      "fdc_ids": [
+        "174036",
+        "170416",
+        "170189",
+        "170457"
+      ],
+      "calculation_method": "gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "disc_pistachio_chia_mahalabia",
+      "source_file": "app/src/main/java/com/example/data/model/Phase3DiscoveryEnrichment.kt",
+      "fdc_ids": [
+        "171265",
+        "169698",
+        "170554",
+        "170184",
+        "169640"
+      ],
+      "calculation_method": "gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "disc_stuffed_dates_walnut",
+      "source_file": "app/src/main/java/com/example/data/model/Phase3DiscoveryEnrichment.kt",
+      "fdc_ids": [
+        "168191",
+        "170187",
+        "171320",
+        "170150"
+      ],
+      "calculation_method": "gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "disc_hibiscus_berry_cooler",
+      "source_file": "app/src/main/java/com/example/data/model/Phase3DiscoveryEnrichment.kt",
+      "fdc_ids": [
+        "171711",
+        "167762",
+        "167747"
+      ],
+      "calculation_method": "gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "disc_mint_ayran_kefir",
+      "source_file": "app/src/main/java/com/example/data/model/Phase3DiscoveryEnrichment.kt",
+      "fdc_ids": [
+        "171284",
+        "168409",
+        "173468"
+      ],
+      "calculation_method": "gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "disc_grilled_halloumi_mint",
+      "source_file": "app/src/main/java/com/example/data/model/Phase3DiscoveryEnrichment.kt",
+      "fdc_ids": [
+        "170846",
+        "170457",
+        "171413"
+      ],
+      "calculation_method": "gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "disc_eggwhite_mushroom_omelette",
+      "source_file": "app/src/main/java/com/example/data/model/Phase3DiscoveryEnrichment.kt",
+      "fdc_ids": [
+        "172183",
+        "169251",
+        "168462",
+        "171413"
+      ],
+      "calculation_method": "gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "disc_banana_oat_pancakes",
+      "source_file": "app/src/main/java/com/example/data/model/Phase3DiscoveryEnrichment.kt",
+      "fdc_ids": [
+        "173904",
+        "173944",
+        "171287",
+        "170903",
+        "171711"
+      ],
+      "calculation_method": "gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "disc_caesar_chicken_wrap",
+      "source_file": "app/src/main/java/com/example/data/model/Phase3DiscoveryEnrichment.kt",
+      "fdc_ids": [
+        "171077",
+        "172716",
+        "169247",
+        "170903",
+        "170848"
+      ],
+      "calculation_method": "gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "disc_caprese_quinoa_salad",
+      "source_file": "app/src/main/java/com/example/data/model/Phase3DiscoveryEnrichment.kt",
+      "fdc_ids": [
+        "168917",
+        "170457",
+        "170845",
+        "171413"
+      ],
+      "calculation_method": "gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "disc_mexican_turkey_bowl",
+      "source_file": "app/src/main/java/com/example/data/model/Phase3DiscoveryEnrichment.kt",
+      "fdc_ids": [
+        "171494",
+        "173735",
+        "169998",
+        "171705"
+      ],
+      "calculation_method": "gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "disc_mediterranean_cod_asparagus",
+      "source_file": "app/src/main/java/com/example/data/model/Phase3DiscoveryEnrichment.kt",
+      "fdc_ids": [
+        "171955",
+        "168389",
+        "171413",
+        "170416"
+      ],
+      "calculation_method": "gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "disc_zoodles_walnut_pesto",
+      "source_file": "app/src/main/java/com/example/data/model/Phase3DiscoveryEnrichment.kt",
+      "fdc_ids": [
+        "169291",
+        "171077",
+        "170187",
+        "170457"
+      ],
+      "calculation_method": "gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "disc_dark_choco_almond_bites",
+      "source_file": "app/src/main/java/com/example/data/model/Phase3DiscoveryEnrichment.kt",
+      "fdc_ids": [
+        "173904",
+        "170567",
+        "169593",
+        "169640"
+      ],
+      "calculation_method": "gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "disc_matcha_almond_latte",
+      "source_file": "app/src/main/java/com/example/data/model/Phase3DiscoveryEnrichment.kt",
+      "fdc_ids": [
+        "174832",
+        "171917"
+      ],
+      "calculation_method": "gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "disc_roasted_edamame_almonds",
+      "source_file": "app/src/main/java/com/example/data/model/Phase3DiscoveryEnrichment.kt",
+      "fdc_ids": [
+        "168411",
+        "170567"
+      ],
+      "calculation_method": "gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "PENDING_UNIQUE_IMAGE"
+    },
+    {
+      "recipe_id": "disc_foul_mudammas",
+      "source_file": "app/src/main/java/com/example/data/model/NawashefDiscoveryCatalog.kt",
+      "calculation_method": "flagship_gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "disc_shakshuka_spinach",
+      "source_file": "app/src/main/java/com/example/data/model/NawashefDiscoveryCatalog.kt",
+      "calculation_method": "flagship_gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "disc_healthy_maqluba",
+      "source_file": "app/src/main/java/com/example/data/model/NawashefDiscoveryCatalog.kt",
+      "calculation_method": "flagship_gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "disc_healthy_kabsa",
+      "source_file": "app/src/main/java/com/example/data/model/NawashefDiscoveryCatalog.kt",
+      "calculation_method": "flagship_gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    },
+    {
+      "recipe_id": "disc_arabic_lentil_soup",
+      "source_file": "app/src/main/java/com/example/data/model/NawashefDiscoveryCatalog.kt",
+      "calculation_method": "flagship_gram_weighted_usda_sr_legacy",
+      "calculation_version": "2026.12.25-fdc1",
+      "step_count": 3,
+      "image_status": "VERIFIED"
+    }
+  ]
+}

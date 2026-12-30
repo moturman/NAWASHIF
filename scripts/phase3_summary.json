@@ -1,0 +1,47 @@
+{
+  "version": "2026.12.25-p3",
+  "generated_at_utc": "2026-12-25T14:25:36.938307+00:00",
+  "total_raw_records": 4306,
+  "overlapping_skipped": 7,
+  "total_active_unique_audited": 4299,
+  "batch_count": 43,
+  "status_counts": {
+    "IMAGE_PENDING": 73,
+    "VERIFIED": 31,
+    "REJECTED": 32,
+    "NEEDS_REVIEW": 4163
+  },
+  "status_by_source": {
+    "NawashefDiscoveryCatalog.kt": {
+      "IMAGE_PENDING": 25,
+      "VERIFIED": 5
+    },
+    "GlobalRecipesArabCatalog.kt": {
+      "IMAGE_PENDING": 14
+    },
+    "GlobalRecipesAsiaEuropeCatalog.kt": {
+      "IMAGE_PENDING": 20
+    },
+    "GlobalRecipesAmericasAfricaCatalog.kt": {
+      "IMAGE_PENDING": 14
+    },
+    "nawashef_world_recipes_deduped.json": {
+      "VERIFIED": 26
+    },
+    "nawashef_extended_recipes_ar.json": {
+      "REJECTED": 32,
+      "NEEDS_REVIEW": 4163
+    }
+  },
+  "complete_8field_usda_count": 104,
+  "complete_8field_usda_pct": 2.42,
+  "verified_unique_image_count": 31,
+  "verified_unique_image_pct": 0.72,
+  "extended_unique_base_phrases": 1197,
+  "extended_cyclic_corrupted_rejected": 32,
+  "extended_procedural_redundant_titles": 218,
+  "extended_duplicate_step_template_records": 4195,
+  "human_review_queue_size": 83,
+  "human_approvals_fabricated": 0,
+  "human_approvals_recorded": 0
+}

@@ -1,0 +1,1942 @@
+{
+  "batch_number": 1,
+  "batch_version": "2026.12.25-p3",
+  "status": "COMPLETED",
+  "count": 100,
+  "status_counts": {
+    "IMAGE_PENDING": 73,
+    "VERIFIED": 27
+  },
+  "entries": [
+    {
+      "id": "disc_salmon_quinoa",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_salmon_quinoa",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "175168",
+        "168917",
+        "168483",
+        "171705",
+        "169387"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_chicken_quinoa",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_chicken_quinoa",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171077",
+        "173757",
+        "168917",
+        "170457",
+        "171413"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_jordanian_zaatar_labneh",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_jordanian_zaatar_labneh",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171284",
+        "172716",
+        "171705",
+        "168409",
+        "170148"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_berry_yogurt_parfait",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_berry_yogurt_parfait",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "170903",
+        "171711",
+        "173904",
+        "170554",
+        "169640"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_green_chia_smoothie",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_green_chia_smoothie",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "168462",
+        "173944",
+        "170554",
+        "173475"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_hummus_veggie_snack",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_hummus_veggie_snack",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "173757",
+        "170189",
+        "170393",
+        "168409",
+        "171413"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_light_herb_steak_dinner",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_light_herb_steak_dinner",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171494",
+        "170379",
+        "169961",
+        "171413"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_foul_mudammas",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_foul_mudammas",
+      "publication_status": "VERIFIED",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": true,
+      "image_preview_key": "img_dish_foul_1798208450445",
+      "fdc_ids": [],
+      "audit_issues": [],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_shakshuka_spinach",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_shakshuka_spinach",
+      "publication_status": "VERIFIED",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": true,
+      "image_preview_key": "img_dish_shakshuka_1798208447939",
+      "fdc_ids": [],
+      "audit_issues": [],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_healthy_maqluba",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_healthy_maqluba",
+      "publication_status": "VERIFIED",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": true,
+      "image_preview_key": "img_dish_maqluba_1798208449996",
+      "fdc_ids": [],
+      "audit_issues": [],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_healthy_kabsa",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_healthy_kabsa",
+      "publication_status": "VERIFIED",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": true,
+      "image_preview_key": "img_dish_kabsa_1798208449173",
+      "fdc_ids": [],
+      "audit_issues": [],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_shish_tawook_tabbouleh",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_shish_tawook_tabbouleh",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171077",
+        "170903",
+        "170416",
+        "168917",
+        "170457"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_mujadara_lentils",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_mujadara_lentils",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "172420",
+        "170287",
+        "170000",
+        "171413"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_kofta_tahini_salad",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_kofta_tahini_salad",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "174036",
+        "170416",
+        "170189",
+        "170457"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_arabic_lentil_soup",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_arabic_lentil_soup",
+      "publication_status": "VERIFIED",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": true,
+      "image_preview_key": "img_dish_lentil_soup_1798208449999",
+      "fdc_ids": [],
+      "audit_issues": [],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_pistachio_chia_mahalabia",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_pistachio_chia_mahalabia",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171265",
+        "169698",
+        "170554",
+        "170184",
+        "169640"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_stuffed_dates_walnut",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_stuffed_dates_walnut",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "168191",
+        "170187",
+        "171320",
+        "170150"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_hibiscus_berry_cooler",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_hibiscus_berry_cooler",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171711",
+        "167762",
+        "167747"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_mint_ayran_kefir",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_mint_ayran_kefir",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171284",
+        "168409",
+        "173468"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_grilled_halloumi_mint",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_grilled_halloumi_mint",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "170846",
+        "170457",
+        "171413"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_eggwhite_mushroom_omelette",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_eggwhite_mushroom_omelette",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "172183",
+        "169251",
+        "168462",
+        "171413"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_banana_oat_pancakes",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_banana_oat_pancakes",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "173904",
+        "173944",
+        "171287",
+        "170903",
+        "171711"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_caesar_chicken_wrap",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_caesar_chicken_wrap",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171077",
+        "172716",
+        "169247",
+        "170903",
+        "170848"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_caprese_quinoa_salad",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_caprese_quinoa_salad",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "168917",
+        "170457",
+        "170845",
+        "171413"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_mexican_turkey_bowl",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_mexican_turkey_bowl",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171494",
+        "173735",
+        "169998",
+        "171705"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_mediterranean_cod_asparagus",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_mediterranean_cod_asparagus",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171955",
+        "168389",
+        "171413",
+        "170416"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_zoodles_walnut_pesto",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_zoodles_walnut_pesto",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "169291",
+        "171077",
+        "170187",
+        "170457"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_dark_choco_almond_bites",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_dark_choco_almond_bites",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "173904",
+        "170567",
+        "169593",
+        "169640"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_matcha_almond_latte",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_matcha_almond_latte",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "174832",
+        "171917"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "disc_roasted_edamame_almonds",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_roasted_edamame_almonds",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "168411",
+        "170567"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_jo_freekeh_chicken",
+      "source": "GlobalRecipesArabCatalog.kt",
+      "title_ar": "فريكة أردنية خضراء مع دجاج مشوي بالزعتر",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171077",
+        "170287",
+        "171413",
+        "170416"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_ps_msakhan_fit",
+      "source": "GlobalRecipesArabCatalog.kt",
+      "title_ar": "لفائف مسخن فلسطيني صحي بالسماق والخبز الأسمر",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171077",
+        "170000",
+        "172716",
+        "171413"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_lb_shish_tabbouleh",
+      "source": "GlobalRecipesArabCatalog.kt",
+      "title_ar": "أسياخ شيش طاووق لبناني مع تبولة الكينوا",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171077",
+        "168917",
+        "170416",
+        "171413"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_sy_muhammara_chicken",
+      "source": "GlobalRecipesArabCatalog.kt",
+      "title_ar": "شرائح دجاج حلبي مع صلصة محمرة خفيفة",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171077",
+        "170187",
+        "171413",
+        "170416"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_iq_masgouf_bowl",
+      "source": "GlobalRecipesArabCatalog.kt",
+      "title_ar": "سمك مسكوف عراقي مشوي بالنومي بصرة والسماق",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171955",
+        "170457",
+        "167747",
+        "171413"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_sa_kabsa_light",
+      "source": "GlobalRecipesArabCatalog.kt",
+      "title_ar": "كبسة دجاج سعودية خفيفة بالأرز البني والبهار",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171077",
+        "169704",
+        "170567",
+        "170457"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_ae_khaleeji_machboos_fish",
+      "source": "GlobalRecipesArabCatalog.kt",
+      "title_ar": "مجبوس سمك خليجي بالبزار والزعفران",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171955",
+        "169704",
+        "170000",
+        "171413"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_ye_saltah_chicken",
+      "source": "GlobalRecipesArabCatalog.kt",
+      "title_ar": "سلتة يمنية خفيفة بالحلبة والخضار والدجاج",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171077",
+        "170457",
+        "170000",
+        "171413"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_eg_koshari_protein",
+      "source": "GlobalRecipesArabCatalog.kt",
+      "title_ar": "كشري مصري بروتيني بالعدس الأسود والحمص",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "172420",
+        "173757",
+        "170457",
+        "170000"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_ma_lemon_tagine",
+      "source": "GlobalRecipesArabCatalog.kt",
+      "title_ar": "طاجين مغربي بالدجاج والليمون المخلل والزيتون",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171077",
+        "170000",
+        "171413",
+        "167747"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_tn_shakshuka_tuna",
+      "source": "GlobalRecipesArabCatalog.kt",
+      "title_ar": "شكشوكة تونسية خفيفة بالبيض والهريسة",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "175159",
+        "171287",
+        "170457",
+        "171413"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_dz_chorba_freekeh",
+      "source": "GlobalRecipesArabCatalog.kt",
+      "title_ar": "شربة فريك جزائرية بالدجاج والحمص والكزبرة",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171077",
+        "170287",
+        "173757",
+        "170457"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_ly_barley_fish_soup",
+      "source": "GlobalRecipesArabCatalog.kt",
+      "title_ar": "حساء السمك الليبي بالشعير والكمون",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171955",
+        "170457",
+        "170416",
+        "171413"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_sd_peanut_lentils",
+      "source": "GlobalRecipesArabCatalog.kt",
+      "title_ar": "يخنة عدس وبامية سودانية بلمسة دكوة خفيفة",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "172420",
+        "172470",
+        "170457",
+        "170000"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_jp_miso_salmon",
+      "source": "GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "سلمون ياباني مشوي بالميسو مع إدامامي وبروكلي",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "175168",
+        "168411",
+        "170379"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_cn_ginger_chicken",
+      "source": "GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "دجاج صيني بالزنجبيل والبوك تشوي وفطر شيتاكي",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171077",
+        "169251",
+        "169961"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_kr_bibimbap_bowl",
+      "source": "GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "بيبيمباب كوري متوازن بالكيمتشي والبيض",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171287",
+        "168462",
+        "170393",
+        "169704"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_th_lemongrass_shrimp",
+      "source": "GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "روبيان تايلاندي بعشب الليمون والريحان",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "175180",
+        "169961",
+        "167747"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_vn_pho_chicken",
+      "source": "GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "شوربة فو فيتنامية خفيفة بالدجاج والأعشاب",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171077",
+        "170000",
+        "169961"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_in_tandoori_bowl",
+      "source": "GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "دجاج تندوري هندي مع عدس الدال الأصفر",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171077",
+        "172420",
+        "170903"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_pk_chana_tikka",
+      "source": "GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "شيش تكا باكستاني مع سلطة حمص وكزبرة",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171077",
+        "173757",
+        "170903",
+        "168409"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_id_gado_tempeh",
+      "source": "GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "جادو جادو إندونيسي بالتمبيه المشوي وصلصة خفيفة",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "174272",
+        "171287",
+        "172470",
+        "168409"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_it_caprese_chicken",
+      "source": "GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "دجاج كابريزي إيطالي بالطماطم والريحان والكينوا",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171077",
+        "170845",
+        "170457",
+        "168917"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_fr_nicoise_salad",
+      "source": "GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "سلطة نيسواز الفرنسية بالتونة والفاصولياء الخضراء",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "175159",
+        "171287",
+        "170457",
+        "171413"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_es_seafood_paella",
+      "source": "GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "باييا إسبانية خفيفة بالزعفران والمأكولات البحرية",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "175180",
+        "169704",
+        "170457",
+        "171413"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_gr_souvlaki_tzatziki",
+      "source": "GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "سوفلاكي يوناني مشوي مع صلصة تزاتزيكي خفيفة",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171077",
+        "170903",
+        "172716",
+        "168409"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_tr_menemen_eggs",
+      "source": "GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "منمن تركي بالبيض والطماطم والفلفل المشوي",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171287",
+        "170457",
+        "173420",
+        "171413"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_de_rye_mustard_salmon",
+      "source": "GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "سلمون ألماني بالخردل والشبت مع سلطة الملفوف المخمر",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "175168",
+        "172716"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_gb_herb_cod_peas",
+      "source": "GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "سمك قد بريطاني مخبوز بالأعشاب مع بازلاء النعناع",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171955",
+        "168483",
+        "171413"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_pt_caldo_verde_fish",
+      "source": "GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "شوربة كالدو فيردي البرتغالية بالكرنب والسمك المشوي",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171955",
+        "168462",
+        "171413"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_ch_bircher_muesli",
+      "source": "GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "بيرشر موسلي سويسري بالشوفان والتفاح والتوت",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "173904",
+        "170903",
+        "171711",
+        "170567"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_se_dill_salmon_rye",
+      "source": "GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "سلمون إسكندنافي سويدي بالشبت والبطاطا الجديدة",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "175168",
+        "168483",
+        "168409"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_ru_buckwheat_kefir",
+      "source": "GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "وعاء الحنطة السوداء الروسي مع الفطر والدجاج",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171077",
+        "169251",
+        "170287"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_ua_beet_bean_borscht",
+      "source": "GlobalRecipesAsiaEuropeCatalog.kt",
+      "title_ar": "حساء بورشت أوكراني غني بالشمندر والفاصولياء",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "173735",
+        "170393",
+        "170903"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_us_turkey_sweetpotato",
+      "source": "GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "وعاء ديك رومي أمريكي مع بطاطا حلوة وأفوكادو",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171494",
+        "168483",
+        "171705",
+        "168462"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_mx_blackbean_fajita",
+      "source": "GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "وعاء فاهيتا مكسيكي بالفاصولياء السوداء والأفوكادو",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171077",
+        "173735",
+        "171705",
+        "170457"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_ca_wildrice_salmon",
+      "source": "GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "سلمون كندي بالأرز البري والتوت الأزرق",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "175168",
+        "169747",
+        "168462",
+        "171711"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_br_acai_protein",
+      "source": "GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "وعاء آساي برازيلي طبيعي بدون سكر بالزبادي وبذور الشيا",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "170903",
+        "173944",
+        "171711",
+        "170554"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_ar_chimichurri_steak",
+      "source": "GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "شريحة لحم أرجنتينية مشوية مع صلصة التشيميشوري",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "174036",
+        "170416",
+        "171413",
+        "170379"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_pe_quinoa_ceviche",
+      "source": "GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "طبق بيروفي بالسمك الحمضي والكينوا والبطاطا الحلوة",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171955",
+        "168917",
+        "168483",
+        "167747"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_co_ajiaco_soup",
+      "source": "GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "حساء أياكو كولومبي خفيف بالدجاج والذرة والأفوكادو",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171077",
+        "168483",
+        "171705"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_jm_jerk_mango",
+      "source": "GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "دجاج جيرك كاريبي مشوي مع سالسا المانجو والكزبرة",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171077",
+        "169704",
+        "173735"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_et_misir_wat",
+      "source": "GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "يخنة العدس الإثيوبي ميسير وات بالبربري والسبانخ",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "172420",
+        "168462",
+        "170457",
+        "170000"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_ng_jollof_chicken",
+      "source": "GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "أرز جولوف نيجيري صحي بالبني والدجاج المشوي",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171077",
+        "169704",
+        "170457",
+        "170000"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_za_chakalaka_beef",
+      "source": "GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "تشاكالاكا جنوب أفريقية مع مشوي اللحم الصافي",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "174036",
+        "170393",
+        "171413"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_sn_yassa_fish",
+      "source": "GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "سمك ياسا سنغالي بالليمون والبصل المكرمل",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171955",
+        "169704",
+        "170000",
+        "167747"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_au_avocado_dukkah",
+      "source": "GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "توست أسترالي بالأفوكادو والبيض والدقة المصرية",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "171287",
+        "171705",
+        "172716"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "global_nz_king_salmon_kumara",
+      "source": "GlobalRecipesAmericasAfricaCatalog.kt",
+      "title_ar": "سلمون نيوزيلندي مع البطاطا الحلوة كومارا والكيوي",
+      "publication_status": "IMAGE_PENDING",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": false,
+      "image_preview_key": "",
+      "fdc_ids": [
+        "175168",
+        "168483",
+        "168462"
+      ],
+      "audit_issues": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "phase": "PHASE_3_COMPLETED_NUTRITION_AND_STEPS"
+    },
+    {
+      "id": "imp_001_baked_salmon",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "سلمون بالفرن",
+      "title_en": "Baked Salmon",
+      "publication_status": "VERIFIED",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": true,
+      "image_preview_key": "img_w_baked_salmon_1798208475776",
+      "image_sha256": "ccdc2c63fd37ea3cef9793497203bf593f08fff9c3bf0c4fa0960755a5695bc7",
+      "is_image_ai_generated": true,
+      "fdc_ids": [
+        "175168",
+        "171413",
+        "167747",
+        "169230",
+        "170416",
+        "173468"
+      ],
+      "audit_issues": [],
+      "phase": "PHASE_3_VERIFIED"
+    },
+    {
+      "id": "imp_002_banana_pancakes",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "بان كيك الموز",
+      "title_en": "Banana Pancakes",
+      "publication_status": "VERIFIED",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": true,
+      "image_preview_key": "img_w_banana_pancakes_1798208476033",
+      "image_sha256": "5cff49b8520dd43bc98a3aab3f705667fd23a684bbb80ce9261d86001699375a",
+      "is_image_ai_generated": true,
+      "fdc_ids": [
+        "173944",
+        "171287",
+        "173904",
+        "170923",
+        "171413"
+      ],
+      "audit_issues": [],
+      "phase": "PHASE_3_VERIFIED"
+    },
+    {
+      "id": "imp_003_chia_pudding",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "بودينغ الشيا",
+      "title_en": "Chia Pudding",
+      "publication_status": "VERIFIED",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": true,
+      "image_preview_key": "img_w_chia_pudding_1798208475076",
+      "image_sha256": "ff4b2d5edf06bc95015b4bcab1fc1e5ab2f940f0b18e5c68d27aebd4b7d6e25d",
+      "is_image_ai_generated": true,
+      "fdc_ids": [
+        "170554",
+        "171265",
+        "169640",
+        "171711"
+      ],
+      "audit_issues": [],
+      "phase": "PHASE_3_VERIFIED"
+    },
+    {
+      "id": "imp_004_chicken_biryani",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "برياني دجاج",
+      "title_en": "Chicken Biryani",
+      "publication_status": "VERIFIED",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": true,
+      "image_preview_key": "img_w_chicken_biryani_1798208475422",
+      "image_sha256": "ccda69e80f4694980d5e2f7034e665d692c653cd783cc35c051f9b0dce0abbb1",
+      "is_image_ai_generated": true,
+      "fdc_ids": [
+        "171477",
+        "168878",
+        "170886",
+        "170000",
+        "170457",
+        "169230",
+        "171413",
+        "170923",
+        "173468"
+      ],
+      "audit_issues": [],
+      "phase": "PHASE_3_VERIFIED"
+    },
+    {
+      "id": "imp_005_chicken_fajitas",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "فاهيتا دجاج",
+      "title_en": "Chicken Fajitas",
+      "publication_status": "VERIFIED",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": true,
+      "image_preview_key": "img_w_chicken_fajitas_1798208476257",
+      "image_sha256": "fd53ea06c3f2259fca07df1ebb29a474a3a5375f611d321883a0adb02587de3c",
+      "is_image_ai_generated": true,
+      "fdc_ids": [
+        "171477",
+        "170108",
+        "170000",
+        "174999",
+        "171413",
+        "167747",
+        "170923"
+      ],
+      "audit_issues": [],
+      "phase": "PHASE_3_VERIFIED"
+    },
+    {
+      "id": "imp_006_chicken_musakhan",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "مسخن دجاج",
+      "title_en": "Chicken Musakhan",
+      "publication_status": "VERIFIED",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": true,
+      "image_preview_key": "img_w_chicken_musakhan_1798208479323",
+      "image_sha256": "0a0342156ece5f1ae7fc6f327568430777d5b1353af188b62e82c1943e59a5da",
+      "is_image_ai_generated": true,
+      "fdc_ids": [
+        "171477",
+        "170000",
+        "172688",
+        "171413",
+        "170591",
+        "170923"
+      ],
+      "audit_issues": [],
+      "phase": "PHASE_3_VERIFIED"
+    },
+    {
+      "id": "imp_007_chicken_ramen",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "رامن دجاج",
+      "title_en": "Chicken Ramen",
+      "publication_status": "VERIFIED",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": true,
+      "image_preview_key": "img_w_chicken_ramen_1798208491864",
+      "image_sha256": "47dffff0e7d814855f1ebde26429009c335495556eae6b64a77371b9707a6a7d",
+      "is_image_ai_generated": true,
+      "fdc_ids": [
+        "171574",
+        "168928",
+        "171477",
+        "171287",
+        "169251",
+        "169230"
+      ],
+      "audit_issues": [],
+      "phase": "PHASE_3_VERIFIED"
+    },
+    {
+      "id": "imp_009_date_energy_bites",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "كرات التمر",
+      "title_en": "Date Energy Bites",
+      "publication_status": "VERIFIED",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": true,
+      "image_preview_key": "img_w_date_energy_bites_1798208493339",
+      "image_sha256": "ffec13a0af187506575907da07bd2ab90532e724859262eb4dd3566c7fad68d9",
+      "is_image_ai_generated": true,
+      "fdc_ids": [
+        "168191",
+        "173904",
+        "172470",
+        "169593",
+        "170150"
+      ],
+      "audit_issues": [],
+      "phase": "PHASE_3_VERIFIED"
+    },
+    {
+      "id": "imp_010_fattoush",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "فتوش",
+      "title_en": "Fattoush",
+      "publication_status": "VERIFIED",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": true,
+      "image_preview_key": "img_w_fattoush_1798208491792",
+      "image_sha256": "21c8d7d2913655a59ff179c0956ac5c18a076958447eb7120bb3bf0af69c5ec0",
+      "is_image_ai_generated": true,
+      "fdc_ids": [
+        "169247",
+        "168409",
+        "170457",
+        "169276",
+        "172688",
+        "171413",
+        "167747",
+        "170923"
+      ],
+      "audit_issues": [],
+      "phase": "PHASE_3_VERIFIED"
+    },
+    {
+      "id": "imp_011_fish_tacos",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "تاكو سمك",
+      "title_en": "Fish Tacos",
+      "publication_status": "VERIFIED",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": true,
+      "image_preview_key": "img_w_fish_tacos_1798208491154",
+      "image_sha256": "e0bbaab755cbd6aa875c52e9262f4bf4473a038cb6f9e3c422fc8227672f4e78",
+      "is_image_ai_generated": true,
+      "fdc_ids": [
+        "175177",
+        "174999",
+        "169975",
+        "170886",
+        "167747",
+        "171413",
+        "170923"
+      ],
+      "audit_issues": [],
+      "phase": "PHASE_3_VERIFIED"
+    },
+    {
+      "id": "imp_012_fruit_overnight_oats",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "شوفان بالفواكه",
+      "title_en": "Fruit Overnight Oats",
+      "publication_status": "VERIFIED",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": true,
+      "image_preview_key": "img_w_overnight_oats_1798208493498",
+      "image_sha256": "a613acdf7840923b207b24a363eb955f7d6e8175599663ef304d80f090d0396d",
+      "is_image_ai_generated": true,
+      "fdc_ids": [
+        "173904",
+        "171265",
+        "170903",
+        "173944",
+        "171711",
+        "170554"
+      ],
+      "audit_issues": [],
+      "phase": "PHASE_3_VERIFIED"
+    },
+    {
+      "id": "imp_013_greek_salad",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "سلطة يونانية",
+      "title_en": "Greek Salad",
+      "publication_status": "VERIFIED",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": true,
+      "image_preview_key": "img_w_greek_salad_1798208494619",
+      "image_sha256": "a73753e877789a2db38574642bf2b28f32f4660c675abfe16a4bb3126b0d0f52",
+      "is_image_ai_generated": true,
+      "fdc_ids": [
+        "168409",
+        "170457",
+        "170000",
+        "169094",
+        "173420",
+        "171413",
+        "167747"
+      ],
+      "audit_issues": [],
+      "phase": "PHASE_3_VERIFIED"
+    },
+    {
+      "id": "imp_014_guacamole",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "غواكامولي",
+      "title_en": "Guacamole",
+      "publication_status": "VERIFIED",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": true,
+      "image_preview_key": "img_w_guacamole_1798208492504",
+      "image_sha256": "c33aa77e3878ef94112bdd9f0a8462f7097090406263c46e08749360995727c2",
+      "is_image_ai_generated": true,
+      "fdc_ids": [
+        "171705",
+        "170457",
+        "170000",
+        "167747",
+        "170416",
+        "173468"
+      ],
+      "audit_issues": [],
+      "phase": "PHASE_3_VERIFIED"
+    },
+    {
+      "id": "imp_015_harira",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "حريرة",
+      "title_en": "Harira",
+      "publication_status": "VERIFIED",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": true,
+      "image_preview_key": "img_w_harira_1798208507079",
+      "image_sha256": "6b0490c89f50a9d85ad5a806b829f244883ba8c967ae79bc98705a9c0963822b",
+      "is_image_ai_generated": true,
+      "fdc_ids": [
+        "172421",
+        "173757",
+        "170457",
+        "169988",
+        "170000",
+        "171580",
+        "171413",
+        "168928",
+        "170416",
+        "170923"
+      ],
+      "audit_issues": [],
+      "phase": "PHASE_3_VERIFIED"
+    },
+    {
+      "id": "imp_016_herb_roasted_chicken",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "دجاج مشوي بالأعشاب",
+      "title_en": "Herb Roasted Chicken",
+      "publication_status": "VERIFIED",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": true,
+      "image_preview_key": "img_w_herb_chicken_1798208506215",
+      "image_sha256": "29d107e658ab1bac6ea264033c8692784ff31594d273ef5fdd9a3d2ab8b51f9d",
+      "is_image_ai_generated": true,
+      "fdc_ids": [
+        "171477",
+        "171413",
+        "167747",
+        "169230",
+        "170923",
+        "173468"
+      ],
+      "audit_issues": [],
+      "phase": "PHASE_3_VERIFIED"
+    },
+    {
+      "id": "imp_018_indian_dal",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "دال عدس",
+      "title_en": "Indian Dal",
+      "publication_status": "VERIFIED",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": true,
+      "image_preview_key": "img_w_indian_dal_1798208505829",
+      "image_sha256": "6ec7910c6f31705f9bce5d250a723b4786de4281c122db8f6e0cd8e68514befa",
+      "is_image_ai_generated": true,
+      "fdc_ids": [
+        "172420",
+        "170000",
+        "170457",
+        "169230",
+        "171413",
+        "170923",
+        "171580"
+      ],
+      "audit_issues": [],
+      "phase": "PHASE_3_VERIFIED"
+    },
+    {
+      "id": "imp_020_lentil_burger",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "برغر العدس",
+      "title_en": "Lentil Burger",
+      "publication_status": "VERIFIED",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": true,
+      "image_preview_key": "img_w_lentil_burger_1798208508270",
+      "image_sha256": "92b8aea6c53ab08d55eb01abd44e26ece65ee12ef0900a8fd0e23748063e691c",
+      "is_image_ai_generated": true,
+      "fdc_ids": [
+        "172421",
+        "173904",
+        "170000",
+        "169230",
+        "171413",
+        "170923"
+      ],
+      "audit_issues": [],
+      "phase": "PHASE_3_VERIFIED"
+    },
+    {
+      "id": "imp_022_moroccan_lemon_olive_chicken",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "دجاج بالليمون والزيتون",
+      "title_en": "Moroccan Lemon Olive Chicken",
+      "publication_status": "VERIFIED",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": true,
+      "image_preview_key": "img_w_moroccan_lemon_chicken_1798208508782",
+      "image_sha256": "28ef31abc75f997c998ec034aa813b8ab3fb8ace9883cfc417d315ed276edcb3",
+      "is_image_ai_generated": true,
+      "fdc_ids": [
+        "171477",
+        "170000",
+        "169094",
+        "167747",
+        "169230",
+        "171413",
+        "170923"
+      ],
+      "audit_issues": [],
+      "phase": "PHASE_3_VERIFIED"
+    },
+    {
+      "id": "imp_023_moroccan_vegetable_tagine",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "طاجن خضار",
+      "title_en": "Moroccan Vegetable Tagine",
+      "publication_status": "VERIFIED",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": true,
+      "image_preview_key": "img_w_moroccan_veg_tagine_1798208527694",
+      "image_sha256": "6793118802eee52a497a20442a8e9f1936253c5069ec04b2f6841c17fe1f9ee9",
+      "is_image_ai_generated": true,
+      "fdc_ids": [
+        "170030",
+        "170393",
+        "169291",
+        "173757",
+        "170457",
+        "170000",
+        "171413",
+        "170923"
+      ],
+      "audit_issues": [],
+      "phase": "PHASE_3_VERIFIED"
+    },
+    {
+      "id": "imp_025_mushroom_risotto",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "ريزوتو الفطر",
+      "title_en": "Mushroom Risotto",
+      "publication_status": "VERIFIED",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": true,
+      "image_preview_key": "img_w_mushroom_risotto_1798208509126",
+      "image_sha256": "a7f205b135ace6834382bab6f4e63c7764a10c4ed4e6921177220886219e2243",
+      "is_image_ai_generated": true,
+      "fdc_ids": [
+        "169757",
+        "169251",
+        "170000",
+        "171580",
+        "173410",
+        "170848"
+      ],
+      "audit_issues": [],
+      "phase": "PHASE_3_VERIFIED"
+    },
+    {
+      "id": "imp_026_pad_thai",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "باد تاي",
+      "title_en": "Pad Thai",
+      "publication_status": "VERIFIED",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": true,
+      "image_preview_key": "img_w_pad_thai_1798208541169",
+      "image_sha256": "a60b2a882af03eab11bcf6dd7801b06c4a1c037a3cbc65f6c3ddeffe4e2bf734",
+      "is_image_ai_generated": true,
+      "fdc_ids": [
+        "169745",
+        "175180",
+        "171287",
+        "169205",
+        "172430",
+        "173155",
+        "167747",
+        "171413"
+      ],
+      "audit_issues": [],
+      "phase": "PHASE_3_VERIFIED"
+    },
+    {
+      "id": "imp_027_pasta_pomodoro",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "باستا بصلصة الطماطم",
+      "title_en": "Pasta Pomodoro",
+      "publication_status": "VERIFIED",
+      "has_complete_8field_usda": true,
+      "has_unique_verified_image": true,
+      "image_preview_key": "img_w_pasta_pomodoro_1798208540384",
+      "image_sha256": "4e849276e56ad17c8ebc52847e16c515b45efb0ab469e3fcc14b98cc046a51c9",
+      "is_image_ai_generated": true,
+      "fdc_ids": [
+        "168928",
+        "170457",
+        "169230",
+        "171413",
+        "170416",
+        "173468"
+      ],
+      "audit_issues": [],
+      "phase": "PHASE_3_VERIFIED"
+    }
+  ]
+}

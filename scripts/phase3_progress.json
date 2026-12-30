@@ -1,0 +1,357 @@
+{
+  "version": "2026.12.25-p3",
+  "completed_batches": 43,
+  "total_batches": 43,
+  "batches": [
+    {
+      "batch": 1,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "IMAGE_PENDING": 73,
+        "VERIFIED": 27
+      }
+    },
+    {
+      "batch": 2,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "VERIFIED": 4,
+        "REJECTED": 8,
+        "NEEDS_REVIEW": 88
+      }
+    },
+    {
+      "batch": 3,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 91,
+        "REJECTED": 9
+      }
+    },
+    {
+      "batch": 4,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 93,
+        "REJECTED": 7
+      }
+    },
+    {
+      "batch": 5,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 92,
+        "REJECTED": 8
+      }
+    },
+    {
+      "batch": 6,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 7,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 8,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 9,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 10,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 11,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 12,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 13,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 14,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 15,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 16,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 17,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 18,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 19,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 20,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 21,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 22,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 23,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 24,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 25,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 26,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 27,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 28,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 29,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 30,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 31,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 32,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 33,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 34,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 35,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 36,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 37,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 38,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 39,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 40,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 41,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 42,
+      "count": 100,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 100
+      }
+    },
+    {
+      "batch": 43,
+      "count": 99,
+      "status": "COMPLETED",
+      "status_counts": {
+        "NEEDS_REVIEW": 99
+      }
+    }
+  ]
+}
