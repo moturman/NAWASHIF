@@ -17,12 +17,15 @@ import com.google.android.libraries.identity.googleid.GetSignInWithGoogleOption
 import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential
 import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential.Companion.TYPE_GOOGLE_ID_TOKEN_CREDENTIAL
 import com.google.firebase.Firebase
+import com.google.firebase.FirebaseNetworkException
 import com.google.firebase.auth.FirebaseAuth
+import com.google.firebase.auth.FirebaseAuthException
 import com.google.firebase.auth.FirebaseAuthInvalidCredentialsException
 import com.google.firebase.auth.FirebaseAuthInvalidUserException
 import com.google.firebase.auth.FirebaseUser
 import com.google.firebase.auth.GoogleAuthProvider
 import com.google.firebase.auth.auth
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.NonCancellable
 import kotlinx.coroutines.channels.awaitClose
@@ -94,7 +97,10 @@ fun attemptAutoSignIn(
             } else {
                 onUnauthenticated()
             }
-        } catch (_: Exception) {
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            Log.w(TAG, "Automatic Google sign-in unavailable (${e.javaClass.simpleName})")
             onUnauthenticated()
         }
     }
@@ -138,19 +144,27 @@ fun onGoogleSignInClicked(
                 onAuthError("Unexpected credential type")
             }
         } catch (e: GetCredentialCancellationException) {
-            Log.w(TAG, "Google Sign-In flow cancelled or dismissed: ${e.message}", e)
+            Log.i(TAG, "Google Sign-In flow cancelled or dismissed")
             onAuthCancelled()
         } catch (e: NoCredentialException) {
-            Log.w(TAG, "No Google/Gmail credential available on device: ${e.message}", e)
+            Log.w(TAG, "No Google credential available on device")
             onAuthError(
                 "No Google / Gmail account found on this device. Add a Google account in device settings and try again."
             )
         } catch (e: GetCredentialException) {
-            Log.e(TAG, "Credential Manager error during Google Sign-In", e)
-            onAuthError(e.localizedMessage ?: "Google Sign-In failed (${e.type})")
+            Log.e(TAG, "Credential Manager error during Google Sign-In (${e.type})")
+            onAuthError("Google Sign-In could not start (${e.type}). Please try again.")
+        } catch (e: FirebaseNetworkException) {
+            Log.w(TAG, "Google Sign-In failed because of a network error")
+            onAuthError("Network error. Check your connection and try again.")
+        } catch (e: FirebaseAuthException) {
+            Log.e(TAG, "Firebase rejected Google credentials (${e.errorCode})")
+            onAuthError("Firebase authentication failed (${e.errorCode}). Please try again.")
+        } catch (e: CancellationException) {
+            throw e
         } catch (e: Exception) {
-            Log.e(TAG, "Google Sign-In failed", e)
-            onAuthError(e.localizedMessage ?: "Sign in failed")
+            Log.e(TAG, "Google Sign-In failed (${e.javaClass.simpleName})")
+            onAuthError("Google Sign-In failed. Please try again.")
         }
     }
 }
@@ -164,15 +178,17 @@ suspend fun validateAndRefreshSession(user: FirebaseUser): Boolean {
     return try {
         user.getIdToken(false).await()
         true
-    } catch (e: FirebaseAuthInvalidUserException) {
-        Log.w(TAG, "Persisted Firebase user is invalid or disabled: ${e.message}")
+    } catch (_: FirebaseAuthInvalidUserException) {
+        Log.w(TAG, "Persisted Firebase user is invalid or disabled")
         false
-    } catch (e: FirebaseAuthInvalidCredentialsException) {
-        Log.w(TAG, "Persisted Firebase credentials expired/invalid: ${e.message}")
+    } catch (_: FirebaseAuthInvalidCredentialsException) {
+        Log.w(TAG, "Persisted Firebase credentials expired or invalid")
         false
+    } catch (e: CancellationException) {
+        throw e
     } catch (e: Exception) {
         // Offline or transient network failure must NEVER force-logout a persisted user.
-        Log.d(TAG, "Session token check deferred (likely offline): ${e.message}")
+        Log.d(TAG, "Session token check deferred (${e.javaClass.simpleName})")
         true
     }
 }
@@ -188,12 +204,12 @@ fun signOutUser(
             try {
                 onBeforeSignOut()
             } catch (e: Exception) {
-                Log.w(TAG, "Failed pre-sign-out cleanup: ${e.message}")
+                Log.w(TAG, "Failed pre-sign-out cleanup (${e.javaClass.simpleName})")
             }
             try {
                 credentialManager.clearCredentialState(ClearCredentialStateRequest())
             } catch (e: Exception) {
-                Log.w(TAG, "Failed to clear credential state: ${e.message}")
+                Log.w(TAG, "Failed to clear credential state (${e.javaClass.simpleName})")
             } finally {
                 Firebase.auth.signOut()
                 onSignOutComplete()
