@@ -1,0 +1,529 @@
+{
+  "audit_version": "2026.12.25-qg1",
+  "total_raw_records_discovered": 4306,
+  "overlapping_records_skipped_from_active_pool": 7,
+  "total_active_unique_records_audited": 4299,
+  "unique_ids_active": 4299,
+  "duplicate_ids_active": 0,
+  "unique_step_sequences_active": 198,
+  "total_batches_of_100": 43,
+  "source_raw_counts": {
+    "NawashefDiscoveryCatalog.kt": 30,
+    "GlobalRecipesArabCatalog.kt": 14,
+    "GlobalRecipesAsiaEuropeCatalog.kt": 20,
+    "GlobalRecipesAmericasAfricaCatalog.kt": 14,
+    "nawashef_world_recipes_deduped.json": 33,
+    "nawashef_extended_recipes_ar.json": 4195
+  },
+  "publication_status_counts": {
+    "NEEDS_REVIEW": 4183,
+    "REJECTED": 116
+  },
+  "publication_status_by_source": {
+    "NawashefDiscoveryCatalog.kt": {
+      "NEEDS_REVIEW": 4,
+      "REJECTED": 26
+    },
+    "GlobalRecipesArabCatalog.kt": {
+      "REJECTED": 14
+    },
+    "GlobalRecipesAsiaEuropeCatalog.kt": {
+      "REJECTED": 20
+    },
+    "GlobalRecipesAmericasAfricaCatalog.kt": {
+      "REJECTED": 14
+    },
+    "nawashef_world_recipes_deduped.json": {
+      "REJECTED": 26
+    },
+    "nawashef_extended_recipes_ar.json": {
+      "REJECTED": 16,
+      "NEEDS_REVIEW": 4179
+    }
+  },
+  "issue_counts": {
+    "INCOMPLETE_MICRONUTRITION": 4299,
+    "MISSING_EXACT_QUANTITIES": 4251,
+    "MISSING_IMAGE": 4221,
+    "DUPLICATE_STEP_TEMPLATE": 4195,
+    "GENERIC_REPEATED_FIRST_STEP": 4195,
+    "MISSING_NUTRITION": 4195,
+    "CHICKEN_IDENTITY_MISSING_SIGNATURE_INGREDIENT": 141,
+    "INSUFFICIENT_STEPS": 100,
+    "SHARED_DRAWABLE_PLACEHOLDER": 78,
+    "MAQLUBA_IDENTITY_MISSING_SIGNATURE_TECHNIQUE": 40,
+    "TABBOULEH_IDENTITY_MISSING_SIGNATURE_INGREDIENT": 32,
+    "SALMON_IDENTITY_MISSING_SIGNATURE_INGREDIENT": 30,
+    "ESTIMATED_UNCALCULATED_NUTRITION": 26,
+    "SHAKSHOUKA_IDENTITY_MISSING_SIGNATURE_INGREDIENT": 26,
+    "KABSA_IDENTITY_MISSING_SIGNATURE_INGREDIENT": 26,
+    "MAQLUBA_IDENTITY_MISSING_SIGNATURE_INGREDIENT": 23,
+    "MANSAF_IDENTITY_MISSING_SIGNATURE_INGREDIENT": 20,
+    "SHAKSHOUKA_IDENTITY_FORBIDDEN_INGREDIENT": 16,
+    "MACRO_CALORIE_MISMATCH": 15,
+    "FATTOUSH_IDENTITY_MISSING_SIGNATURE_INGREDIENT": 8,
+    "HUMMUS_IDENTITY_MISSING_SIGNATURE_INGREDIENT": 1
+  },
+  "top_duplicate_step_templates": [
+    {
+      "count": 1050,
+      "preview": "اغسل المكونات وجهزها وقطع ما يلزم | حضر التتبيله او خليط الطهي المناسب | اطه المكونات حتي تنضج تماما مع متابعه القوام | قدم الطبق ساخنا بعد ضبط التوابل"
+    },
+    {
+      "count": 350,
+      "preview": "اغسل الخضروات وجهز المكونات | قطع او اهرس المكونات حسب طبيعه الطبق | اضف التتبيله والتوابل وامزج جيدا | قدم المقبلات مع الخبز او الخضروات"
+    },
+    {
+      "count": 350,
+      "preview": "جهز المكونات وقس الكميات | اخلط المكونات الجافه ثم اضف المكونات الرطبه حسب نوع الحلوي | اطه او اخبز او برد الخليط حتي يصل للقوام المطلوب | اتركه يبرد او يتماسك "
+    },
+    {
+      "count": 350,
+      "preview": "اغسل المكونات وجهزها | ضع المكونات في الخلاط او ابريق التحضير حسب نوع المشروب | اضف السائل والمحلي بالتدريج واضبط النكهه | قدم المشروب باردا او ساخنا حسب الوصفه"
+    },
+    {
+      "count": 24,
+      "preview": "حضر المكونات وقطع الخضروات الي قطع صغيره | سخن مقلاه واضف بيض وبصل مع قليل من الزيت | اضف بقيه المكونات واطه علي نار متوسطه حتي تنضج وتتجانس | قدم الطبق ساخنا م"
+    },
+    {
+      "count": 24,
+      "preview": "حضر المكونات وقطع الخضروات الي قطع صغيره | سخن مقلاه واضف فلفل حلو وزيت زيتون مع قليل من الزيت | اضف بقيه المكونات واطه علي نار متوسطه حتي تنضج وتتجانس | قدم ال"
+    },
+    {
+      "count": 24,
+      "preview": "حضر المكونات وقطع الخضروات الي قطع صغيره | سخن مقلاه واضف خبز وشوفان مع قليل من الزيت | اضف بقيه المكونات واطه علي نار متوسطه حتي تنضج وتتجانس | قدم الطبق ساخنا"
+    },
+    {
+      "count": 24,
+      "preview": "حضر المكونات وقطع الخضروات الي قطع صغيره | سخن مقلاه واضف زعتر وفطر مع قليل من الزيت | اضف بقيه المكونات واطه علي نار متوسطه حتي تنضج وتتجانس | قدم الطبق ساخنا "
+    },
+    {
+      "count": 24,
+      "preview": "حضر المكونات وقطع الخضروات الي قطع صغيره | سخن مقلاه واضف حليب وزعتر مع قليل من الزيت | اضف بقيه المكونات واطه علي نار متوسطه حتي تنضج وتتجانس | قدم الطبق ساخنا"
+    },
+    {
+      "count": 24,
+      "preview": "حضر المكونات وقطع الخضروات الي قطع صغيره | سخن مقلاه واضف سبانخ ولبنه مع قليل من الزيت | اضف بقيه المكونات واطه علي نار متوسطه حتي تنضج وتتجانس | قدم الطبق ساخن"
+    }
+  ],
+  "reused_image_assets": [
+    {
+      "image_key": "R.drawable.food_grilled_bowl_1796849263737",
+      "count": 34
+    },
+    {
+      "image_key": "R.drawable.img_recipe_salmon",
+      "count": 17
+    },
+    {
+      "image_key": "R.drawable.food_avocado_labneh_1796849255502",
+      "count": 10
+    },
+    {
+      "image_key": "R.drawable.food_berry_parfait_1796849255564",
+      "count": 8
+    },
+    {
+      "image_key": "R.drawable.img_slide_community",
+      "count": 4
+    },
+    {
+      "image_key": "R.drawable.img_hero_meal",
+      "count": 3
+    },
+    {
+      "image_key": "R.drawable.img_slide_scanner",
+      "count": 2
+    }
+  ],
+  "duplicate_normalized_titles_count": 0,
+  "duplicate_normalized_title_samples": [],
+  "macro_mismatch_examples": [
+    {
+      "id": "imp_003_chia_pudding",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title": "بودينغ الشيا",
+      "reported_kcal": 290,
+      "macro_kcal": 410.0,
+      "protein_g": 33.0,
+      "carbs_g": 47.0,
+      "fat_g": 10.0,
+      "delta_kcal": 120.0,
+      "pct_error": 41.4
+    },
+    {
+      "id": "imp_004_chicken_biryani",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title": "برياني دجاج",
+      "reported_kcal": 285,
+      "macro_kcal": 424.0,
+      "protein_g": 19.0,
+      "carbs_g": 69.0,
+      "fat_g": 8.0,
+      "delta_kcal": 139.0,
+      "pct_error": 48.8
+    },
+    {
+      "id": "imp_005_chicken_fajitas",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title": "فاهيتا دجاج",
+      "reported_kcal": 285,
+      "macro_kcal": 417.0,
+      "protein_g": 26.0,
+      "carbs_g": 58.0,
+      "fat_g": 9.0,
+      "delta_kcal": 132.0,
+      "pct_error": 46.3
+    },
+    {
+      "id": "imp_007_chicken_ramen",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title": "رامن دجاج",
+      "reported_kcal": 505,
+      "macro_kcal": 376.0,
+      "protein_g": 33.0,
+      "carbs_g": 25.0,
+      "fat_g": 16.0,
+      "delta_kcal": 129.0,
+      "pct_error": 25.5
+    },
+    {
+      "id": "imp_009_date_energy_bites",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title": "كرات التمر",
+      "reported_kcal": 325,
+      "macro_kcal": 415.0,
+      "protein_g": 12.0,
+      "carbs_g": 58.0,
+      "fat_g": 15.0,
+      "delta_kcal": 90.0,
+      "pct_error": 27.7
+    },
+    {
+      "id": "imp_010_fattoush",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title": "فتوش",
+      "reported_kcal": 245,
+      "macro_kcal": 445.0,
+      "protein_g": 26.0,
+      "carbs_g": 47.0,
+      "fat_g": 17.0,
+      "delta_kcal": 200.0,
+      "pct_error": 81.6
+    },
+    {
+      "id": "imp_011_fish_tacos",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title": "تاكو سمك",
+      "reported_kcal": 540,
+      "macro_kcal": 381.0,
+      "protein_g": 12.0,
+      "carbs_g": 36.0,
+      "fat_g": 21.0,
+      "delta_kcal": 159.0,
+      "pct_error": 29.4
+    },
+    {
+      "id": "imp_012_fruit_overnight_oats",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title": "شوفان بالفواكه",
+      "reported_kcal": 545,
+      "macro_kcal": 374.0,
+      "protein_g": 19.0,
+      "carbs_g": 25.0,
+      "fat_g": 22.0,
+      "delta_kcal": 171.0,
+      "pct_error": 31.4
+    },
+    {
+      "id": "imp_013_greek_salad",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title": "سلطة يونانية",
+      "reported_kcal": 325,
+      "macro_kcal": 436.0,
+      "protein_g": 19.0,
+      "carbs_g": 36.0,
+      "fat_g": 24.0,
+      "delta_kcal": 111.0,
+      "pct_error": 34.2
+    },
+    {
+      "id": "imp_015_harira",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title": "حريرة",
+      "reported_kcal": 280,
+      "macro_kcal": 500.0,
+      "protein_g": 33.0,
+      "carbs_g": 47.0,
+      "fat_g": 20.0,
+      "delta_kcal": 220.0,
+      "pct_error": 78.6
+    },
+    {
+      "id": "imp_023_moroccan_vegetable_tagine",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title": "طاجن خضار",
+      "reported_kcal": 465,
+      "macro_kcal": 266.0,
+      "protein_g": 19.0,
+      "carbs_g": 25.0,
+      "fat_g": 10.0,
+      "delta_kcal": 199.0,
+      "pct_error": 42.8
+    },
+    {
+      "id": "imp_027_pasta_pomodoro",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title": "باستا بصلصة الطماطم",
+      "reported_kcal": 325,
+      "macro_kcal": 534.0,
+      "protein_g": 33.0,
+      "carbs_g": 69.0,
+      "fat_g": 14.0,
+      "delta_kcal": 209.0,
+      "pct_error": 64.3
+    },
+    {
+      "id": "imp_028_quinoa_salad",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title": "سلطة الكينوا",
+      "reported_kcal": 225,
+      "macro_kcal": 532.0,
+      "protein_g": 19.0,
+      "carbs_g": 69.0,
+      "fat_g": 20.0,
+      "delta_kcal": 307.0,
+      "pct_error": 136.4
+    },
+    {
+      "id": "imp_030_stuffed_sweet_potato",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title": "بطاطا حلوة محشوة",
+      "reported_kcal": 475,
+      "macro_kcal": 353.0,
+      "protein_g": 12.0,
+      "carbs_g": 47.0,
+      "fat_g": 13.0,
+      "delta_kcal": 122.0,
+      "pct_error": 25.7
+    },
+    {
+      "id": "imp_032_thai_green_curry",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title": "كاري أخضر",
+      "reported_kcal": 430,
+      "macro_kcal": 560.0,
+      "protein_g": 19.0,
+      "carbs_g": 58.0,
+      "fat_g": 28.0,
+      "delta_kcal": 130.0,
+      "pct_error": 30.2
+    }
+  ],
+  "identity_failure_examples": [
+    {
+      "id": "NW-0001",
+      "title": "شكشوكة بالخضار",
+      "rule": "SHAKSHOUKA_IDENTITY",
+      "reason": "forbidden_ingredient",
+      "ingredients": [
+        "بيض",
+        "بصل",
+        "جبنة",
+        "خبز",
+        "شوفان"
+      ]
+    },
+    {
+      "id": "NW-0002",
+      "title": "شكشوكة بالجبنة",
+      "rule": "SHAKSHOUKA_IDENTITY",
+      "reason": "missing_signature_ingredient",
+      "ingredients": [
+        "فلفل حلو",
+        "زيت زيتون",
+        "حليب",
+        "زعتر",
+        "فطر"
+      ]
+    },
+    {
+      "id": "NW-0003",
+      "title": "شكشوكة بالزعتر",
+      "rule": "SHAKSHOUKA_IDENTITY",
+      "reason": "missing_signature_ingredient",
+      "ingredients": [
+        "خبز",
+        "شوفان",
+        "سبانخ",
+        "لبنة",
+        "أفوكادو"
+      ]
+    },
+    {
+      "id": "NW-0003",
+      "title": "شكشوكة بالزعتر",
+      "rule": "SHAKSHOUKA_IDENTITY",
+      "reason": "forbidden_ingredient",
+      "ingredients": [
+        "خبز",
+        "شوفان",
+        "سبانخ",
+        "لبنة",
+        "أفوكادو"
+      ]
+    },
+    {
+      "id": "NW-0005",
+      "title": "شكشوكة بالفطر",
+      "rule": "SHAKSHOUKA_IDENTITY",
+      "reason": "missing_signature_ingredient",
+      "ingredients": [
+        "لبنة",
+        "أفوكادو",
+        "طماطم",
+        "فلفل حلو",
+        "زيت زيتون"
+      ]
+    },
+    {
+      "id": "NW-0006",
+      "title": "شكشوكة بالأعشاب",
+      "rule": "SHAKSHOUKA_IDENTITY",
+      "reason": "forbidden_ingredient",
+      "ingredients": [
+        "بيض",
+        "بصل",
+        "جبنة",
+        "خبز",
+        "شوفان"
+      ]
+    },
+    {
+      "id": "NW-0007",
+      "title": "شكشوكة بالطماطم",
+      "rule": "SHAKSHOUKA_IDENTITY",
+      "reason": "missing_signature_ingredient",
+      "ingredients": [
+        "فلفل حلو",
+        "زيت زيتون",
+        "حليب",
+        "زعتر",
+        "فطر"
+      ]
+    },
+    {
+      "id": "NW-0008",
+      "title": "شكشوكة بالحبوب الكاملة",
+      "rule": "SHAKSHOUKA_IDENTITY",
+      "reason": "missing_signature_ingredient",
+      "ingredients": [
+        "خبز",
+        "شوفان",
+        "سبانخ",
+        "لبنة",
+        "أفوكادو"
+      ]
+    },
+    {
+      "id": "NW-0008",
+      "title": "شكشوكة بالحبوب الكاملة",
+      "rule": "SHAKSHOUKA_IDENTITY",
+      "reason": "forbidden_ingredient",
+      "ingredients": [
+        "خبز",
+        "شوفان",
+        "سبانخ",
+        "لبنة",
+        "أفوكادو"
+      ]
+    },
+    {
+      "id": "NW-0010",
+      "title": "شكشوكة على الطريقة المتوسطية",
+      "rule": "SHAKSHOUKA_IDENTITY",
+      "reason": "missing_signature_ingredient",
+      "ingredients": [
+        "لبنة",
+        "أفوكادو",
+        "طماطم",
+        "فلفل حلو",
+        "زيت زيتون"
+      ]
+    },
+    {
+      "id": "NW-0101",
+      "title": "شكشوكة بالخضار مع سبانخ",
+      "rule": "SHAKSHOUKA_IDENTITY",
+      "reason": "missing_signature_ingredient",
+      "ingredients": [
+        "زيت زيتون",
+        "حليب",
+        "زعتر",
+        "فطر",
+        "خيار"
+      ]
+    },
+    {
+      "id": "NW-0102",
+      "title": "شكشوكة بالجبنة مع بصل",
+      "rule": "SHAKSHOUKA_IDENTITY",
+      "reason": "missing_signature_ingredient",
+      "ingredients": [
+        "شوفان",
+        "سبانخ",
+        "لبنة",
+        "أفوكادو",
+        "طماطم"
+      ]
+    },
+    {
+      "id": "NW-0102",
+      "title": "شكشوكة بالجبنة مع بصل",
+      "rule": "SHAKSHOUKA_IDENTITY",
+      "reason": "forbidden_ingredient",
+      "ingredients": [
+        "شوفان",
+        "سبانخ",
+        "لبنة",
+        "أفوكادو",
+        "طماطم"
+      ]
+    },
+    {
+      "id": "NW-0103",
+      "title": "شكشوكة بالزعتر مع زعتر",
+      "rule": "SHAKSHOUKA_IDENTITY",
+      "reason": "missing_signature_ingredient",
+      "ingredients": [
+        "لبنة",
+        "أفوكادو",
+        "طماطم",
+        "فلفل حلو",
+        "زيت زيتون"
+      ]
+    },
+    {
+      "id": "NW-0104",
+      "title": "شكشوكة بالسبانخ مع طماطم",
+      "rule": "SHAKSHOUKA_IDENTITY",
+      "reason": "forbidden_ingredient",
+      "ingredients": [
+        "بيض",
+        "بصل",
+        "جبنة",
+        "خبز",
+        "شوفان"
+      ]
+    }
+  ],
+  "overlapping_world_json_ids": [
+    "imp_008_chicken_tikka",
+    "imp_017_hummus",
+    "imp_019_koshari",
+    "imp_021_lentil_soup",
+    "imp_024_mujadara",
+    "imp_029_shakshuka",
+    "imp_031_tabbouleh"
+  ]
+}

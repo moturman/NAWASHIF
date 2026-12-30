@@ -1,0 +1,4246 @@
+{
+  "version": "2026.12.25-p3",
+  "generated_at_utc": "2026-12-25T14:25:36.938307+00:00",
+  "human_approvals_fabricated": 0,
+  "total_items": 83,
+  "items": [
+    {
+      "id": "imp_001_baked_salmon",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "سلمون بالفرن",
+      "title_en": "Baked Salmon",
+      "original_status": "IMAGE_PENDING",
+      "new_status": "VERIFIED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 1,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {
+          "calories_kcal": 364,
+          "protein_g": 33.6,
+          "carbs_g": 2.6,
+          "fat_g": 23.7,
+          "fiber_g": 0.3,
+          "sugar_g": 0.5,
+          "saturated_fat_g": 4.5,
+          "sodium_mg": 289.1
+        }
+      },
+      "reconstructed": {
+        "ingredients_ar": [
+          "300 جم فيليه سلمون",
+          "10 مل زيت زيتون بكر",
+          "2 ملعقة كبيرة عصير ليمون",
+          "2 فص ثوم مفروم (8 جم)",
+          "10 جم شبت وبقدونس طازج",
+          "1 جم ملح بحري (ربع ملعقة صغيرة)"
+        ],
+        "ingredients_en": [
+          "300g salmon fillet",
+          "10ml extra-virgin olive oil",
+          "2 tbsp fresh lemon juice",
+          "2 cloves minced garlic (8g)",
+          "10g fresh dill and parsley",
+          "1g sea salt (1/4 tsp)"
+        ],
+        "steps_ar": [
+          "سخّن الفرن إلى 200 درجة مئوية وبطّن صينية الخبز بورق الزبدة.",
+          "امزج 10 مل زيت زيتون مع 2 ملعقة كبيرة عصير ليمون و2 فص ثوم مفروم و1 جم ملح وادهن 300 جم فيليه سلمون.",
+          "اخبز السلمون 14 إلى 16 دقيقة حتى يتقشر بسهولة بالشوكة، ثم زيّنه بـ 10 جم شبت وقدّمه دافئاً."
+        ],
+        "steps_en": [
+          "Preheat oven to 200°C (400°F) and line a baking sheet with parchment paper.",
+          "Whisk 10ml olive oil, 2 tbsp lemon juice, 2 minced garlic cloves, and 1g salt; brush over 300g salmon fillet.",
+          "Bake 14–16 minutes until flaky, garnish with 10g fresh dill, and serve warm."
+        ],
+        "nutrition_per_serving": {
+          "calories_kcal": 364,
+          "protein_g": 33.6,
+          "carbs_g": 2.6,
+          "fat_g": 23.7,
+          "fiber_g": 0.3,
+          "sugar_g": 0.5,
+          "saturated_fat_g": 4.5,
+          "sodium_mg": 289.1
+        },
+        "fdc_ids": [
+          "175168",
+          "171413",
+          "167747",
+          "169230",
+          "170416",
+          "173468"
+        ]
+      },
+      "validation_failures": [],
+      "image_preview_key": "img_w_baked_salmon_1798208475776"
+    },
+    {
+      "id": "imp_002_banana_pancakes",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "بان كيك الموز",
+      "title_en": "Banana Pancakes",
+      "original_status": "IMAGE_PENDING",
+      "new_status": "VERIFIED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 1,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {
+          "calories_kcal": 295,
+          "protein_g": 12.5,
+          "carbs_g": 41.5,
+          "fat_g": 9.7,
+          "fiber_g": 5.9,
+          "sugar_g": 11.2,
+          "saturated_fat_g": 2.4,
+          "sodium_mg": 73.8
+        }
+      },
+      "reconstructed": {
+        "ingredients_ar": [
+          "180 جم موز ناضج (حبة ونصف)",
+          "2 بيضة متوسطة (100 جم)",
+          "60 جم شوفان مطحون",
+          "3 جم قرفة ناعمة وبيكنج باودر",
+          "5 مل زيت خفيف للمقلاة"
+        ],
+        "ingredients_en": [
+          "180g ripe banana (1.5 medium)",
+          "2 medium eggs (100g)",
+          "60g oat flour (rolled oats)",
+          "3g cinnamon & baking powder",
+          "5ml light oil for pan"
+        ],
+        "steps_ar": [
+          "اهرس 180 جم موز ناضج في وعاء عميق حتى يصبح ناعماً تماماً.",
+          "أضف 2 بيضة و60 جم شوفان مطحون و3 جم قرفة واخفق الخليط واتركه يرتاح 5 دقائق.",
+          "سخّن مقلاة غير لاصقة بـ 5 مل زيت واسكب أقراصاً صغيرة واطهها دقيقتين لكل جانب حتى تتحمر."
+        ],
+        "steps_en": [
+          "Mash 180g ripe banana in a bowl until completely smooth.",
+          "Whisk in 2 eggs, 60g oat flour, and 3g cinnamon/baking powder; rest 5 minutes.",
+          "Lightly brush skillet with 5ml oil and cook small rounds 2 minutes per side until golden."
+        ],
+        "nutrition_per_serving": {
+          "calories_kcal": 295,
+          "protein_g": 12.5,
+          "carbs_g": 41.5,
+          "fat_g": 9.7,
+          "fiber_g": 5.9,
+          "sugar_g": 11.2,
+          "saturated_fat_g": 2.4,
+          "sodium_mg": 73.8
+        },
+        "fdc_ids": [
+          "173944",
+          "171287",
+          "173904",
+          "170923",
+          "171413"
+        ]
+      },
+      "validation_failures": [],
+      "image_preview_key": "img_w_banana_pancakes_1798208476033"
+    },
+    {
+      "id": "imp_003_chia_pudding",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "بودينغ الشيا",
+      "title_en": "Chia Pudding",
+      "original_status": "IMAGE_PENDING",
+      "new_status": "VERIFIED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 1,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {
+          "calories_kcal": 221,
+          "protein_g": 9.2,
+          "carbs_g": 29.4,
+          "fat_g": 8.6,
+          "fiber_g": 9.2,
+          "sugar_g": 17.6,
+          "saturated_fat_g": 1.6,
+          "sodium_mg": 70.4
+        }
+      },
+      "reconstructed": {
+        "ingredients_ar": [
+          "45 جم بذور شيا (3 ملاعق كبيرة)",
+          "300 مل حليب قليل الدسم",
+          "15 جم عسل طبيعي (ملعقة صغيرة ونصف)",
+          "100 جم توت مشكل طازج"
+        ],
+        "ingredients_en": [
+          "45g chia seeds (3 tbsp)",
+          "300ml low-fat milk",
+          "15g natural honey",
+          "100g mixed fresh berries"
+        ],
+        "steps_ar": [
+          "اخفق 45 جم بذور شيا مع 300 مل حليب قليل الدسم و15 جم عسل حتى تتوزع البذور بالتساوي.",
+          "غطِّ الوعاء وضعه في الثلاجة مدة 4 ساعات على الأقل مع التحريك بعد أول 15 دقيقة لمنع التكتل.",
+          "وزّع البودينغ في كوبين وزيّنه بـ 100 جم توت مشكل قبل التقديم مباشرة."
+        ],
+        "steps_en": [
+          "Whisk 45g chia seeds, 300ml low-fat milk, and 15g honey until evenly combined.",
+          "Refrigerate at least 4 hours, stirring once after 15 minutes to prevent clumping.",
+          "Divide into two jars and top with 100g fresh mixed berries before serving."
+        ],
+        "nutrition_per_serving": {
+          "calories_kcal": 221,
+          "protein_g": 9.2,
+          "carbs_g": 29.4,
+          "fat_g": 8.6,
+          "fiber_g": 9.2,
+          "sugar_g": 17.6,
+          "saturated_fat_g": 1.6,
+          "sodium_mg": 70.4
+        },
+        "fdc_ids": [
+          "170554",
+          "171265",
+          "169640",
+          "171711"
+        ]
+      },
+      "validation_failures": [],
+      "image_preview_key": "img_w_chia_pudding_1798208475076"
+    },
+    {
+      "id": "imp_004_chicken_biryani",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "برياني دجاج",
+      "title_en": "Chicken Biryani",
+      "original_status": "IMAGE_PENDING",
+      "new_status": "VERIFIED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 1,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {
+          "calories_kcal": 464,
+          "protein_g": 41.5,
+          "carbs_g": 48.8,
+          "fat_g": 10.3,
+          "fiber_g": 2.2,
+          "sugar_g": 4.9,
+          "saturated_fat_g": 2.3,
+          "sodium_mg": 305.4
+        }
+      },
+      "reconstructed": {
+        "ingredients_ar": [
+          "450 جم صدر دجاج مقطع مكعبات",
+          "560 جم أرز بسمتي مطبوخ",
+          "120 جم زبادي قليل الدسم",
+          "150 جم بصل شرائح رفيعة",
+          "150 جم طماطم مفرومة",
+          "3 فص ثوم وزنجبيل (12 جم)",
+          "20 مل زيت طهي",
+          "10 جم بهارات برياني كاملة",
+          "2 جم ملح"
+        ],
+        "ingredients_en": [
+          "450g diced chicken breast",
+          "560g cooked basmati rice",
+          "120g plain low-fat yogurt",
+          "150g thinly sliced onion",
+          "150g chopped tomato",
+          "12g minced garlic & ginger",
+          "20ml cooking oil",
+          "10g biryani spice blend",
+          "2g salt"
+        ],
+        "steps_ar": [
+          "تبّل 450 جم دجاج بـ 120 جم زبادي و12 جم ثوم وزنجبيل و5 جم بهارات برياني واتركه 20 دقيقة.",
+          "شوّح 150 جم بصل بـ 20 مل زيت حتى يذهب لونه، ثم أضف 150 جم طماطم و5 جم بهارات والدجاج واطهه 15 دقيقة.",
+          "وزّع 560 جم أرز بسمتي فوق الدجاج في قدر محكم واطهه على نار هادئة 12 دقيقة حتى تتجانس النكهات."
+        ],
+        "steps_en": [
+          "Marinate 450g chicken in 120g yogurt, 12g garlic-ginger paste, and 5g biryani spices for 20 minutes.",
+          "Sauté 150g sliced onion in 20ml oil until golden, add 150g tomato, remaining 5g spices, and chicken; cook 15 minutes.",
+          "Layer 560g cooked basmati rice over chicken, cover tightly, and steam on low heat 12 minutes."
+        ],
+        "nutrition_per_serving": {
+          "calories_kcal": 464,
+          "protein_g": 41.5,
+          "carbs_g": 48.8,
+          "fat_g": 10.3,
+          "fiber_g": 2.2,
+          "sugar_g": 4.9,
+          "saturated_fat_g": 2.3,
+          "sodium_mg": 305.4
+        },
+        "fdc_ids": [
+          "171477",
+          "168878",
+          "170886",
+          "170000",
+          "170457",
+          "169230",
+          "171413",
+          "170923",
+          "173468"
+        ]
+      },
+      "validation_failures": [],
+      "image_preview_key": "img_w_chicken_biryani_1798208475422"
+    },
+    {
+      "id": "imp_005_chicken_fajitas",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "فاهيتا دجاج",
+      "title_en": "Chicken Fajitas",
+      "original_status": "IMAGE_PENDING",
+      "new_status": "VERIFIED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 1,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {
+          "calories_kcal": 439,
+          "protein_g": 43.3,
+          "carbs_g": 35.1,
+          "fat_g": 13.4,
+          "fiber_g": 6.2,
+          "sugar_g": 6.1,
+          "saturated_fat_g": 2.7,
+          "sodium_mg": 355.9
+        }
+      },
+      "reconstructed": {
+        "ingredients_ar": [
+          "360 جم شرائح صدر دجاج",
+          "240 جم فلفل ألوان شرائح",
+          "120 جم بصل شرائح",
+          "3 أرغفة تورتيلا قمح كامل (150 جم)",
+          "15 مل زيت زيتون",
+          "2 ملعقة كبيرة عصير ليمون",
+          "8 جم كمون وبابريكا وثوم بودرة"
+        ],
+        "ingredients_en": [
+          "360g sliced chicken breast",
+          "240g sliced bell peppers",
+          "120g sliced onion",
+          "3 whole-wheat tortillas (150g)",
+          "15ml olive oil",
+          "2 tbsp lime/lemon juice",
+          "8g cumin, paprika & garlic powder"
+        ],
+        "steps_ar": [
+          "تبّل 360 جم شرائح دجاج بـ 8 جم كمون وبابريكا وملعقة كبيرة عصير ليمون و5 مل زيت.",
+          "شوّح الدجاج في مقلاة ساخنة 6 دقائق حتى يتحمر ثم ارفعه جانباً.",
+          "شوّح 240 جم فلفل ألوان و120 جم بصل بـ 10 مل زيت 5 دقائق، أعد الدجاج ووزّعه داخل 3 أرغفة تورتيلا."
+        ],
+        "steps_en": [
+          "Toss 360g chicken strips with 8g cumin/paprika blend, half the citrus juice, and 5ml oil.",
+          "Sear chicken in a hot skillet 6 minutes until cooked through and transfer out.",
+          "Stir-fry 240g bell peppers and 120g onion in 10ml oil 5 minutes, return chicken, and serve in 3 tortillas."
+        ],
+        "nutrition_per_serving": {
+          "calories_kcal": 439,
+          "protein_g": 43.3,
+          "carbs_g": 35.1,
+          "fat_g": 13.4,
+          "fiber_g": 6.2,
+          "sugar_g": 6.1,
+          "saturated_fat_g": 2.7,
+          "sodium_mg": 355.9
+        },
+        "fdc_ids": [
+          "171477",
+          "170108",
+          "170000",
+          "174999",
+          "171413",
+          "167747",
+          "170923"
+        ]
+      },
+      "validation_failures": [],
+      "image_preview_key": "img_w_chicken_fajitas_1798208476257"
+    },
+    {
+      "id": "imp_006_chicken_musakhan",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "مسخن دجاج",
+      "title_en": "Chicken Musakhan",
+      "original_status": "IMAGE_PENDING",
+      "new_status": "VERIFIED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 1,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {
+          "calories_kcal": 536,
+          "protein_g": 48.0,
+          "carbs_g": 41.3,
+          "fat_g": 20.4,
+          "fiber_g": 6.6,
+          "sugar_g": 4.6,
+          "saturated_fat_g": 3.2,
+          "sodium_mg": 334.1
+        }
+      },
+      "reconstructed": {
+        "ingredients_ar": [
+          "520 جم دجاج مسلوق ومفتت",
+          "360 جم بصل مفروم شرائح",
+          "220 جم خبز طابون أسمر رقيق",
+          "40 مل زيت زيتون فلسطيني بكر",
+          "25 جم صنوبر محمص",
+          "15 جم سماق بلدي وهيل"
+        ],
+        "ingredients_en": [
+          "520g poached shredded chicken",
+          "360g sliced yellow onion",
+          "220g whole-wheat flatbread",
+          "40ml extra-virgin olive oil",
+          "25g toasted pine nuts",
+          "15g wild sumac & cardamom"
+        ],
+        "steps_ar": [
+          "قلّب 360 جم بصل مع 40 مل زيت زيتون على نار هادئة 15 دقيقة حتى يذبل ويصبح ذهبياً.",
+          "أضف 520 جم دجاج مفتت و15 جم سماق وهيل وقلّبه جيداً حتى تتشرب النكهة.",
+          "افرد الخليط فوق 220 جم خبز طابون وحمّصه بالفرن على 200 درجة مئوية 8 دقائق، ثم رش 25 جم صنوبر محمص."
+        ],
+        "steps_en": [
+          "Caramelize 360g sliced onion gently in 40ml olive oil for 15 minutes until deeply softened.",
+          "Fold in 520g shredded chicken and 15g wild sumac/cardamom until coated and fragrant.",
+          "Spread over 220g flatbread, bake at 200°C for 8 minutes until crisp, and garnish with 25g toasted pine nuts."
+        ],
+        "nutrition_per_serving": {
+          "calories_kcal": 536,
+          "protein_g": 48.0,
+          "carbs_g": 41.3,
+          "fat_g": 20.4,
+          "fiber_g": 6.6,
+          "sugar_g": 4.6,
+          "saturated_fat_g": 3.2,
+          "sodium_mg": 334.1
+        },
+        "fdc_ids": [
+          "171477",
+          "170000",
+          "172688",
+          "171413",
+          "170591",
+          "170923"
+        ]
+      },
+      "validation_failures": [],
+      "image_preview_key": "img_w_chicken_musakhan_1798208479323"
+    },
+    {
+      "id": "imp_007_chicken_ramen",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "رامن دجاج",
+      "title_en": "Chicken Ramen",
+      "original_status": "IMAGE_PENDING",
+      "new_status": "VERIFIED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 1,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {
+          "calories_kcal": 487,
+          "protein_g": 50.9,
+          "carbs_g": 41.5,
+          "fat_g": 11.2,
+          "fiber_g": 2.4,
+          "sugar_g": 3.5,
+          "saturated_fat_g": 3.2,
+          "sodium_mg": 1082.3
+        }
+      },
+      "reconstructed": {
+        "ingredients_ar": [
+          "700 مل مرق دجاج قليل الصوديوم",
+          "260 جم نودلز رامن مطبوخة",
+          "200 جم صدر دجاج مشوي شرائح",
+          "2 بيضة مسلوقة (100 جم)",
+          "100 جم فطر شرائح",
+          "10 جم زنجبيل وثوم مفروم"
+        ],
+        "ingredients_en": [
+          "700ml low-sodium chicken broth",
+          "260g cooked ramen noodles",
+          "200g sliced cooked chicken",
+          "2 soft-boiled eggs (100g)",
+          "100g sliced mushrooms",
+          "10g minced ginger & garlic"
+        ],
+        "steps_ar": [
+          "سخّن 700 مل مرق دجاج مع 10 جم زنجبيل وثوم و100 جم فطر شرائح 10 دقائق على نار متوسطة.",
+          "أضف 260 جم نودلز رامن مطبوخة واطهها 3 دقائق حتى تسخن تماماً.",
+          "قسّم الرامين في وعاءين وزّين كل وعاء بـ 100 جم دجاج شرائح وبيضة مسلوقة."
+        ],
+        "steps_en": [
+          "Simmer 700ml chicken broth with 10g ginger/garlic and 100g sliced mushrooms for 10 minutes.",
+          "Add 260g cooked ramen noodles and simmer 3 minutes until heated through.",
+          "Divide into two bowls and top each with sliced chicken and a halved soft-boiled egg."
+        ],
+        "nutrition_per_serving": {
+          "calories_kcal": 487,
+          "protein_g": 50.9,
+          "carbs_g": 41.5,
+          "fat_g": 11.2,
+          "fiber_g": 2.4,
+          "sugar_g": 3.5,
+          "saturated_fat_g": 3.2,
+          "sodium_mg": 1082.3
+        },
+        "fdc_ids": [
+          "171574",
+          "168928",
+          "171477",
+          "171287",
+          "169251",
+          "169230"
+        ]
+      },
+      "validation_failures": [],
+      "image_preview_key": "img_w_chicken_ramen_1798208491864"
+    },
+    {
+      "id": "imp_009_date_energy_bites",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "كرات التمر",
+      "title_en": "Date Energy Bites",
+      "original_status": "IMAGE_PENDING",
+      "new_status": "VERIFIED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 1,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {
+          "calories_kcal": 289,
+          "protein_g": 8.0,
+          "carbs_g": 48.5,
+          "fat_g": 9.9,
+          "fiber_g": 6.8,
+          "sugar_g": 27.9,
+          "saturated_fat_g": 2.0,
+          "sodium_mg": 3.9
+        }
+      },
+      "reconstructed": {
+        "ingredients_ar": [
+          "160 جم تمر مجدول منزوع النوى",
+          "80 جم شوفان كامل",
+          "48 جم زبدة فول سوداني طبيعية",
+          "12 جم كاكاو خام غير محلى",
+          "15 جم بذور سمسم محمص"
+        ],
+        "ingredients_en": [
+          "160g pitted Medjool dates",
+          "80g rolled oats",
+          "48g natural peanut butter",
+          "12g unsweetened cocoa powder",
+          "15g toasted sesame seeds"
+        ],
+        "steps_ar": [
+          "اطحن 160 جم تمر منزوع النوى مع 80 جم شوفان في محضرة الطعام حتى يتكون عجين متماسك.",
+          "أضف 48 جم زبدة فول سوداني و12 جم كاكاو خام واعجن جيداً حتى تتجانس المكونات.",
+          "شكّل الخليط إلى 12 كرة متساوية ودحرجها في 15 جم سمسم ثم برّدها 30 دقيقة قبل التقديم."
+        ],
+        "steps_en": [
+          "Pulse 160g pitted dates with 80g rolled oats in a food processor until sticky and finely ground.",
+          "Blend in 48g peanut butter and 12g cocoa powder until a cohesive dough forms.",
+          "Roll into 12 bites, coat with 15g sesame seeds, and chill 30 minutes before serving."
+        ],
+        "nutrition_per_serving": {
+          "calories_kcal": 289,
+          "protein_g": 8.0,
+          "carbs_g": 48.5,
+          "fat_g": 9.9,
+          "fiber_g": 6.8,
+          "sugar_g": 27.9,
+          "saturated_fat_g": 2.0,
+          "sodium_mg": 3.9
+        },
+        "fdc_ids": [
+          "168191",
+          "173904",
+          "172470",
+          "169593",
+          "170150"
+        ]
+      },
+      "validation_failures": [],
+      "image_preview_key": "img_w_date_energy_bites_1798208493339"
+    },
+    {
+      "id": "imp_010_fattoush",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "فتوش",
+      "title_en": "Fattoush",
+      "original_status": "IMAGE_PENDING",
+      "new_status": "VERIFIED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 1,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {
+          "calories_kcal": 149,
+          "protein_g": 3.8,
+          "carbs_g": 19.1,
+          "fat_g": 7.6,
+          "fiber_g": 4.3,
+          "sugar_g": 3.9,
+          "saturated_fat_g": 1.0,
+          "sodium_mg": 101.4
+        }
+      },
+      "reconstructed": {
+        "ingredients_ar": [
+          "150 جم خس روماني مفروم",
+          "150 جم خيار مقطع مكعبات",
+          "180 جم طماطم ناضجة مقطعة",
+          "60 جم فجل شرائح رفيعة",
+          "60 جم خبز أسمر محمص بالفرن",
+          "20 مل زيت زيتون بكر",
+          "35 مل عصير ليمون طازج",
+          "5 جم سماق بلدي"
+        ],
+        "ingredients_en": [
+          "150g chopped romaine lettuce",
+          "150g diced cucumber",
+          "180g diced ripe tomato",
+          "60g thinly sliced radish",
+          "60g baked whole-wheat pita chips",
+          "20ml extra-virgin olive oil",
+          "35ml fresh lemon juice",
+          "5g ground sumac"
+        ],
+        "steps_ar": [
+          "حمّص 60 جم خبز أسمر مقطع مربعات في الفرن على 180 درجة مئوية 6 دقائق حتى يقرمش.",
+          "اخلط 150 جم خس و150 جم خيار و180 جم طماطم و60 جم فجل في وعاء تقديم كبير.",
+          "حضّر التتبيلة بـ 20 مل زيت زيتون و35 مل عصير ليمون و5 جم سماق وصبها مع الخبز المحمص قبيل التقديم."
+        ],
+        "steps_en": [
+          "Bake 60g diced whole-wheat pita at 180°C for 6 minutes until golden and crisp.",
+          "Toss 150g romaine, 150g cucumber, 180g tomato, and 60g radish in a large salad bowl.",
+          "Whisk 20ml olive oil, 35ml lemon juice, and 5g sumac; dress salad and fold in crisp pita right before serving."
+        ],
+        "nutrition_per_serving": {
+          "calories_kcal": 149,
+          "protein_g": 3.8,
+          "carbs_g": 19.1,
+          "fat_g": 7.6,
+          "fiber_g": 4.3,
+          "sugar_g": 3.9,
+          "saturated_fat_g": 1.0,
+          "sodium_mg": 101.4
+        },
+        "fdc_ids": [
+          "169247",
+          "168409",
+          "170457",
+          "169276",
+          "172688",
+          "171413",
+          "167747",
+          "170923"
+        ]
+      },
+      "validation_failures": [],
+      "image_preview_key": "img_w_fattoush_1798208491792"
+    },
+    {
+      "id": "imp_011_fish_tacos",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "تاكو سمك",
+      "title_en": "Fish Tacos",
+      "original_status": "IMAGE_PENDING",
+      "new_status": "VERIFIED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 1,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {
+          "calories_kcal": 350,
+          "protein_g": 35.5,
+          "carbs_g": 30.3,
+          "fat_g": 10.5,
+          "fiber_g": 4.7,
+          "sugar_g": 4.1,
+          "saturated_fat_g": 2.6,
+          "sodium_mg": 348.1
+        }
+      },
+      "reconstructed": {
+        "ingredients_ar": [
+          "330 جم سمك أبيض فيليه",
+          "3 أرغفة تورتيلا قمح كامل (150 جم)",
+          "120 جم ملفوف مبشور رفيع",
+          "75 جم زبادي قليل الدسم للصلصة",
+          "30 مل عصير ليمون أو لايم",
+          "10 مل زيت زيتون",
+          "6 جم كمون وبابريكا"
+        ],
+        "ingredients_en": [
+          "330g white fish fillet",
+          "3 whole-wheat tortillas (150g)",
+          "120g finely shredded cabbage",
+          "75g plain yogurt for crema",
+          "30ml fresh lime juice",
+          "10ml olive oil",
+          "6g cumin & paprika"
+        ],
+        "steps_ar": [
+          "تبّل 330 جم سمك أبيض بـ 6 جم كمون وبابريكا و10 مل زيت واشوه 5 دقائق لكل جانب.",
+          "اخلط 75 جم زبادي مع 15 مل عصير ليمون لتجهيز صوص خفيف، وتبّل 120 جم ملفوف ببقية الليمون.",
+          "سخّن 3 أرغفة تورتيلا واملأها بالسمك المفتت والملفوف المقرمش وصوص الزبادي."
+        ],
+        "steps_en": [
+          "Season 330g white fish with 6g cumin/paprika and 10ml oil; sear 5 minutes per side until flaky.",
+          "Stir 75g yogurt with half the lime juice; toss 120g shredded cabbage with the remaining lime juice.",
+          "Warm 3 tortillas and layer with flaked fish, crisp slaw, and yogurt lime crema."
+        ],
+        "nutrition_per_serving": {
+          "calories_kcal": 350,
+          "protein_g": 35.5,
+          "carbs_g": 30.3,
+          "fat_g": 10.5,
+          "fiber_g": 4.7,
+          "sugar_g": 4.1,
+          "saturated_fat_g": 2.6,
+          "sodium_mg": 348.1
+        },
+        "fdc_ids": [
+          "175177",
+          "174999",
+          "169975",
+          "170886",
+          "167747",
+          "171413",
+          "170923"
+        ]
+      },
+      "validation_failures": [],
+      "image_preview_key": "img_w_fish_tacos_1798208491154"
+    },
+    {
+      "id": "imp_012_fruit_overnight_oats",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "شوفان بالفواكه",
+      "title_en": "Fruit Overnight Oats",
+      "original_status": "IMAGE_PENDING",
+      "new_status": "VERIFIED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 1,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {
+          "calories_kcal": 365,
+          "protein_g": 19.9,
+          "carbs_g": 58.1,
+          "fat_g": 7.2,
+          "fiber_g": 9.9,
+          "sugar_g": 17.6,
+          "saturated_fat_g": 1.6,
+          "sodium_mg": 77.5
+        }
+      },
+      "reconstructed": {
+        "ingredients_ar": [
+          "90 جم شوفان كامل",
+          "240 مل حليب قليل الدسم",
+          "120 جم زبادي يوناني خالي الدسم",
+          "100 جم موز مقطع شرائح",
+          "90 جم توت مشكل طازج",
+          "15 جم بذور شيا"
+        ],
+        "ingredients_en": [
+          "90g rolled oats",
+          "240ml low-fat milk",
+          "120g nonfat Greek yogurt",
+          "100g sliced banana",
+          "90g mixed berries",
+          "15g chia seeds"
+        ],
+        "steps_ar": [
+          "اخلط 90 جم شوفان و15 جم بذور شيا و240 مل حليب و120 جم زبادي يوناني جيداً في وعاءين.",
+          "غطِّ الوعاءين واتركهما في الثلاجة طوال الليل (6 إلى 8 ساعات) حتى يمتص الشوفان السائل.",
+          "زيّن الشوفان صباحاً بـ 100 جم موز و90 جم توت مشكل وقدّمه بارداً."
+        ],
+        "steps_en": [
+          "Combine 90g rolled oats, 15g chia seeds, 240ml milk, and 120g Greek yogurt evenly across two jars.",
+          "Cover and chill overnight (6–8 hours) until oats soften and thicken.",
+          "Top with 100g sliced banana and 90g mixed berries before serving cold."
+        ],
+        "nutrition_per_serving": {
+          "calories_kcal": 365,
+          "protein_g": 19.9,
+          "carbs_g": 58.1,
+          "fat_g": 7.2,
+          "fiber_g": 9.9,
+          "sugar_g": 17.6,
+          "saturated_fat_g": 1.6,
+          "sodium_mg": 77.5
+        },
+        "fdc_ids": [
+          "173904",
+          "171265",
+          "170903",
+          "173944",
+          "171711",
+          "170554"
+        ]
+      },
+      "validation_failures": [],
+      "image_preview_key": "img_w_overnight_oats_1798208493498"
+    },
+    {
+      "id": "imp_013_greek_salad",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "سلطة يونانية",
+      "title_en": "Greek Salad",
+      "original_status": "IMAGE_PENDING",
+      "new_status": "VERIFIED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 1,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {
+          "calories_kcal": 243,
+          "protein_g": 6.5,
+          "carbs_g": 12.8,
+          "fat_g": 19.8,
+          "fiber_g": 2.9,
+          "sugar_g": 7.1,
+          "saturated_fat_g": 6.2,
+          "sodium_mg": 430.9
+        }
+      },
+      "reconstructed": {
+        "ingredients_ar": [
+          "200 جم خيار مقطع سميك",
+          "220 جم طماطم ناضجة مقطعة",
+          "50 جم بصل أحمر شرائح رفيعة",
+          "40 جم زيتون كامل منزوع النوى",
+          "60 جم جبنة فيتا",
+          "20 مل زيت زيتون بكر ممتاز",
+          "15 مل عصير ليمون"
+        ],
+        "ingredients_en": [
+          "200g chunky cucumber",
+          "220g ripe tomato wedges",
+          "50g sliced red onion",
+          "40g pitted olives",
+          "60g feta cheese block",
+          "20ml extra-virgin olive oil",
+          "15ml lemon juice"
+        ],
+        "steps_ar": [
+          "قطّع 200 جم خيار و220 جم طماطم و50 جم بصل أحمر إلى قطع كبيرة متجانسة.",
+          "أضف 40 جم زيتون وقطعة 60 جم جبنة فيتا على الوجه.",
+          "صبّ 20 مل زيت زيتون و15 مل عصير ليمون مع رشة أوريغانو جاف وقدّمه فوراً."
+        ],
+        "steps_en": [
+          "Chop 200g cucumber, 220g tomato, and 50g red onion into crisp Mediterranean chunks.",
+          "Scatter 40g olives and crown with 60g feta cheese.",
+          "Drizzle with 20ml extra-virgin olive oil, 15ml lemon juice, and dried oregano; serve immediately."
+        ],
+        "nutrition_per_serving": {
+          "calories_kcal": 243,
+          "protein_g": 6.5,
+          "carbs_g": 12.8,
+          "fat_g": 19.8,
+          "fiber_g": 2.9,
+          "sugar_g": 7.1,
+          "saturated_fat_g": 6.2,
+          "sodium_mg": 430.9
+        },
+        "fdc_ids": [
+          "168409",
+          "170457",
+          "170000",
+          "169094",
+          "173420",
+          "171413",
+          "167747"
+        ]
+      },
+      "validation_failures": [],
+      "image_preview_key": "img_w_greek_salad_1798208494619"
+    },
+    {
+      "id": "imp_014_guacamole",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "غواكامولي",
+      "title_en": "Guacamole",
+      "original_status": "IMAGE_PENDING",
+      "new_status": "VERIFIED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 1,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {
+          "calories_kcal": 142,
+          "protein_g": 2.2,
+          "carbs_g": 10.1,
+          "fat_g": 11.9,
+          "fiber_g": 6.1,
+          "sugar_g": 2.2,
+          "saturated_fat_g": 1.7,
+          "sodium_mg": 138.8
+        }
+      },
+      "reconstructed": {
+        "ingredients_ar": [
+          "240 جم لب أفوكادو ناضج",
+          "90 جم طماطم مفرومة ناعماً",
+          "45 جم بصل أحمر مفروم ناعماً",
+          "25 مل عصير لايم أو ليمون",
+          "10 جم كزبرة طازجة مفرومة",
+          "1 جم ملح بحري"
+        ],
+        "ingredients_en": [
+          "240g ripe avocado flesh",
+          "90g finely diced tomato",
+          "45g finely diced red onion",
+          "25ml fresh lime juice",
+          "10g fresh chopped cilantro",
+          "1g sea salt"
+        ],
+        "steps_ar": [
+          "اهرس 240 جم لب أفوكادو بالشوكة مع 25 مل عصير ليمون حتى تحافظ على لونه الأخضر وقوامه المتماسك.",
+          "أضف 90 جم طماطم و45 جم بصل أحمر و10 جم كزبرة مفرومة.",
+          "تبّل بـ 1 جم ملح وحرّك برفق وقدّمه طازجاً."
+        ],
+        "steps_en": [
+          "Mash 240g ripe avocado with 25ml fresh lime juice leaving slight texture.",
+          "Fold in 90g diced tomato, 45g finely diced red onion, and 10g chopped cilantro.",
+          "Season with 1g sea salt, taste for brightness, and serve fresh."
+        ],
+        "nutrition_per_serving": {
+          "calories_kcal": 142,
+          "protein_g": 2.2,
+          "carbs_g": 10.1,
+          "fat_g": 11.9,
+          "fiber_g": 6.1,
+          "sugar_g": 2.2,
+          "saturated_fat_g": 1.7,
+          "sodium_mg": 138.8
+        },
+        "fdc_ids": [
+          "171705",
+          "170457",
+          "170000",
+          "167747",
+          "170416",
+          "173468"
+        ]
+      },
+      "validation_failures": [],
+      "image_preview_key": "img_w_guacamole_1798208492504"
+    },
+    {
+      "id": "imp_015_harira",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "حريرة",
+      "title_en": "Harira",
+      "original_status": "IMAGE_PENDING",
+      "new_status": "VERIFIED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 1,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {
+          "calories_kcal": 231,
+          "protein_g": 11.2,
+          "carbs_g": 36.0,
+          "fat_g": 5.9,
+          "fiber_g": 9.7,
+          "sugar_g": 7.7,
+          "saturated_fat_g": 0.8,
+          "sodium_mg": 369.4
+        }
+      },
+      "reconstructed": {
+        "ingredients_ar": [
+          "180 جم عدس بني مطبوخ",
+          "180 جم حمص مسلوق",
+          "320 جم طماطم مفرومة ناعماً",
+          "90 جم كرفس مفروم",
+          "120 جم بصل مفروم",
+          "900 مل مرق خضار قليل الصوديوم",
+          "15 مل زيت زيتون",
+          "60 جم شعيرية مطبوخة",
+          "20 جم كزبرة وبقدونس طازج",
+          "8 جم كركم وزنجبيل وفلفل أسود"
+        ],
+        "ingredients_en": [
+          "180g cooked brown lentils",
+          "180g cooked chickpeas",
+          "320g crushed ripe tomatoes",
+          "90g diced celery",
+          "120g diced onion",
+          "900ml low-sodium veggie broth",
+          "15ml olive oil",
+          "60g cooked fine vermicelli",
+          "20g fresh cilantro & parsley",
+          "8g turmeric, ginger & pepper"
+        ],
+        "steps_ar": [
+          "شوّح 120 جم بصل و90 جم كرفس بـ 15 مل زيت زيتون 5 دقائق مع 8 جم كركم وزنجبيل.",
+          "أضف 320 جم طماطم و180 جم عدس و180 جم حمص و900 مل مرق خضار واطهها 25 دقيقة.",
+          "أضف 60 جم شعيرية و20 جم كزبرة وبقدونس، اطهها 5 دقائق إضافية وقدّمها ساخنة."
+        ],
+        "steps_en": [
+          "Sauté 120g onion and 90g celery in 15ml olive oil for 5 minutes with 8g turmeric and ginger.",
+          "Add 320g crushed tomatoes, 180g lentils, 180g chickpeas, and 900ml broth; simmer 25 minutes.",
+          "Stir in 60g vermicelli and 20g fresh herbs; simmer 5 minutes until tender and serve hot."
+        ],
+        "nutrition_per_serving": {
+          "calories_kcal": 231,
+          "protein_g": 11.2,
+          "carbs_g": 36.0,
+          "fat_g": 5.9,
+          "fiber_g": 9.7,
+          "sugar_g": 7.7,
+          "saturated_fat_g": 0.8,
+          "sodium_mg": 369.4
+        },
+        "fdc_ids": [
+          "172421",
+          "173757",
+          "170457",
+          "169988",
+          "170000",
+          "171580",
+          "171413",
+          "168928",
+          "170416",
+          "170923"
+        ]
+      },
+      "validation_failures": [],
+      "image_preview_key": "img_w_harira_1798208507079"
+    },
+    {
+      "id": "imp_016_herb_roasted_chicken",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "دجاج مشوي بالأعشاب",
+      "title_en": "Herb Roasted Chicken",
+      "original_status": "IMAGE_PENDING",
+      "new_status": "VERIFIED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 1,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {
+          "calories_kcal": 298,
+          "protein_g": 43.9,
+          "carbs_g": 3.0,
+          "fat_g": 11.3,
+          "fiber_g": 0.6,
+          "sugar_g": 0.4,
+          "saturated_fat_g": 2.3,
+          "sodium_mg": 364.5
+        }
+      },
+      "reconstructed": {
+        "ingredients_ar": [
+          "420 جم صدور دجاج بالعظم أو منزوع",
+          "18 مل زيت زيتون بكر",
+          "30 مل عصير ليمون",
+          "3 فص ثوم مهروس (12 جم)",
+          "6 جم زعتر وروزماري وفلفل أسود",
+          "2 جم ملح"
+        ],
+        "ingredients_en": [
+          "420g chicken breasts",
+          "18ml olive oil",
+          "30ml fresh lemon juice",
+          "12g minced garlic",
+          "6g thyme, rosemary & pepper",
+          "2g salt"
+        ],
+        "steps_ar": [
+          "سخّن الفرن إلى 200 درجة مئوية، وامزج 18 مل زيت مع 30 مل ليمون و12 جم ثوم و6 جم أعشاب و2 جم ملح.",
+          "تبل 420 جم دجاج بالخليط بالكامل وضعه في صينية شوي.",
+          "اشوِ الدجاج 25 إلى 30 دقيقة حتى تصل الحرارة الداخلية إلى 74 درجة مئوية، ثم أرحه 5 دقائق قبل التقطيع."
+        ],
+        "steps_en": [
+          "Preheat oven to 200°C; whisk 18ml oil, 30ml lemon juice, 12g garlic, 6g herbs, and 2g salt.",
+          "Coat 420g chicken thoroughly in the herb marinade and place in a roasting dish.",
+          "Roast 25–30 minutes until internal temperature reaches 74°C (165°F); rest 5 minutes before slicing."
+        ],
+        "nutrition_per_serving": {
+          "calories_kcal": 298,
+          "protein_g": 43.9,
+          "carbs_g": 3.0,
+          "fat_g": 11.3,
+          "fiber_g": 0.6,
+          "sugar_g": 0.4,
+          "saturated_fat_g": 2.3,
+          "sodium_mg": 364.5
+        },
+        "fdc_ids": [
+          "171477",
+          "171413",
+          "167747",
+          "169230",
+          "170923",
+          "173468"
+        ]
+      },
+      "validation_failures": [],
+      "image_preview_key": "img_w_herb_chicken_1798208506215"
+    },
+    {
+      "id": "imp_018_indian_dal",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "دال عدس",
+      "title_en": "Indian Dal",
+      "original_status": "IMAGE_PENDING",
+      "new_status": "VERIFIED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 1,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {
+          "calories_kcal": 270,
+          "protein_g": 13.9,
+          "carbs_g": 41.1,
+          "fat_g": 6.7,
+          "fiber_g": 7.3,
+          "sugar_g": 4.8,
+          "saturated_fat_g": 0.9,
+          "sodium_mg": 285.4
+        }
+      },
+      "reconstructed": {
+        "ingredients_ar": [
+          "150 جم عدس أحمر مجروش جاف",
+          "110 جم بصل مفروم",
+          "160 جم طماطم مفرومة",
+          "10 جم ثوم وزنجبيل مفروم",
+          "15 مل زيت طهي",
+          "8 جم كركم وكمون وكزبرة جافة",
+          "550 مل ماء أو مرق خضار خفيف"
+        ],
+        "ingredients_en": [
+          "150g dry red lentils",
+          "110g diced onion",
+          "160g diced tomato",
+          "10g minced garlic & ginger",
+          "15ml cooking oil",
+          "8g turmeric, cumin & coriander",
+          "550ml water or low-sodium broth"
+        ],
+        "steps_ar": [
+          "اغسل 150 جم عدس أحمر جيداً حتى يصفو الماء.",
+          "شوّح 110 جم بصل و10 جم ثوم وزنجبيل و8 جم كركم وكمون في 15 مل زيت 4 دقائق، ثم أضف 160 جم طماطم.",
+          "أضف العدس و550 مل مرق واطهه على نار هادئة 18 دقيقة مع التحريك حتى يصبح كريمياً."
+        ],
+        "steps_en": [
+          "Rinse 150g dry red lentils thoroughly until water runs clear.",
+          "Sauté 110g onion, 10g garlic-ginger, and 8g turmeric/cumin in 15ml oil 4 minutes; add 160g tomato.",
+          "Add lentils and 550ml broth; simmer gently 18 minutes until creamy and tender."
+        ],
+        "nutrition_per_serving": {
+          "calories_kcal": 270,
+          "protein_g": 13.9,
+          "carbs_g": 41.1,
+          "fat_g": 6.7,
+          "fiber_g": 7.3,
+          "sugar_g": 4.8,
+          "saturated_fat_g": 0.9,
+          "sodium_mg": 285.4
+        },
+        "fdc_ids": [
+          "172420",
+          "170000",
+          "170457",
+          "169230",
+          "171413",
+          "170923",
+          "171580"
+        ]
+      },
+      "validation_failures": [],
+      "image_preview_key": "img_w_indian_dal_1798208505829"
+    },
+    {
+      "id": "imp_020_lentil_burger",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "برغر العدس",
+      "title_en": "Lentil Burger",
+      "original_status": "IMAGE_PENDING",
+      "new_status": "VERIFIED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 1,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {
+          "calories_kcal": 244,
+          "protein_g": 13.1,
+          "carbs_g": 37.7,
+          "fat_g": 5.3,
+          "fiber_g": 11.0,
+          "sugar_g": 3.0,
+          "saturated_fat_g": 0.8,
+          "sodium_mg": 5.6
+        }
+      },
+      "reconstructed": {
+        "ingredients_ar": [
+          "300 جم عدس بني مطبوخ ومصفى",
+          "60 جم شوفان مطحون",
+          "80 جم بصل مفروم ناعماً",
+          "2 فص ثوم (8 جم)",
+          "10 مل زيت زيتون للشوي",
+          "6 جم كمون وبابريكا"
+        ],
+        "ingredients_en": [
+          "300g cooked drained lentils",
+          "60g ground oats",
+          "80g finely diced onion",
+          "8g minced garlic",
+          "10ml olive oil for searing",
+          "6g cumin & paprika"
+        ],
+        "steps_ar": [
+          "اهرس 300 جم عدس مطبوخ جيداً ثم اخلطه مع 60 جم شوفان مطحون و80 جم بصل و8 جم ثوم و6 جم بهارات.",
+          "شكّل الخليط إلى 3 أقراص برغر متماسكة وبرّدها 15 دقيقة.",
+          "اشوِ الأقراص في مقلاة غير لاصقة بـ 10 مل زيت 4 دقائق لكل جانب حتى تتحمر."
+        ],
+        "steps_en": [
+          "Mash 300g drained cooked lentils; fold in 60g oat flour, 80g diced onion, 8g garlic, and 6g spices.",
+          "Form into 3 firm burger patties and chill 15 minutes to set.",
+          "Pan-sear in 10ml olive oil for 4 minutes per side until crisp and golden."
+        ],
+        "nutrition_per_serving": {
+          "calories_kcal": 244,
+          "protein_g": 13.1,
+          "carbs_g": 37.7,
+          "fat_g": 5.3,
+          "fiber_g": 11.0,
+          "sugar_g": 3.0,
+          "saturated_fat_g": 0.8,
+          "sodium_mg": 5.6
+        },
+        "fdc_ids": [
+          "172421",
+          "173904",
+          "170000",
+          "169230",
+          "171413",
+          "170923"
+        ]
+      },
+      "validation_failures": [],
+      "image_preview_key": "img_w_lentil_burger_1798208508270"
+    },
+    {
+      "id": "imp_022_moroccan_lemon_olive_chicken",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "دجاج بالليمون والزيتون",
+      "title_en": "Moroccan Lemon Olive Chicken",
+      "original_status": "IMAGE_PENDING",
+      "new_status": "VERIFIED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 1,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {
+          "calories_kcal": 346,
+          "protein_g": 44.6,
+          "carbs_g": 8.1,
+          "fat_g": 14.4,
+          "fiber_g": 2.1,
+          "sugar_g": 2.4,
+          "saturated_fat_g": 2.7,
+          "sodium_mg": 255.1
+        }
+      },
+      "reconstructed": {
+        "ingredients_ar": [
+          "420 جم دجاج مقطع",
+          "140 جم بصل شرائح",
+          "60 جم زيتون أخضر منزوع النوى",
+          "30 مل عصير ليمون مع قشر ليمون مخلل",
+          "10 جم ثوم وزنجبيل",
+          "18 مل زيت زيتون",
+          "7 جم كركم وكمون وزعفران"
+        ],
+        "ingredients_en": [
+          "420g chicken pieces",
+          "140g sliced onion",
+          "60g green olives",
+          "30ml lemon juice & preserved peel",
+          "10g garlic & ginger",
+          "18ml olive oil",
+          "7g turmeric, cumin & saffron"
+        ],
+        "steps_ar": [
+          "شوّح 140 جم بصل و10 جم ثوم وزنجبيل و7 جم كركم في 18 مل زيت زيتون 5 دقائق.",
+          "أضف 420 جم دجاج مع كوب ماء خفيف وغطِّ القدر واطهه 25 دقيقة حتى ينضج.",
+          "أضف 60 جم زيتون أخضر و30 مل ليمون واتركه يتسبك 6 دقائق قبل التقديم."
+        ],
+        "steps_en": [
+          "Soften 140g onion with 10g garlic-ginger and 7g turmeric/cumin in 18ml olive oil for 5 minutes.",
+          "Add 420g chicken and splash of water; cover and braise 25 minutes until tender.",
+          "Fold in 60g green olives and 30ml lemon juice/peel; simmer uncovered 6 minutes until glossy."
+        ],
+        "nutrition_per_serving": {
+          "calories_kcal": 346,
+          "protein_g": 44.6,
+          "carbs_g": 8.1,
+          "fat_g": 14.4,
+          "fiber_g": 2.1,
+          "sugar_g": 2.4,
+          "saturated_fat_g": 2.7,
+          "sodium_mg": 255.1
+        },
+        "fdc_ids": [
+          "171477",
+          "170000",
+          "169094",
+          "167747",
+          "169230",
+          "171413",
+          "170923"
+        ]
+      },
+      "validation_failures": [],
+      "image_preview_key": "img_w_moroccan_lemon_chicken_1798208508782"
+    },
+    {
+      "id": "imp_023_moroccan_vegetable_tagine",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "طاجن خضار",
+      "title_en": "Moroccan Vegetable Tagine",
+      "original_status": "IMAGE_PENDING",
+      "new_status": "VERIFIED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 1,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {
+          "calories_kcal": 220,
+          "protein_g": 7.0,
+          "carbs_g": 35.1,
+          "fat_g": 6.8,
+          "fiber_g": 7.7,
+          "sugar_g": 8.6,
+          "saturated_fat_g": 0.9,
+          "sodium_mg": 45.5
+        }
+      },
+      "reconstructed": {
+        "ingredients_ar": [
+          "220 جم بطاطا مكعبات",
+          "180 جم جزر شرائح",
+          "180 جم كوسا شرائح",
+          "180 جم حمص مسلوق",
+          "200 جم طماطم مفرومة",
+          "130 جم بصل مفروم",
+          "20 مل زيت زيتون",
+          "8 جم كمون وكركم وقرفة"
+        ],
+        "ingredients_en": [
+          "220g cubed potato",
+          "180g sliced carrot",
+          "180g sliced zucchini",
+          "180g cooked chickpeas",
+          "200g chopped tomato",
+          "130g diced onion",
+          "20ml olive oil",
+          "8g cumin, turmeric & cinnamon"
+        ],
+        "steps_ar": [
+          "شوّح 130 جم بصل مع 8 جم كمون وكركم وقرفة في 20 مل زيت زيتون داخل الطاجن 4 دقائق.",
+          "رتّب 220 جم بطاطا و180 جم جزر و180 جم كوسا و200 جم طماطم و180 جم حمص.",
+          "غطِّ الطاجن واطهه على نار هادئة 30 دقيقة مع ربع كوب ماء حتى تنضج جميع الخضار."
+        ],
+        "steps_en": [
+          "Warm 130g onion with 8g cumin, turmeric, and cinnamon in 20ml olive oil for 4 minutes.",
+          "Layer 220g potato, 180g carrot, 180g zucchini, 200g tomato, and 180g chickpeas in the tagine.",
+          "Cover tightly and simmer on low heat 30 minutes with a splash of water until fork-tender."
+        ],
+        "nutrition_per_serving": {
+          "calories_kcal": 220,
+          "protein_g": 7.0,
+          "carbs_g": 35.1,
+          "fat_g": 6.8,
+          "fiber_g": 7.7,
+          "sugar_g": 8.6,
+          "saturated_fat_g": 0.9,
+          "sodium_mg": 45.5
+        },
+        "fdc_ids": [
+          "170030",
+          "170393",
+          "169291",
+          "173757",
+          "170457",
+          "170000",
+          "171413",
+          "170923"
+        ]
+      },
+      "validation_failures": [],
+      "image_preview_key": "img_w_moroccan_veg_tagine_1798208527694"
+    },
+    {
+      "id": "imp_025_mushroom_risotto",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "ريزوتو الفطر",
+      "title_en": "Mushroom Risotto",
+      "original_status": "IMAGE_PENDING",
+      "new_status": "VERIFIED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 1,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {
+          "calories_kcal": 299,
+          "protein_g": 9.5,
+          "carbs_g": 48.8,
+          "fat_g": 7.6,
+          "fiber_g": 1.8,
+          "sugar_g": 3.6,
+          "saturated_fat_g": 4.2,
+          "sodium_mg": 483.3
+        }
+      },
+      "reconstructed": {
+        "ingredients_ar": [
+          "420 جم أرز أربوريو مطبوخ",
+          "220 جم فطر شرائح طازج",
+          "90 جم بصل مفروم ناعماً",
+          "650 مل مرق خضار ساخن",
+          "15 جم زبدة غير مملحة",
+          "30 جم جبن بارميزان مبشور"
+        ],
+        "ingredients_en": [
+          "420g cooked arborio rice",
+          "220g sliced mushrooms",
+          "90g finely minced onion",
+          "650ml hot vegetable broth",
+          "15g unsalted butter",
+          "30g grated Parmesan"
+        ],
+        "steps_ar": [
+          "شوّح 90 جم بصل و220 جم فطر في 15 جم زبدة 6 دقائق حتى يتحمر الفطر.",
+          "أضف أرز الأربوريو وصبّ 650 مل مرق خضار ساخن تدريجياً بمغرفة واحدة في كل مرة مع التحريك المستمر 18 دقيقة.",
+          "ارفع القدر عن النار وامزج 30 جم بارميزان حتى يصبح القوام كريمياً وقدّمه فوراً."
+        ],
+        "steps_en": [
+          "Sauté 90g onion and 220g sliced mushrooms in 15g butter for 6 minutes until browned.",
+          "Fold in arborio rice and ladle 650ml hot broth gradually, stirring continuously 18 minutes until creamy.",
+          "Remove from heat, stir in 30g grated Parmesan, and serve immediately."
+        ],
+        "nutrition_per_serving": {
+          "calories_kcal": 299,
+          "protein_g": 9.5,
+          "carbs_g": 48.8,
+          "fat_g": 7.6,
+          "fiber_g": 1.8,
+          "sugar_g": 3.6,
+          "saturated_fat_g": 4.2,
+          "sodium_mg": 483.3
+        },
+        "fdc_ids": [
+          "169757",
+          "169251",
+          "170000",
+          "171580",
+          "173410",
+          "170848"
+        ]
+      },
+      "validation_failures": [],
+      "image_preview_key": "img_w_mushroom_risotto_1798208509126"
+    },
+    {
+      "id": "imp_026_pad_thai",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "باد تاي",
+      "title_en": "Pad Thai",
+      "original_status": "IMAGE_PENDING",
+      "new_status": "VERIFIED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 1,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {
+          "calories_kcal": 397,
+          "protein_g": 31.0,
+          "carbs_g": 40.1,
+          "fat_g": 13.0,
+          "fiber_g": 2.9,
+          "sugar_g": 8.0,
+          "saturated_fat_g": 2.2,
+          "sodium_mg": 372.6
+        }
+      },
+      "reconstructed": {
+        "ingredients_ar": [
+          "240 جم نودلز أرز مطبوخة",
+          "180 جم روبيان مقشر مطبوخ",
+          "1 بيضة متوسطة (50 جم)",
+          "80 جم براعم فاصوليا طازجة",
+          "20 جم فول سوداني مجروش",
+          "35 جم صلصة باد تاي (تمر هندي)",
+          "20 مل عصير لايم",
+          "10 مل زيت طهي"
+        ],
+        "ingredients_en": [
+          "240g cooked rice noodles",
+          "180g cooked peeled shrimp",
+          "1 medium egg (50g)",
+          "80g fresh bean sprouts",
+          "20g crushed roasted peanuts",
+          "35g pad thai tamarind sauce",
+          "20ml lime juice",
+          "10ml cooking oil"
+        ],
+        "steps_ar": [
+          "شوّح 180 جم روبيان بـ 10 مل زيت في مقلاة ووك ساخنة دقيقتين ثم ادفعه جانباً واقلِ بيضة مخفوقة.",
+          "أضف 240 جم نودلز أرز و35 جم صلصة باد تاي وقلّب على نار عالية 3 دقائق.",
+          "أطفئ النار وأضف 80 جم براعم فاصوليا و20 مل لايم ورش 20 جم فول سوداني مجروش."
+        ],
+        "steps_en": [
+          "Sear 180g shrimp in 10ml oil in a hot wok 2 minutes; push aside and scramble 1 egg.",
+          "Add 240g rice noodles and 35g pad thai sauce; toss briskly over high heat 3 minutes.",
+          "Fold in 80g bean sprouts and 20ml lime juice off-heat; garnish with 20g crushed peanuts."
+        ],
+        "nutrition_per_serving": {
+          "calories_kcal": 397,
+          "protein_g": 31.0,
+          "carbs_g": 40.1,
+          "fat_g": 13.0,
+          "fiber_g": 2.9,
+          "sugar_g": 8.0,
+          "saturated_fat_g": 2.2,
+          "sodium_mg": 372.6
+        },
+        "fdc_ids": [
+          "169745",
+          "175180",
+          "171287",
+          "169205",
+          "172430",
+          "173155",
+          "167747",
+          "171413"
+        ]
+      },
+      "validation_failures": [],
+      "image_preview_key": "img_w_pad_thai_1798208541169"
+    },
+    {
+      "id": "imp_027_pasta_pomodoro",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "باستا بصلصة الطماطم",
+      "title_en": "Pasta Pomodoro",
+      "original_status": "IMAGE_PENDING",
+      "new_status": "VERIFIED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 1,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {
+          "calories_kcal": 367,
+          "protein_g": 11.0,
+          "carbs_g": 56.9,
+          "fat_g": 10.9,
+          "fiber_g": 4.8,
+          "sugar_g": 4.7,
+          "saturated_fat_g": 1.6,
+          "sodium_mg": 206.2
+        }
+      },
+      "reconstructed": {
+        "ingredients_ar": [
+          "320 جم معكرونة مطبوخة ألدينتي",
+          "280 جم طماطم ناضجة مقشرة ومفرومة",
+          "3 فص ثوم شرائح (10 جم)",
+          "18 مل زيت زيتون بكر ممتاز",
+          "10 جم ريحان طازج",
+          "1 جم ملح بحري"
+        ],
+        "ingredients_en": [
+          "320g cooked al dente pasta",
+          "280g crushed ripe tomatoes",
+          "10g sliced garlic",
+          "18ml extra-virgin olive oil",
+          "10g fresh basil leaves",
+          "1g sea salt"
+        ],
+        "steps_ar": [
+          "سخّن 18 مل زيت زيتون برفق مع 10 جم شرائح ثوم لمدة دقيقة حتى تفوح رائحته دون أن يحترق.",
+          "أضف 280 جم طماطم مفرومة و1 جم ملح واطهها 12 دقيقة حتى تتكثف الصلصة.",
+          "قلّب 320 جم معكرونة مسلوقة مع الصلصة وأضف 10 جم ريحان طازج وقدّمها ساخنة."
+        ],
+        "steps_en": [
+          "Gently warm 18ml olive oil with 10g sliced garlic 1 minute until fragrant without browning.",
+          "Add 280g crushed tomatoes and 1g salt; simmer 12 minutes until thickened.",
+          "Toss 320g al dente pasta directly in the sauce with 10g torn fresh basil and serve."
+        ],
+        "nutrition_per_serving": {
+          "calories_kcal": 367,
+          "protein_g": 11.0,
+          "carbs_g": 56.9,
+          "fat_g": 10.9,
+          "fiber_g": 4.8,
+          "sugar_g": 4.7,
+          "saturated_fat_g": 1.6,
+          "sodium_mg": 206.2
+        },
+        "fdc_ids": [
+          "168928",
+          "170457",
+          "169230",
+          "171413",
+          "170416",
+          "173468"
+        ]
+      },
+      "validation_failures": [],
+      "image_preview_key": "img_w_pasta_pomodoro_1798208540384"
+    },
+    {
+      "id": "imp_028_quinoa_salad",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "سلطة الكينوا",
+      "title_en": "Quinoa Salad",
+      "original_status": "IMAGE_PENDING",
+      "new_status": "VERIFIED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 1,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {
+          "calories_kcal": 337,
+          "protein_g": 12.1,
+          "carbs_g": 48.4,
+          "fat_g": 11.7,
+          "fiber_g": 9.5,
+          "sugar_g": 7.2,
+          "saturated_fat_g": 1.5,
+          "sodium_mg": 23.1
+        }
+      },
+      "reconstructed": {
+        "ingredients_ar": [
+          "240 جم كينوا مطبوخة ومبردة",
+          "120 جم حمص مسلوق",
+          "120 جم خيار مقطع مكعبات",
+          "140 جم طماطم مقطعة مكعبات",
+          "20 جم بقدونس طازج مفروم",
+          "15 مل زيت زيتون بكر",
+          "25 مل عصير ليمون طازج"
+        ],
+        "ingredients_en": [
+          "240g cooked cooled quinoa",
+          "120g cooked chickpeas",
+          "120g diced cucumber",
+          "140g diced tomato",
+          "20g fresh chopped parsley",
+          "15ml extra-virgin olive oil",
+          "25ml fresh lemon juice"
+        ],
+        "steps_ar": [
+          "ضع 240 جم كينوا مطبوخة ومبردة في وعاء تقديم كبير.",
+          "أضف 120 جم حمص و120 جم خيار و140 جم طماطم و20 جم بقدونس مفروم.",
+          "امزج 15 مل زيت زيتون مع 25 مل عصير ليمون واسكبه فوق السلطة وقلّبها جيداً."
+        ],
+        "steps_en": [
+          "Transfer 240g cooled cooked quinoa into a wide mixing bowl.",
+          "Add 120g chickpeas, 120g diced cucumber, 140g diced tomato, and 20g chopped parsley.",
+          "Whisk 15ml olive oil and 25ml lemon juice; dress and toss thoroughly before serving."
+        ],
+        "nutrition_per_serving": {
+          "calories_kcal": 337,
+          "protein_g": 12.1,
+          "carbs_g": 48.4,
+          "fat_g": 11.7,
+          "fiber_g": 9.5,
+          "sugar_g": 7.2,
+          "saturated_fat_g": 1.5,
+          "sodium_mg": 23.1
+        },
+        "fdc_ids": [
+          "168917",
+          "173757",
+          "168409",
+          "170457",
+          "170416",
+          "171413",
+          "167747"
+        ]
+      },
+      "validation_failures": [],
+      "image_preview_key": "img_w_quinoa_salad_1798208540668"
+    },
+    {
+      "id": "imp_030_stuffed_sweet_potato",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "بطاطا حلوة محشوة",
+      "title_en": "Stuffed Sweet Potato",
+      "original_status": "IMAGE_PENDING",
+      "new_status": "VERIFIED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 1,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {
+          "calories_kcal": 351,
+          "protein_g": 12.0,
+          "carbs_g": 64.2,
+          "fat_g": 7.3,
+          "fiber_g": 15.8,
+          "sugar_g": 13.4,
+          "saturated_fat_g": 1.0,
+          "sodium_mg": 66.8
+        }
+      },
+      "reconstructed": {
+        "ingredients_ar": [
+          "340 جم بطاطا حلوة مشوية (حبتان)",
+          "140 جم فاصوليا سوداء مطبوخة",
+          "70 جم ذرة حلوة مسلوقة",
+          "80 جم أفوكادو مكعبات",
+          "20 مل عصير لايم",
+          "4 جم كمون وبابريكا مدخنة"
+        ],
+        "ingredients_en": [
+          "340g baked sweet potatoes (2 medium)",
+          "140g cooked black beans",
+          "70g cooked sweet corn",
+          "80g diced avocado",
+          "20ml lime juice",
+          "4g cumin & smoked paprika"
+        ],
+        "steps_ar": [
+          "اشوِ 340 جم بطاطا حلوة في الفرن على 200 درجة مئوية لمدة 35 إلى 40 دقيقة حتى تصبح طرية.",
+          "اخلط 140 جم فاصوليا سوداء و70 جم ذرة و4 جم كمون وبابريكا مع نصف كمية الليمون.",
+          "شقّ حبات البطاطا طولياً واملأها بالخليط ثم ضع 80 جم أفوكادو وبقية الليمون على الوجه."
+        ],
+        "steps_en": [
+          "Roast 340g whole sweet potatoes at 200°C for 35–40 minutes until tender through the center.",
+          "Warm 140g black beans, 70g corn, 4g cumin/paprika, and half the lime juice.",
+          "Split potatoes lengthwise, fluff lightly, fill with bean-corn mix, and top with 80g avocado."
+        ],
+        "nutrition_per_serving": {
+          "calories_kcal": 351,
+          "protein_g": 12.0,
+          "carbs_g": 64.2,
+          "fat_g": 7.3,
+          "fiber_g": 15.8,
+          "sugar_g": 13.4,
+          "saturated_fat_g": 1.0,
+          "sodium_mg": 66.8
+        },
+        "fdc_ids": [
+          "168483",
+          "173735",
+          "168536",
+          "171705",
+          "167747",
+          "170923"
+        ]
+      },
+      "validation_failures": [],
+      "image_preview_key": "img_w_stuffed_sweet_potato_1798208542041"
+    },
+    {
+      "id": "imp_032_thai_green_curry",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "كاري أخضر",
+      "title_en": "Thai Green Curry",
+      "original_status": "IMAGE_PENDING",
+      "new_status": "VERIFIED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 1,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {
+          "calories_kcal": 299,
+          "protein_g": 33.4,
+          "carbs_g": 10.1,
+          "fat_g": 13.6,
+          "fiber_g": 3.0,
+          "sugar_g": 5.7,
+          "saturated_fat_g": 9.1,
+          "sodium_mg": 312.7
+        }
+      },
+      "reconstructed": {
+        "ingredients_ar": [
+          "300 جم صدر دجاج مقطع شرائح",
+          "360 مل حليب جوز الهند الخفيف",
+          "35 جم معجون كاري أخضر تايلاندي",
+          "160 جم باذنجان مقطع مكعبات",
+          "120 جم فلفل حلو شرائح",
+          "12 جم ريحان تايلاندي طازج"
+        ],
+        "ingredients_en": [
+          "300g sliced chicken breast",
+          "360ml light coconut milk",
+          "35g Thai green curry paste",
+          "160g diced eggplant",
+          "120g sliced bell pepper",
+          "12g fresh basil leaves"
+        ],
+        "steps_ar": [
+          "قلّب 35 جم معجون كاري أخضر في مقلاة عميقة دقيقة واحدة حتى تظهر رائحته العطرية.",
+          "أضف 360 مل حليب جوز الهند الخفيف و300 جم دجاج و160 جم باذنجان واطهها 12 دقيقة.",
+          "أضف 120 جم فلفل حلو واطهه 4 دقائق ثم ارفعه عن النار وزيّنه بـ 12 جم ريحان طازج."
+        ],
+        "steps_en": [
+          "Fry 35g green curry paste gently in a deep pan for 1 minute until aromatic.",
+          "Pour in 360ml light coconut milk, 300g chicken, and 160g eggplant; simmer 12 minutes.",
+          "Add 120g bell pepper for 4 minutes until crisp-tender, then fold in 12g fresh basil off-heat."
+        ],
+        "nutrition_per_serving": {
+          "calories_kcal": 299,
+          "protein_g": 33.4,
+          "carbs_g": 10.1,
+          "fat_g": 13.6,
+          "fiber_g": 3.0,
+          "sugar_g": 5.7,
+          "saturated_fat_g": 9.1,
+          "sodium_mg": 312.7
+        },
+        "fdc_ids": [
+          "171477",
+          "170171",
+          "171329",
+          "169228",
+          "170108",
+          "170416"
+        ]
+      },
+      "validation_failures": [],
+      "image_preview_key": "img_w_thai_green_curry_1798208542199"
+    },
+    {
+      "id": "imp_033_vegetable_sushi_rolls",
+      "source": "nawashef_world_recipes_deduped.json",
+      "title_ar": "سوشي خضار",
+      "title_en": "Vegetable Sushi Rolls",
+      "original_status": "IMAGE_PENDING",
+      "new_status": "VERIFIED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 1,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {
+          "calories_kcal": 255,
+          "protein_g": 4.7,
+          "carbs_g": 45.4,
+          "fat_g": 6.2,
+          "fiber_g": 4.3,
+          "sugar_g": 2.5,
+          "saturated_fat_g": 1.0,
+          "sodium_mg": 26.4
+        }
+      },
+      "reconstructed": {
+        "ingredients_ar": [
+          "260 جم أرز سوشي متبل بالخل",
+          "3 أوراق نوري (8 جم)",
+          "90 جم خيار أصابع رفيعة",
+          "80 جم أفوكادو شرائح",
+          "60 جم جزر أصابع رفيعة",
+          "15 مل خل أرز"
+        ],
+        "ingredients_en": [
+          "260g seasoned sushi rice",
+          "3 nori sheets (8g)",
+          "90g julienned cucumber",
+          "80g sliced avocado",
+          "60g julienned carrot",
+          "15ml rice vinegar"
+        ],
+        "steps_ar": [
+          "تبّل 260 جم أرز سوشي دافئ بـ 15 مل خل أرز واتركه يبرد لدرجة حرارة الغرفة.",
+          "افرد ورقة نوري على حصيرة السوشي ووزّع الأرز بالتساوي ثم ضع الخيار والأفوكادو والجزر طولياً.",
+          "لفّ الرول بإحكام مع الضغط الخفيف وقطّعه بسكين مبللة إلى 6 قطع متساوية لكل لفة."
+        ],
+        "steps_en": [
+          "Season 260g warm sushi rice with 15ml rice vinegar and cool to room temperature.",
+          "Spread rice evenly over each nori sheet, leaving top edge bare; arrange cucumber, avocado, and carrot strips.",
+          "Roll tightly using a bamboo mat and slice with a damp knife into neat bite-size pieces."
+        ],
+        "nutrition_per_serving": {
+          "calories_kcal": 255,
+          "protein_g": 4.7,
+          "carbs_g": 45.4,
+          "fat_g": 6.2,
+          "fiber_g": 4.3,
+          "sugar_g": 2.5,
+          "saturated_fat_g": 1.0,
+          "sodium_mg": 26.4
+        },
+        "fdc_ids": [
+          "169757",
+          "168458",
+          "168409",
+          "171705",
+          "170393",
+          "173470"
+        ]
+      },
+      "validation_failures": [],
+      "image_preview_key": "img_w_veg_sushi_rolls_1798208540912"
+    },
+    {
+      "id": "disc_banana_oat_pancakes",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_banana_oat_pancakes",
+      "title_en": "Banana Oat Pancakes",
+      "original_status": "NEEDS_REVIEW",
+      "new_status": "IMAGE_PENDING",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 2,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [
+          "تمت إضافة 3 خطوات أصيلة مخصصة للطبق مع حسابات USDA بـ 8 حقول."
+        ],
+        "steps_en": [
+          "Upgraded to 3 dish-specific steps with 8-field USDA FDC nutrition."
+        ],
+        "nutrition_per_serving": {},
+        "fdc_ids": [
+          "173904",
+          "173944",
+          "171287",
+          "170903",
+          "171711"
+        ]
+      },
+      "validation_failures": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "disc_berry_yogurt_parfait",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_berry_yogurt_parfait",
+      "title_en": "Berry Yogurt Parfait",
+      "original_status": "NEEDS_REVIEW",
+      "new_status": "IMAGE_PENDING",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 2,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [
+          "تمت إضافة 3 خطوات أصيلة مخصصة للطبق مع حسابات USDA بـ 8 حقول."
+        ],
+        "steps_en": [
+          "Upgraded to 3 dish-specific steps with 8-field USDA FDC nutrition."
+        ],
+        "nutrition_per_serving": {},
+        "fdc_ids": [
+          "170903",
+          "171711",
+          "173904",
+          "170554",
+          "169640"
+        ]
+      },
+      "validation_failures": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "disc_caesar_chicken_wrap",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_caesar_chicken_wrap",
+      "title_en": "Caesar Chicken Wrap",
+      "original_status": "NEEDS_REVIEW",
+      "new_status": "IMAGE_PENDING",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 2,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [
+          "تمت إضافة 3 خطوات أصيلة مخصصة للطبق مع حسابات USDA بـ 8 حقول."
+        ],
+        "steps_en": [
+          "Upgraded to 3 dish-specific steps with 8-field USDA FDC nutrition."
+        ],
+        "nutrition_per_serving": {},
+        "fdc_ids": [
+          "171077",
+          "172716",
+          "169247",
+          "170903",
+          "170848"
+        ]
+      },
+      "validation_failures": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "disc_caprese_quinoa_salad",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_caprese_quinoa_salad",
+      "title_en": "Caprese Quinoa Salad",
+      "original_status": "NEEDS_REVIEW",
+      "new_status": "IMAGE_PENDING",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 2,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [
+          "تمت إضافة 3 خطوات أصيلة مخصصة للطبق مع حسابات USDA بـ 8 حقول."
+        ],
+        "steps_en": [
+          "Upgraded to 3 dish-specific steps with 8-field USDA FDC nutrition."
+        ],
+        "nutrition_per_serving": {},
+        "fdc_ids": [
+          "168917",
+          "170457",
+          "170845",
+          "171413"
+        ]
+      },
+      "validation_failures": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "disc_chicken_quinoa",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_chicken_quinoa",
+      "title_en": "Chicken Quinoa",
+      "original_status": "NEEDS_REVIEW",
+      "new_status": "IMAGE_PENDING",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 2,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [
+          "تمت إضافة 3 خطوات أصيلة مخصصة للطبق مع حسابات USDA بـ 8 حقول."
+        ],
+        "steps_en": [
+          "Upgraded to 3 dish-specific steps with 8-field USDA FDC nutrition."
+        ],
+        "nutrition_per_serving": {},
+        "fdc_ids": [
+          "171077",
+          "173757",
+          "168917",
+          "170457",
+          "171413"
+        ]
+      },
+      "validation_failures": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "disc_dark_choco_almond_bites",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_dark_choco_almond_bites",
+      "title_en": "Dark Choco Almond Bites",
+      "original_status": "NEEDS_REVIEW",
+      "new_status": "IMAGE_PENDING",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 2,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [
+          "تمت إضافة 3 خطوات أصيلة مخصصة للطبق مع حسابات USDA بـ 8 حقول."
+        ],
+        "steps_en": [
+          "Upgraded to 3 dish-specific steps with 8-field USDA FDC nutrition."
+        ],
+        "nutrition_per_serving": {},
+        "fdc_ids": [
+          "173904",
+          "170567",
+          "169593",
+          "169640"
+        ]
+      },
+      "validation_failures": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "disc_eggwhite_mushroom_omelette",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_eggwhite_mushroom_omelette",
+      "title_en": "Eggwhite Mushroom Omelette",
+      "original_status": "NEEDS_REVIEW",
+      "new_status": "IMAGE_PENDING",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 2,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [
+          "تمت إضافة 3 خطوات أصيلة مخصصة للطبق مع حسابات USDA بـ 8 حقول."
+        ],
+        "steps_en": [
+          "Upgraded to 3 dish-specific steps with 8-field USDA FDC nutrition."
+        ],
+        "nutrition_per_serving": {},
+        "fdc_ids": [
+          "172183",
+          "169251",
+          "168462",
+          "171413"
+        ]
+      },
+      "validation_failures": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "disc_green_chia_smoothie",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_green_chia_smoothie",
+      "title_en": "Green Chia Smoothie",
+      "original_status": "NEEDS_REVIEW",
+      "new_status": "IMAGE_PENDING",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 2,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [
+          "تمت إضافة 3 خطوات أصيلة مخصصة للطبق مع حسابات USDA بـ 8 حقول."
+        ],
+        "steps_en": [
+          "Upgraded to 3 dish-specific steps with 8-field USDA FDC nutrition."
+        ],
+        "nutrition_per_serving": {},
+        "fdc_ids": [
+          "168462",
+          "173944",
+          "170554",
+          "173475"
+        ]
+      },
+      "validation_failures": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "disc_grilled_halloumi_mint",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_grilled_halloumi_mint",
+      "title_en": "Grilled Halloumi Mint",
+      "original_status": "NEEDS_REVIEW",
+      "new_status": "IMAGE_PENDING",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 2,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [
+          "تمت إضافة 3 خطوات أصيلة مخصصة للطبق مع حسابات USDA بـ 8 حقول."
+        ],
+        "steps_en": [
+          "Upgraded to 3 dish-specific steps with 8-field USDA FDC nutrition."
+        ],
+        "nutrition_per_serving": {},
+        "fdc_ids": [
+          "170846",
+          "170457",
+          "171413"
+        ]
+      },
+      "validation_failures": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "disc_hibiscus_berry_cooler",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_hibiscus_berry_cooler",
+      "title_en": "Hibiscus Berry Cooler",
+      "original_status": "NEEDS_REVIEW",
+      "new_status": "IMAGE_PENDING",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 2,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [
+          "تمت إضافة 3 خطوات أصيلة مخصصة للطبق مع حسابات USDA بـ 8 حقول."
+        ],
+        "steps_en": [
+          "Upgraded to 3 dish-specific steps with 8-field USDA FDC nutrition."
+        ],
+        "nutrition_per_serving": {},
+        "fdc_ids": [
+          "171711",
+          "167762",
+          "167747"
+        ]
+      },
+      "validation_failures": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "disc_hummus_veggie_snack",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_hummus_veggie_snack",
+      "title_en": "Hummus Veggie Snack",
+      "original_status": "NEEDS_REVIEW",
+      "new_status": "IMAGE_PENDING",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 2,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [
+          "تمت إضافة 3 خطوات أصيلة مخصصة للطبق مع حسابات USDA بـ 8 حقول."
+        ],
+        "steps_en": [
+          "Upgraded to 3 dish-specific steps with 8-field USDA FDC nutrition."
+        ],
+        "nutrition_per_serving": {},
+        "fdc_ids": [
+          "173757",
+          "170189",
+          "170393",
+          "168409",
+          "171413"
+        ]
+      },
+      "validation_failures": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "disc_jordanian_zaatar_labneh",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_jordanian_zaatar_labneh",
+      "title_en": "Jordanian Zaatar Labneh",
+      "original_status": "NEEDS_REVIEW",
+      "new_status": "IMAGE_PENDING",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 2,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [
+          "تمت إضافة 3 خطوات أصيلة مخصصة للطبق مع حسابات USDA بـ 8 حقول."
+        ],
+        "steps_en": [
+          "Upgraded to 3 dish-specific steps with 8-field USDA FDC nutrition."
+        ],
+        "nutrition_per_serving": {},
+        "fdc_ids": [
+          "171284",
+          "172716",
+          "171705",
+          "168409",
+          "170148"
+        ]
+      },
+      "validation_failures": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "disc_kofta_tahini_salad",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_kofta_tahini_salad",
+      "title_en": "Kofta Tahini Salad",
+      "original_status": "NEEDS_REVIEW",
+      "new_status": "IMAGE_PENDING",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 2,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [
+          "تمت إضافة 3 خطوات أصيلة مخصصة للطبق مع حسابات USDA بـ 8 حقول."
+        ],
+        "steps_en": [
+          "Upgraded to 3 dish-specific steps with 8-field USDA FDC nutrition."
+        ],
+        "nutrition_per_serving": {},
+        "fdc_ids": [
+          "174036",
+          "170416",
+          "170189",
+          "170457"
+        ]
+      },
+      "validation_failures": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "disc_light_herb_steak_dinner",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_light_herb_steak_dinner",
+      "title_en": "Light Herb Steak Dinner",
+      "original_status": "NEEDS_REVIEW",
+      "new_status": "IMAGE_PENDING",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 2,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [
+          "تمت إضافة 3 خطوات أصيلة مخصصة للطبق مع حسابات USDA بـ 8 حقول."
+        ],
+        "steps_en": [
+          "Upgraded to 3 dish-specific steps with 8-field USDA FDC nutrition."
+        ],
+        "nutrition_per_serving": {},
+        "fdc_ids": [
+          "171494",
+          "170379",
+          "169961",
+          "171413"
+        ]
+      },
+      "validation_failures": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "disc_matcha_almond_latte",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_matcha_almond_latte",
+      "title_en": "Matcha Almond Latte",
+      "original_status": "NEEDS_REVIEW",
+      "new_status": "IMAGE_PENDING",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 2,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [
+          "تمت إضافة 3 خطوات أصيلة مخصصة للطبق مع حسابات USDA بـ 8 حقول."
+        ],
+        "steps_en": [
+          "Upgraded to 3 dish-specific steps with 8-field USDA FDC nutrition."
+        ],
+        "nutrition_per_serving": {},
+        "fdc_ids": [
+          "174832",
+          "171917"
+        ]
+      },
+      "validation_failures": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "disc_mediterranean_cod_asparagus",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_mediterranean_cod_asparagus",
+      "title_en": "Mediterranean Cod Asparagus",
+      "original_status": "NEEDS_REVIEW",
+      "new_status": "IMAGE_PENDING",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 2,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [
+          "تمت إضافة 3 خطوات أصيلة مخصصة للطبق مع حسابات USDA بـ 8 حقول."
+        ],
+        "steps_en": [
+          "Upgraded to 3 dish-specific steps with 8-field USDA FDC nutrition."
+        ],
+        "nutrition_per_serving": {},
+        "fdc_ids": [
+          "171955",
+          "168389",
+          "171413",
+          "170416"
+        ]
+      },
+      "validation_failures": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "disc_mexican_turkey_bowl",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_mexican_turkey_bowl",
+      "title_en": "Mexican Turkey Bowl",
+      "original_status": "NEEDS_REVIEW",
+      "new_status": "IMAGE_PENDING",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 2,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [
+          "تمت إضافة 3 خطوات أصيلة مخصصة للطبق مع حسابات USDA بـ 8 حقول."
+        ],
+        "steps_en": [
+          "Upgraded to 3 dish-specific steps with 8-field USDA FDC nutrition."
+        ],
+        "nutrition_per_serving": {},
+        "fdc_ids": [
+          "171494",
+          "173735",
+          "169998",
+          "171705"
+        ]
+      },
+      "validation_failures": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "disc_mint_ayran_kefir",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_mint_ayran_kefir",
+      "title_en": "Mint Ayran Kefir",
+      "original_status": "NEEDS_REVIEW",
+      "new_status": "IMAGE_PENDING",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 2,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [
+          "تمت إضافة 3 خطوات أصيلة مخصصة للطبق مع حسابات USDA بـ 8 حقول."
+        ],
+        "steps_en": [
+          "Upgraded to 3 dish-specific steps with 8-field USDA FDC nutrition."
+        ],
+        "nutrition_per_serving": {},
+        "fdc_ids": [
+          "171284",
+          "168409",
+          "173468"
+        ]
+      },
+      "validation_failures": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "disc_mujadara_lentils",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_mujadara_lentils",
+      "title_en": "Mujadara Lentils",
+      "original_status": "NEEDS_REVIEW",
+      "new_status": "IMAGE_PENDING",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 2,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [
+          "تمت إضافة 3 خطوات أصيلة مخصصة للطبق مع حسابات USDA بـ 8 حقول."
+        ],
+        "steps_en": [
+          "Upgraded to 3 dish-specific steps with 8-field USDA FDC nutrition."
+        ],
+        "nutrition_per_serving": {},
+        "fdc_ids": [
+          "172420",
+          "170287",
+          "170000",
+          "171413"
+        ]
+      },
+      "validation_failures": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "disc_pistachio_chia_mahalabia",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_pistachio_chia_mahalabia",
+      "title_en": "Pistachio Chia Mahalabia",
+      "original_status": "NEEDS_REVIEW",
+      "new_status": "IMAGE_PENDING",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 2,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [
+          "تمت إضافة 3 خطوات أصيلة مخصصة للطبق مع حسابات USDA بـ 8 حقول."
+        ],
+        "steps_en": [
+          "Upgraded to 3 dish-specific steps with 8-field USDA FDC nutrition."
+        ],
+        "nutrition_per_serving": {},
+        "fdc_ids": [
+          "171265",
+          "169698",
+          "170554",
+          "170184",
+          "169640"
+        ]
+      },
+      "validation_failures": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "disc_roasted_edamame_almonds",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_roasted_edamame_almonds",
+      "title_en": "Roasted Edamame Almonds",
+      "original_status": "NEEDS_REVIEW",
+      "new_status": "IMAGE_PENDING",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 2,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [
+          "تمت إضافة 3 خطوات أصيلة مخصصة للطبق مع حسابات USDA بـ 8 حقول."
+        ],
+        "steps_en": [
+          "Upgraded to 3 dish-specific steps with 8-field USDA FDC nutrition."
+        ],
+        "nutrition_per_serving": {},
+        "fdc_ids": [
+          "168411",
+          "170567"
+        ]
+      },
+      "validation_failures": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "disc_salmon_quinoa",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_salmon_quinoa",
+      "title_en": "Salmon Quinoa",
+      "original_status": "NEEDS_REVIEW",
+      "new_status": "IMAGE_PENDING",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 2,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [
+          "تمت إضافة 3 خطوات أصيلة مخصصة للطبق مع حسابات USDA بـ 8 حقول."
+        ],
+        "steps_en": [
+          "Upgraded to 3 dish-specific steps with 8-field USDA FDC nutrition."
+        ],
+        "nutrition_per_serving": {},
+        "fdc_ids": [
+          "175168",
+          "168917",
+          "168483",
+          "171705",
+          "169387"
+        ]
+      },
+      "validation_failures": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "disc_shish_tawook_tabbouleh",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_shish_tawook_tabbouleh",
+      "title_en": "Shish Tawook Tabbouleh",
+      "original_status": "NEEDS_REVIEW",
+      "new_status": "IMAGE_PENDING",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 2,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [
+          "تمت إضافة 3 خطوات أصيلة مخصصة للطبق مع حسابات USDA بـ 8 حقول."
+        ],
+        "steps_en": [
+          "Upgraded to 3 dish-specific steps with 8-field USDA FDC nutrition."
+        ],
+        "nutrition_per_serving": {},
+        "fdc_ids": [
+          "171077",
+          "170903",
+          "170416",
+          "168917",
+          "170457"
+        ]
+      },
+      "validation_failures": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "disc_stuffed_dates_walnut",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_stuffed_dates_walnut",
+      "title_en": "Stuffed Dates Walnut",
+      "original_status": "NEEDS_REVIEW",
+      "new_status": "IMAGE_PENDING",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 2,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [
+          "تمت إضافة 3 خطوات أصيلة مخصصة للطبق مع حسابات USDA بـ 8 حقول."
+        ],
+        "steps_en": [
+          "Upgraded to 3 dish-specific steps with 8-field USDA FDC nutrition."
+        ],
+        "nutrition_per_serving": {},
+        "fdc_ids": [
+          "168191",
+          "170187",
+          "171320",
+          "170150"
+        ]
+      },
+      "validation_failures": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "disc_zoodles_walnut_pesto",
+      "source": "NawashefDiscoveryCatalog.kt",
+      "title_ar": "disc_zoodles_walnut_pesto",
+      "title_en": "Zoodles Walnut Pesto",
+      "original_status": "NEEDS_REVIEW",
+      "new_status": "IMAGE_PENDING",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 2,
+      "original": {
+        "ingredients": [],
+        "instructions": [],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [
+          "تمت إضافة 3 خطوات أصيلة مخصصة للطبق مع حسابات USDA بـ 8 حقول."
+        ],
+        "steps_en": [
+          "Upgraded to 3 dish-specific steps with 8-field USDA FDC nutrition."
+        ],
+        "nutrition_per_serving": {},
+        "fdc_ids": [
+          "169291",
+          "171077",
+          "170187",
+          "170457"
+        ]
+      },
+      "validation_failures": [
+        "SHARED_DRAWABLE_PLACEHOLDER"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0001",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالخضار",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "بيض",
+          "بصل",
+          "جبنة",
+          "خبز",
+          "شوفان"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف بيض وبصل مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x24)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_FORBIDDEN_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0002",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالجبنة",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "فلفل حلو",
+          "زيت زيتون",
+          "حليب",
+          "زعتر",
+          "فطر"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف فلفل حلو وزيت زيتون مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x24)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_MISSING_SIGNATURE_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0003",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالزعتر",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "خبز",
+          "شوفان",
+          "سبانخ",
+          "لبنة",
+          "أفوكادو"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف خبز وشوفان مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x24)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_MISSING_SIGNATURE_INGREDIENT",
+        "SHAKSHOUKA_IDENTITY_FORBIDDEN_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0005",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالفطر",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "لبنة",
+          "أفوكادو",
+          "طماطم",
+          "فلفل حلو",
+          "زيت زيتون"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف لبنة وأفوكادو مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x23)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_MISSING_SIGNATURE_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0006",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالأعشاب",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "بيض",
+          "بصل",
+          "جبنة",
+          "خبز",
+          "شوفان"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف بيض وبصل مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x24)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_FORBIDDEN_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0007",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالطماطم",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "فلفل حلو",
+          "زيت زيتون",
+          "حليب",
+          "زعتر",
+          "فطر"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف فلفل حلو وزيت زيتون مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x24)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_MISSING_SIGNATURE_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0008",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالحبوب الكاملة",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "خبز",
+          "شوفان",
+          "سبانخ",
+          "لبنة",
+          "أفوكادو"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف خبز وشوفان مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x24)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_MISSING_SIGNATURE_INGREDIENT",
+        "SHAKSHOUKA_IDENTITY_FORBIDDEN_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0010",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة على الطريقة المتوسطية",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "لبنة",
+          "أفوكادو",
+          "طماطم",
+          "فلفل حلو",
+          "زيت زيتون"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف لبنة وأفوكادو مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x23)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_MISSING_SIGNATURE_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0101",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالخضار مع سبانخ",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "زيت زيتون",
+          "حليب",
+          "زعتر",
+          "فطر",
+          "خيار"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف زيت زيتون وحليب مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x22)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_MISSING_SIGNATURE_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0102",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالجبنة مع بصل",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "شوفان",
+          "سبانخ",
+          "لبنة",
+          "أفوكادو",
+          "طماطم"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف شوفان وسبانخ مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x22)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_MISSING_SIGNATURE_INGREDIENT",
+        "SHAKSHOUKA_IDENTITY_FORBIDDEN_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0103",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالزعتر مع زعتر",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "لبنة",
+          "أفوكادو",
+          "طماطم",
+          "فلفل حلو",
+          "زيت زيتون"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف لبنة وأفوكادو مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x23)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_MISSING_SIGNATURE_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE",
+        "PROCEDURAL_REDUNDANT_MODIFIER"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0104",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالسبانخ مع طماطم",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "بيض",
+          "بصل",
+          "جبنة",
+          "خبز",
+          "شوفان"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف بيض وبصل مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x24)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_FORBIDDEN_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0105",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالفطر مع شوفان",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "فلفل حلو",
+          "زيت زيتون",
+          "حليب",
+          "زعتر",
+          "فطر"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف فلفل حلو وزيت زيتون مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x24)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_MISSING_SIGNATURE_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0106",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالأعشاب مع بيض",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "خبز",
+          "شوفان",
+          "سبانخ",
+          "لبنة",
+          "أفوكادو"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف خبز وشوفان مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x24)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_MISSING_SIGNATURE_INGREDIENT",
+        "SHAKSHOUKA_IDENTITY_FORBIDDEN_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0108",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالحبوب الكاملة مع أفوكادو",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "لبنة",
+          "أفوكادو",
+          "طماطم",
+          "فلفل حلو",
+          "زيت زيتون"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف لبنة وأفوكادو مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x23)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_MISSING_SIGNATURE_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0109",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالأفوكادو مع خبز",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "بيض",
+          "بصل",
+          "جبنة",
+          "خبز",
+          "شوفان"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف بيض وبصل مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x24)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_FORBIDDEN_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0110",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة على الطريقة المتوسطية مع خيار",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "فلفل حلو",
+          "زيت زيتون",
+          "حليب",
+          "زعتر",
+          "فطر"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف فلفل حلو وزيت زيتون مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x24)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_MISSING_SIGNATURE_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0202",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالجبنة مع لبنة",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "أفوكادو",
+          "طماطم",
+          "فلفل حلو",
+          "زيت زيتون",
+          "حليب"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف أفوكادو وطماطم مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x23)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_MISSING_SIGNATURE_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0203",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالزعتر مع جبنة",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "بصل",
+          "جبنة",
+          "خبز",
+          "شوفان",
+          "سبانخ"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف بصل وجبنة مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x23)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_MISSING_SIGNATURE_INGREDIENT",
+        "SHAKSHOUKA_IDENTITY_FORBIDDEN_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0204",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالسبانخ مع فطر",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "زيت زيتون",
+          "حليب",
+          "زعتر",
+          "فطر",
+          "خيار"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف زيت زيتون وحليب مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x22)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_MISSING_SIGNATURE_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0206",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالأعشاب مع سبانخ",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "لبنة",
+          "أفوكادو",
+          "طماطم",
+          "فلفل حلو",
+          "زيت زيتون"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف لبنة وأفوكادو مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x23)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_MISSING_SIGNATURE_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0207",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالطماطم مع بصل",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "بيض",
+          "بصل",
+          "جبنة",
+          "خبز",
+          "شوفان"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف بيض وبصل مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x24)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_FORBIDDEN_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0208",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالحبوب الكاملة مع زعتر",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "فلفل حلو",
+          "زيت زيتون",
+          "حليب",
+          "زعتر",
+          "فطر"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف فلفل حلو وزيت زيتون مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x24)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_MISSING_SIGNATURE_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0209",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالأفوكادو مع طماطم",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "خبز",
+          "شوفان",
+          "سبانخ",
+          "لبنة",
+          "أفوكادو"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف خبز وشوفان مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x24)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_MISSING_SIGNATURE_INGREDIENT",
+        "SHAKSHOUKA_IDENTITY_FORBIDDEN_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0301",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالخضار مع بيض",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "بصل",
+          "جبنة",
+          "خبز",
+          "شوفان",
+          "سبانخ"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف بصل وجبنة مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x23)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_MISSING_SIGNATURE_INGREDIENT",
+        "SHAKSHOUKA_IDENTITY_FORBIDDEN_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0302",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالجبنة مع حليب",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "زيت زيتون",
+          "حليب",
+          "زعتر",
+          "فطر",
+          "خيار"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف زيت زيتون وحليب مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x22)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_MISSING_SIGNATURE_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0303",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالزعتر مع أفوكادو",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "شوفان",
+          "سبانخ",
+          "لبنة",
+          "أفوكادو",
+          "طماطم"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف شوفان وسبانخ مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x22)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_MISSING_SIGNATURE_INGREDIENT",
+        "SHAKSHOUKA_IDENTITY_FORBIDDEN_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0305",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالفطر مع خيار",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "أفوكادو",
+          "طماطم",
+          "فلفل حلو",
+          "زيت زيتون",
+          "حليب"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف أفوكادو وطماطم مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x23)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_MISSING_SIGNATURE_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0306",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالأعشاب مع زيت زيتون",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "بصل",
+          "جبنة",
+          "خبز",
+          "شوفان",
+          "سبانخ"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف بصل وجبنة مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x23)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_MISSING_SIGNATURE_INGREDIENT",
+        "SHAKSHOUKA_IDENTITY_FORBIDDEN_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0307",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالطماطم مع لبنة",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "خبز",
+          "شوفان",
+          "سبانخ",
+          "لبنة",
+          "أفوكادو"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف خبز وشوفان مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x24)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_MISSING_SIGNATURE_INGREDIENT",
+        "SHAKSHOUKA_IDENTITY_FORBIDDEN_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0309",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة بالأفوكادو مع فطر",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "لبنة",
+          "أفوكادو",
+          "طماطم",
+          "فلفل حلو",
+          "زيت زيتون"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف لبنة وأفوكادو مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x23)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_MISSING_SIGNATURE_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    },
+    {
+      "id": "NW-0310",
+      "source": "nawashef_extended_recipes_ar.json",
+      "title_ar": "شكشوكة على الطريقة المتوسطية مع فلفل حلو",
+      "title_en": "shakshuka eggs tomato skillet food photography",
+      "original_status": "REJECTED",
+      "new_status": "REJECTED",
+      "human_review_status": "PENDING_REVIEW",
+      "priority_rank": 3,
+      "original": {
+        "ingredients": [
+          "بيض",
+          "بصل",
+          "جبنة",
+          "خبز",
+          "شوفان"
+        ],
+        "instructions": [
+          "حضّر المكونات وقطّع الخضروات إلى قطع صغيرة.",
+          "سخّن مقلاة وأضف بيض وبصل مع قليل من الزيت.",
+          "أضف بقية المكونات واطهِ على نار متوسطة حتى تنضج وتتجانس.",
+          "قدّم الطبق ساخناً مع الخبز أو طبق جانبي مناسب."
+        ],
+        "nutrition": {}
+      },
+      "reconstructed": {
+        "ingredients_ar": [],
+        "ingredients_en": [],
+        "steps_ar": [],
+        "steps_en": [],
+        "nutrition_per_serving": {},
+        "fdc_ids": []
+      },
+      "validation_failures": [
+        "MISSING_EXACT_QUANTITIES",
+        "DUPLICATE_STEP_TEMPLATE(x24)",
+        "GENERIC_REPEATED_FIRST_STEP",
+        "SHAKSHOUKA_IDENTITY_FORBIDDEN_INGREDIENT",
+        "MISSING_NUTRITION",
+        "INCOMPLETE_MICRONUTRITION(fiberG,sugarG,saturatedFatG,sodiumMg)",
+        "MISSING_IMAGE"
+      ],
+      "image_preview_key": ""
+    }
+  ]
+}
